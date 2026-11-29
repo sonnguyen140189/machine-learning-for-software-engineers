@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJHalrczGMpzER22lEwxlew40",
+    "ChIJj0CLlcuTpzERosWOlPYPO2k",
+    "ChIJBZASQZ6NpzERfkHFOYJvawM",
+    "ChIJS_8A-C2XpzERXDMcG9FVR8w",
+    "ChIJbe2gNQCLpzERjsFqrNha-w8",
+    "ChIJS-IdAACVpzERrZzkY5r_-JQ",
+    "ChIJmz2D_FCMpzERKPewnmdlhGQ",
+    "ChIJUxx6SgCNpzER1Mc9ZcK7CMY",
+    "ChIJOS1SBvaNpzER_8gRpU5tGKI",
+    "ChIJszMWeMWNpzERVX7Za7lyBuw",
+    "ChIJO2yx-4eMpzER80b94-QiU6c",
+    "ChIJ1aeQ29SNpzERQ6q22sUKYRc",
     "ChIJyQi3u2GMpzERVXgllKB2V_A",
     "ChIJLa_VvluMpzERVdeTFM021V4",
     "ChIJuc0GvNH1pzER9rnXP_FJS-Q",
@@ -187,21 +199,189 @@
     "ChIJoXjKmgSNpzERianh5FZP7WE",
     "ChIJB4_swjiNpzER0vsGaMBGTxg",
     "ChIJHaad39SNpzERxyH_xEG63Kg",
-    "ChIJuV0Hp8KNpzER0WP9kmtfxoo",
-    "ChIJBzbuPzwkCDER2xazM7W1GSc",
-    "ChIJv6Lq7g_aCTERiYzE3phvZS4",
-    "ChIJCzimRUaRpzER1jlvynsq6ko",
-    "ChIJ4b-mBReLpzERO-pqk4mlARM",
-    "ChIJLS6KuYmLpzER6fHJ__iaMqw",
-    "ChIJX5g8DI6NpzERD3kfpnZmESY",
-    "ChIJX3VOsa2NpzERsU0djuBRb-U",
-    "ChIJjUvOA0-LpzERxo73OaJMLZo",
-    "ChIJDz3c2puNpzERnfsc7Mo0TOQ",
-    "ChIJcSDG-fqWpzERQkkxuLWDUyU",
-    "ChIJ0R95YniTpzER8HfwfZ2aMZI",
-    "ChIJfcquHHOTpzERsUBOTAhwrZs"
+    "ChIJuV0Hp8KNpzER0WP9kmtfxoo"
   ],
   "history": [
+    {
+      "date": "2026-11-29",
+      "placeId": "ChIJHalrczGMpzER22lEwxlew40",
+      "placeName": "Quoc An Pearl",
+      "results": {
+        "facebookVideo": {
+          "id": "2145614646065060"
+        },
+        "instagramReel": {
+          "id": "18222877150356549"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "placeId": "ChIJj0CLlcuTpzERosWOlPYPO2k",
+      "placeName": "Sora & Umi",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122135621031313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18111627665257816"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "placeId": "ChIJBZASQZ6NpzERfkHFOYJvawM",
+      "placeName": "Tarapaca Cafe",
+      "results": {
+        "facebookVideo": {
+          "id": "1516662633744267"
+        },
+        "instagramReel": {
+          "id": "18077522843773591"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "placeId": "ChIJS_8A-C2XpzERXDMcG9FVR8w",
+      "placeName": "Hai Bột Eatery & Homestay Phu Quoc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122135620023313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18122834927324349"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "placeId": "ChIJbe2gNQCLpzERjsFqrNha-w8",
+      "placeName": "Hanoi Coffee and Breakfast",
+      "results": {
+        "facebookVideo": {
+          "id": "1700890045157709"
+        },
+        "instagramReel": {
+          "id": "18100179869241102"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "placeId": "ChIJS-IdAACVpzERrZzkY5r_-JQ",
+      "placeName": "Venice Cafe",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122135618865313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18496517581108433"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "placeId": "ChIJmz2D_FCMpzERKPewnmdlhGQ",
+      "placeName": "LEMONGRASS RESTAURANT",
+      "results": {
+        "facebookVideo": {
+          "id": "1452768837069049"
+        },
+        "instagramReel": {
+          "id": "18457718284125050"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "placeId": "ChIJUxx6SgCNpzER1Mc9ZcK7CMY",
+      "placeName": "Hân Coffee",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122135617647313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18224954602351642"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "placeId": "ChIJOS1SBvaNpzER_8gRpU5tGKI",
+      "placeName": "Nora’s Cafe - Restaurant",
+      "results": {
+        "facebookVideo": {
+          "id": "1476044197965599"
+        },
+        "instagramReel": {
+          "id": "17919537639498571"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "placeId": "ChIJszMWeMWNpzERVX7Za7lyBuw",
+      "placeName": "La Place coffee and eatery Phu Quoc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122135616453313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17965467369256969"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "placeId": "ChIJO2yx-4eMpzER80b94-QiU6c",
+      "placeName": "HAPPY BEAR Live Music Bar & Bistro",
+      "results": {
+        "facebookVideo": {
+          "id": "1176044861593433"
+        },
+        "instagramReel": {
+          "id": "17997963057107697"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "placeId": "ChIJ1aeQ29SNpzERQ6q22sUKYRc",
+      "placeName": "OCSEN Beach Bar & Club",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122135615379313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17980341630171035"
+        }
+      }
+    },
     {
       "date": "2026-11-28",
       "placeId": "ChIJyQi3u2GMpzERVXgllKB2V_A",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "id": "18110891222369380"
-        }
-      }
-    },
-    {
-      "date": "2026-11-12",
-      "placeId": "ChIJBzbuPzwkCDER2xazM7W1GSc",
-      "placeName": "Thom Beach Bar",
-      "results": {
-        "facebookVideo": {
-          "id": "1135820012505742"
-        },
-        "instagramReel": {
-          "id": "17976579213177047"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-12",
-      "placeId": "ChIJv6Lq7g_aCTERiYzE3phvZS4",
-      "placeName": "Phu Dung Pagoda",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133218601313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18119088200006878"
-        }
-      }
-    },
-    {
-      "date": "2026-11-12",
-      "placeId": "ChIJCzimRUaRpzER1jlvynsq6ko",
-      "placeName": "Hộ Quốc Temple",
-      "results": {
-        "facebookVideo": {
-          "id": "1162045282923642"
-        },
-        "instagramReel": {
-          "id": "18131981932854788"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-12",
-      "placeId": "ChIJ4b-mBReLpzERO-pqk4mlARM",
-      "placeName": "Tree House Phu Quoc Restaurant and Coffee",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133217497313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18110697380631481"
-        }
-      }
-    },
-    {
-      "date": "2026-11-11",
-      "placeId": "ChIJLS6KuYmLpzER6fHJ__iaMqw",
-      "placeName": "Peace Corner Coffee & Homemade Food",
-      "results": {
-        "facebookVideo": {
-          "id": "1687671573009124"
-        },
-        "instagramReel": {
-          "id": "18105319355035230"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-11",
-      "placeId": "ChIJX5g8DI6NpzERD3kfpnZmESY",
-      "placeName": "Sol by Meliá Phu Quoc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133059589313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18122746444941018"
-        }
-      }
-    },
-    {
-      "date": "2026-11-11",
-      "placeId": "ChIJX3VOsa2NpzERsU0djuBRb-U",
-      "placeName": "Sheraton Phu Quoc Long Beach Resort",
-      "results": {
-        "facebookVideo": {
-          "id": "1862658451407108"
-        },
-        "instagramReel": {
-          "id": "18129766525921247"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-11",
-      "placeId": "ChIJjUvOA0-LpzERxo73OaJMLZo",
-      "placeName": "Mövenpick Villas & Residences Phu Quoc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133058575313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17985465236898351"
-        }
-      }
-    },
-    {
-      "date": "2026-11-11",
-      "placeId": "ChIJDz3c2puNpzERnfsc7Mo0TOQ",
-      "placeName": "Dusit Princess Moonrise beach resort",
-      "results": {
-        "facebookVideo": {
-          "id": "2641088102988667"
-        },
-        "instagramReel": {
-          "id": "18092346560244941"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-11",
-      "placeId": "ChIJcSDG-fqWpzERQkkxuLWDUyU",
-      "placeName": "Premier Village Phu Quoc Resort",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133057393313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17942883417393060"
-        }
-      }
-    },
-    {
-      "date": "2026-11-11",
-      "placeId": "ChIJ0R95YniTpzER8HfwfZ2aMZI",
-      "placeName": "Regent Phu Quoc",
-      "results": {
-        "facebookVideo": {
-          "id": "1449468749891078"
-        },
-        "instagramReel": {
-          "id": "18149921455561549"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-11",
-      "placeId": "ChIJfcquHHOTpzERsUBOTAhwrZs",
-      "placeName": "M Villas Beach Bar",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133056337313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18170048662479796"
         }
       }
     }
