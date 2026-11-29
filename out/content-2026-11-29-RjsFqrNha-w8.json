@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you're staying in Ông Lang and you stumble onto Hanoi Coffee and Breakfast on Đường Lê Thúc Nha. 4.6 stars. 80 reviews. And somehow, still quiet. Classic Vietnamese breakfast, solid coffee, and zero resort crowds. This is the kind of morning Phu Quoc is actually about. Save this for your Phu Quoc trip.",
+    "video_caption": "Morning coffee poured. Table outside. No tourists in sight. Hanoi Coffee and Breakfast in Ông Lang is the breakfast spot you find when you stop defaulting to your hotel buffet. 4.6 stars and worth every one.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #PhuQuocFood #ThingsToDoPhuQuoc #VisitVietnam #VietnamCafe #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: wrong turn in Ông Lang. Right café. Hanoi Coffee and Breakfast, 4.6★, and somehow still off the radar. Tag your travel buddy.",
+    "video_caption": "Coffee hitting. No resort crowd. Đường Lê Thúc Nha delivering.",
+    "hashtags": "#PhuQuocCafe #PhuQuocFood #PhuQuocTips #OngLang #VietnamTravel #TravelTips #TravelReels #PhuQuocBreakfast"
+  },
+  "tiktok": {
+    "caption": "POV: you found the quiet café in Ông Lang that tourists keep missing. 4.6★ breakfast. #PhuQuoc #PhuQuocFood #PhuQuocTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "POV: you found it.",
+    "scenes": [
+      "Exterior shot: low-key café sign on Đường Lê Thúc Nha",
+      "Coffee being poured into a glass",
+      "Vietnamese breakfast plate lands on table",
+      "Empty surrounding street, no tourist crowds",
+      "Close-up: 4.6★ rating on phone screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

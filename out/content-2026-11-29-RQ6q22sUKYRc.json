@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4,800 reviews. 4.5 stars. OCSEN Beach Bar & Club keeps showing up for a reason.\n\nBeachfront drinks on Đường Trần Hưng Đạo, Phú Quốc. Budget around $40-80 per person. The crowd, the music, the sand. This is the beach bar locals and tourists both end up at.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Sand under your feet, drink in hand. OCSEN Beach Bar & Club earns that 4.5 stars the second you walk in. Budget $40-80 and don't come early.",
+    "first_comment": "#PhuQuoc #PhuQuocNightlife #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4,800 reviews. 4.5 stars. OCSEN Beach Bar & Club earns both.\n\nBeachfront, Phú Quốc. Budget $40-80. Save this.",
+    "video_caption": "Drinks, sand, 4,800 people can't be wrong. OCSEN Beach Bar & Club, Phú Quốc.",
+    "hashtags": "#PhuQuocNightlife #PhuQuocBeaches #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocFood"
+  },
+  "tiktok": {
+    "caption": "4,800 reviews and a 4.5 star beach bar in Phú Quốc. OCSEN hits different at night. #PhuQuoc #PhuQuocNightlife #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4,800 reviews. 4.5 stars.",
+    "scenes": [
+      "Aerial pan of beachfront bar at dusk",
+      "Close-up: cocktail glass, ocean behind",
+      "Crowd fills the sand, lights flicker on",
+      "Bartender pours, slow motion",
+      "Wide shot: OCSEN sign, golden hour"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

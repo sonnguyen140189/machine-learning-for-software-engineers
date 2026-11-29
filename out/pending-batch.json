@@ -1,0 +1,521 @@
+{
+  "stamp": "2026-11-29",
+  "items": [
+    {
+      "placeId": "ChIJ1aeQ29SNpzERQ6q22sUKYRc",
+      "placeName": "OCSEN Beach Bar & Club",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-11-29-RQ6q22sUKYRc-0.jpg",
+        "out/media/2026-11-29-RQ6q22sUKYRc-1.jpg",
+        "out/media/2026-11-29-RQ6q22sUKYRc-2.jpg",
+        "out/media/2026-11-29-RQ6q22sUKYRc-3.jpg",
+        "out/media/2026-11-29-RQ6q22sUKYRc-4.jpg",
+        "out/media/2026-11-29-RQ6q22sUKYRc-5.jpg",
+        "out/media/2026-11-29-RQ6q22sUKYRc-6.jpg",
+        "out/media/2026-11-29-RQ6q22sUKYRc-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4,800 reviews. 4.5 stars. OCSEN Beach Bar & Club keeps showing up for a reason.\n\nBeachfront drinks on Đường Trần Hưng Đạo, Phú Quốc. Budget around $40-80 per person. The crowd, the music, the sand. This is the beach bar locals and tourists both end up at.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Sand under your feet, drink in hand. OCSEN Beach Bar & Club earns that 4.5 stars the second you walk in. Budget $40-80 and don't come early.",
+          "first_comment": "#PhuQuoc #PhuQuocNightlife #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "4,800 reviews. 4.5 stars. OCSEN Beach Bar & Club earns both.\n\nBeachfront, Phú Quốc. Budget $40-80. Save this.",
+          "video_caption": "Drinks, sand, 4,800 people can't be wrong. OCSEN Beach Bar & Club, Phú Quốc.",
+          "hashtags": "#PhuQuocNightlife #PhuQuocBeaches #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocFood"
+        },
+        "tiktok": {
+          "caption": "4,800 reviews and a 4.5 star beach bar in Phú Quốc. OCSEN hits different at night. #PhuQuoc #PhuQuocNightlife #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "4,800 reviews. 4.5 stars.",
+          "scenes": [
+            "Aerial pan of beachfront bar at dusk",
+            "Close-up: cocktail glass, ocean behind",
+            "Crowd fills the sand, lights flicker on",
+            "Bartender pours, slow motion",
+            "Wide shot: OCSEN sign, golden hour"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJO2yx-4eMpzER80b94-QiU6c",
+      "placeName": "HAPPY BEAR Live Music Bar & Bistro",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-11-29-R80b94-QiU6c-0.jpg",
+        "out/media/2026-11-29-R80b94-QiU6c-1.jpg",
+        "out/media/2026-11-29-R80b94-QiU6c-2.jpg",
+        "out/media/2026-11-29-R80b94-QiU6c-3.jpg",
+        "out/media/2026-11-29-R80b94-QiU6c-4.jpg",
+        "out/media/2026-11-29-R80b94-QiU6c-5.jpg",
+        "out/media/2026-11-29-R80b94-QiU6c-6.jpg",
+        "out/media/2026-11-29-R80b94-QiU6c-7.jpg"
+      ],
+      "videoPath": "out/media/2026-11-29-R80b94-QiU6c.mp4",
+      "content": {
+        "hookArchetype": "EMOTIONAL_HIT",
+        "facebook": {
+          "caption": "This place fixes a bad travel day.\n\nHAPPY BEAR Live Music Bar & Bistro on Đường Trần Hưng Đạo hits different at night. Live band. Cold drinks. The kind of crowd that makes you forget you were tired.\n\n4.9 stars from 338 reviews. That's not luck, that's consistency.\n\nPhu Quoc nightlife doesn't have to mean tourist traps. This is the real version.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Band's already playing. Drinks are cold. 4.9 stars from 338 people who came back and said yes. HAPPY BEAR Live Music Bar & Bistro is what Phu Quoc nights should feel like.",
+          "first_comment": "#PhuQuoc #PhuQuocNightlife #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "This place fixes a bad travel day. Live music. Cold drinks. 4.9★ from 338 reviews.\n\nHAPPY BEAR Live Music Bar & Bistro, Phu Quoc.\n\nTag your travel buddy.",
+          "video_caption": "Band's on. Crowd's warm. 4.9 stars. HAPPY BEAR Live Music Bar & Bistro is your Phu Quoc night sorted.",
+          "hashtags": "#PhuQuocNightlife #PhuQuocBar #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #LiveMusic"
+        },
+        "tiktok": {
+          "caption": "Phu Quoc nights hit different here. 4.9★ 338 reviews. Live music every night. #PhuQuoc #PhuQuocNightlife #TravelTips"
+        },
+        "video_script": {
+          "hook": "This fixes a bad travel day.",
+          "scenes": [
+            "Exterior sign lit up at night",
+            "Band performing on stage, crowd swaying",
+            "Bartender sliding cold drinks across bar",
+            "Wide crowd shot, mix of locals and tourists",
+            "Close-up: 4.9★ review screen on phone"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJszMWeMWNpzERVX7Za7lyBuw",
+      "placeName": "La Place coffee and eatery Phu Quoc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-11-29-RVX7Za7lyBuw-0.jpg",
+        "out/media/2026-11-29-RVX7Za7lyBuw-1.jpg",
+        "out/media/2026-11-29-RVX7Za7lyBuw-2.jpg",
+        "out/media/2026-11-29-RVX7Za7lyBuw-3.jpg",
+        "out/media/2026-11-29-RVX7Za7lyBuw-4.jpg",
+        "out/media/2026-11-29-RVX7Za7lyBuw-5.jpg",
+        "out/media/2026-11-29-RVX7Za7lyBuw-6.jpg",
+        "out/media/2026-11-29-RVX7Za7lyBuw-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you stop at a random spot on Đường Trần Hưng Đạo and it turns out to be one of the best meals on the island.\n\nLa Place coffee and eatery Phu Quoc. 4.7 stars across 557 reviews. Budget around $15-30 per person and you walk out full and happy.\n\nCoffee, food, good vibes. No resort markup. Save this for your Phu Quoc trip.",
+          "video_caption": "Sat down not expecting much. The food arrived and I stopped talking mid-sentence. La Place coffee and eatery Phu Quoc, 4.7 stars, $15-30 a head. Add it to the list.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "POV: random stop on Đường Trần Hưng Đạo. 4.7 stars. 557 people were right.\n\nLa Place coffee and eatery Phu Quoc. $15-30/head. Tag your travel buddy.",
+          "video_caption": "Ordered coffee. Stayed for the food. La Place Phu Quoc hits different at $15-30 a head.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocCafe #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodTravel"
+        },
+        "tiktok": {
+          "caption": "Stopped here by accident. 4.7 stars and 557 reviews later I get why. La Place Phu Quoc #PhuQuoc #PhuQuocFood #PhuQuocTips #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "POV: best meal of the trip",
+          "scenes": [
+            "Pan across the cafe exterior on Đường Trần Hưng Đạo",
+            "Close-up: coffee poured, steam rising",
+            "Food plates landing on the table",
+            "Fork breaks into the dish, slow pull-back",
+            "Show Google rating 4.7, 557 reviews on screen"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJOS1SBvaNpzER_8gRpU5tGKI",
+      "placeName": "Nora’s Cafe - Restaurant",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-11-29-R_8gRpU5tGKI-0.jpg",
+        "out/media/2026-11-29-R_8gRpU5tGKI-1.jpg",
+        "out/media/2026-11-29-R_8gRpU5tGKI-2.jpg",
+        "out/media/2026-11-29-R_8gRpU5tGKI-3.jpg",
+        "out/media/2026-11-29-R_8gRpU5tGKI-4.jpg",
+        "out/media/2026-11-29-R_8gRpU5tGKI-5.jpg",
+        "out/media/2026-11-29-R_8gRpU5tGKI-6.jpg",
+        "out/media/2026-11-29-R_8gRpU5tGKI-7.jpg"
+      ],
+      "videoPath": "out/media/2026-11-29-R_8gRpU5tGKI.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "1,208 reviews. 4.7 stars. For a vegetarian café on a backstreet in Cửa Lấp.\n\nNora's Cafe - Restaurant is doing something right. Fresh plates, real flavors, $15-30 a head. No meat, no compromise.\n\nIf you think plant-based in Phu Quoc means sad salads, this place will change your mind fast.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "4.7 stars from 1,208 people at a vegetarian spot in Phu Quoc. Watch what lands on the table at Nora's Cafe - Restaurant and tell me you're not hungry.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #VegetarianTravel #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "1,208 reviews. 4.7 stars. Vegetarian café in Phu Quoc.\nNora's Cafe - Restaurant hits different. $15-30 a head. Tag your travel buddy.",
+          "video_caption": "4.7 stars earned one plate at a time. Nora's Cafe - Restaurant is the vegetarian spot Phu Quoc didn't tell you about.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #VegetarianTravel #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+        },
+        "tiktok": {
+          "caption": "1,208 reviews. 4.7 stars. Vegetarian in Phu Quoc. Nora's hits. #PhuQuoc #PhuQuocFood #VegetarianTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "1,208 reviews. Vegetarian.",
+          "scenes": [
+            "Pan down alley sign: Nora's Cafe",
+            "Hands lifting colorful veggie plate",
+            "Close-up: sauce poured over fresh bowl",
+            "Wide shot: cozy cafe interior, full tables",
+            "Receipt reveal: under $30 per person"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJUxx6SgCNpzER1Mc9ZcK7CMY",
+      "placeName": "Hân Coffee",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-11-29-R1Mc9ZcK7CMY-0.jpg",
+        "out/media/2026-11-29-R1Mc9ZcK7CMY-1.jpg",
+        "out/media/2026-11-29-R1Mc9ZcK7CMY-2.jpg",
+        "out/media/2026-11-29-R1Mc9ZcK7CMY-3.jpg",
+        "out/media/2026-11-29-R1Mc9ZcK7CMY-4.jpg",
+        "out/media/2026-11-29-R1Mc9ZcK7CMY-5.jpg",
+        "out/media/2026-11-29-R1Mc9ZcK7CMY-6.jpg",
+        "out/media/2026-11-29-R1Mc9ZcK7CMY-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.8 stars. Only 32 reviews. That's the whole point.\n\nHân Coffee sits on the Dương Đông to Bãi Thơm road, far enough from the tourist strip that most visitors never find it. The crowd here? Locals and a handful of people who actually did their research.\n\nPrice sits at $15-30 per person. For coffee and food on Phu Quoc, that's not nothing. But the rating holds.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Watch the cup land on the table. Watch the crowd. Mostly locals. Hân Coffee on the Dương Đông to Bãi Thơm road is rated 4.8 stars and barely anyone knows it exists yet. That changes fast.",
+          "first_comment": "#PhuQuoc #PhuQuocCafe #CoffeePhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "4.8 stars. 32 reviews. Still quiet.\n\nHân Coffee, Dương Đông to Bãi Thơm road. Go before this blows up.\n\nTag your travel buddy.",
+          "video_caption": "Locals at every table. 4.8 stars. Hân Coffee on the Bãi Thơm road is slept on and not for long.",
+          "hashtags": "#PhuQuocCafe #PhuQuocFood #CoffeePhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+        },
+        "tiktok": {
+          "caption": "4.8 stars and barely 32 reviews. Hân Coffee is still under the radar. #PhuQuoc #PhuQuocCafe #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "4.8 stars. 32 reviews.",
+          "scenes": [
+            "Exterior shot: roadside cafe, Bãi Thơm road",
+            "Pan across locals settled at tables",
+            "Close-up: coffee poured, steam rising",
+            "Zoom in: 4.8-star rating on phone screen",
+            "Wide shot: calm, no tourist crowds"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJmz2D_FCMpzERKPewnmdlhGQ",
+      "placeName": "LEMONGRASS RESTAURANT",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-11-29-RKPewnmdlhGQ-0.jpg",
+        "out/media/2026-11-29-RKPewnmdlhGQ-1.jpg",
+        "out/media/2026-11-29-RKPewnmdlhGQ-2.jpg",
+        "out/media/2026-11-29-RKPewnmdlhGQ-3.jpg",
+        "out/media/2026-11-29-RKPewnmdlhGQ-4.jpg",
+        "out/media/2026-11-29-RKPewnmdlhGQ-5.jpg",
+        "out/media/2026-11-29-RKPewnmdlhGQ-6.jpg",
+        "out/media/2026-11-29-RKPewnmdlhGQ-7.jpg"
+      ],
+      "videoPath": "out/media/2026-11-29-RKPewnmdlhGQ.mp4",
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "Walked down a temple alley on Đường Trần Hưng Đạo and found Lemongrass Restaurant. 1,390 reviews. 4.6 stars. No sign out front screaming at tourists. Just locals, good food, and $15-30 a head for a full sit-down meal. That alley earns its detour. Save this for your Phu Quoc trip.",
+          "video_caption": "Down a temple alley in Cửa Lấp, this family restaurant is pulling 4.6 stars from 1,390 reviews. Watch the food land on the table. Worth every wrong turn.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Took a wrong turn down a temple alley. Found Lemongrass Restaurant. 4.6★, 1,390 reviews, $15-30/head. Don't skip this one.",
+          "video_caption": "Temple alley. Family restaurant. 4.6 stars. The food does the talking.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodInVietnam"
+        },
+        "tiktok": {
+          "caption": "Wrong turn, right restaurant. Lemongrass in Cửa Lấp hits different. 4.6★ 1,390 reviews. #PhuQuoc #PhuQuocFood #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "Took a wrong turn. Found this.",
+          "scenes": [
+            "Pan down narrow temple alley entrance",
+            "Reveal Lemongrass Restaurant signage",
+            "Packed tables, family dining in action",
+            "Close-up: dishes landing on the table",
+            "Cut to 4.6★ review screen, 1,390 count"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJS-IdAACVpzERrZzkY5r_-JQ",
+      "placeName": "Venice Cafe",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-11-29-RrZzkY5r_-JQ-0.jpg",
+        "out/media/2026-11-29-RrZzkY5r_-JQ-1.jpg",
+        "out/media/2026-11-29-RrZzkY5r_-JQ-2.jpg",
+        "out/media/2026-11-29-RrZzkY5r_-JQ-3.jpg",
+        "out/media/2026-11-29-RrZzkY5r_-JQ-4.jpg",
+        "out/media/2026-11-29-RrZzkY5r_-JQ-5.jpg",
+        "out/media/2026-11-29-RrZzkY5r_-JQ-6.jpg",
+        "out/media/2026-11-29-RrZzkY5r_-JQ-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists walk right past this place heading to the main strip. Venice Cafe sits on Đường Venice in Sunset Town and pulls a 4.7 from 1,566 reviews. That number does not lie. Western food done right, great atmosphere, and none of the chaos from the crowded spots nearby. Save this for your Phu Quoc trip.",
+          "video_caption": "Stepping into Venice Cafe while everyone else crowds the main strip. 4.7 stars. 1,566 reviews. Sunset Town's most underrated western spot on Đường Venice, Phú Quốc.",
+          "first_comment": "#PhuQuoc #PhuQuocRestaurants #SunsetTownPhuQuoc #VisitVietnam #TravelTips #PhuQuocFood #PhuQuocTips"
+        },
+        "instagram": {
+          "caption": "Tourists keep walking past this. Venice Cafe, Sunset Town. 4.7 stars from 1,566 reviews. Tag your travel buddy.",
+          "video_caption": "1,566 people rated this western cafe in Sunset Town 4.7 stars. Most tourists never find it.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #SunsetTownPhuQuoc #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #WesternFoodVietnam"
+        },
+        "tiktok": {
+          "caption": "Tourists walk past this every day. Venice Cafe in Sunset Town. 4.7 stars. Go. #PhuQuoc #PhuQuocFood #SunsetTown #PhuQuocTips"
+        },
+        "video_script": {
+          "hook": "Tourists keep skipping this.",
+          "scenes": [
+            "Exterior shot of Venice Cafe sign on Đường Venice",
+            "Pan across busy Sunset Town strip nearby",
+            "Cut to calm interior of Venice Cafe",
+            "Close-up of western dishes arriving at table",
+            "Show Google review card: 4.7 stars, 1,566 reviews"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJbe2gNQCLpzERjsFqrNha-w8",
+      "placeName": "Hanoi Coffee and Breakfast",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-11-29-RjsFqrNha-w8-0.jpg",
+        "out/media/2026-11-29-RjsFqrNha-w8-1.jpg",
+        "out/media/2026-11-29-RjsFqrNha-w8-2.jpg",
+        "out/media/2026-11-29-RjsFqrNha-w8-3.jpg",
+        "out/media/2026-11-29-RjsFqrNha-w8-4.jpg",
+        "out/media/2026-11-29-RjsFqrNha-w8-5.jpg",
+        "out/media/2026-11-29-RjsFqrNha-w8-6.jpg",
+        "out/media/2026-11-29-RjsFqrNha-w8-7.jpg"
+      ],
+      "videoPath": "out/media/2026-11-29-RjsFqrNha-w8.mp4",
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you're staying in Ông Lang and you stumble onto Hanoi Coffee and Breakfast on Đường Lê Thúc Nha. 4.6 stars. 80 reviews. And somehow, still quiet. Classic Vietnamese breakfast, solid coffee, and zero resort crowds. This is the kind of morning Phu Quoc is actually about. Save this for your Phu Quoc trip.",
+          "video_caption": "Morning coffee poured. Table outside. No tourists in sight. Hanoi Coffee and Breakfast in Ông Lang is the breakfast spot you find when you stop defaulting to your hotel buffet. 4.6 stars and worth every one.",
+          "first_comment": "#PhuQuoc #PhuQuocCafe #PhuQuocFood #ThingsToDoPhuQuoc #VisitVietnam #VietnamCafe #TravelTips"
+        },
+        "instagram": {
+          "caption": "POV: wrong turn in Ông Lang. Right café. Hanoi Coffee and Breakfast, 4.6★, and somehow still off the radar. Tag your travel buddy.",
+          "video_caption": "Coffee hitting. No resort crowd. Đường Lê Thúc Nha delivering.",
+          "hashtags": "#PhuQuocCafe #PhuQuocFood #PhuQuocTips #OngLang #VietnamTravel #TravelTips #TravelReels #PhuQuocBreakfast"
+        },
+        "tiktok": {
+          "caption": "POV: you found the quiet café in Ông Lang that tourists keep missing. 4.6★ breakfast. #PhuQuoc #PhuQuocFood #PhuQuocTips #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "POV: you found it.",
+          "scenes": [
+            "Exterior shot: low-key café sign on Đường Lê Thúc Nha",
+            "Coffee being poured into a glass",
+            "Vietnamese breakfast plate lands on table",
+            "Empty surrounding street, no tourist crowds",
+            "Close-up: 4.6★ rating on phone screen"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJS_8A-C2XpzERXDMcG9FVR8w",
+      "placeName": "Hai Bột Eatery & Homestay Phu Quoc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-11-29-RXDMcG9FVR8w-0.jpg",
+        "out/media/2026-11-29-RXDMcG9FVR8w-1.jpg",
+        "out/media/2026-11-29-RXDMcG9FVR8w-2.jpg",
+        "out/media/2026-11-29-RXDMcG9FVR8w-3.jpg",
+        "out/media/2026-11-29-RXDMcG9FVR8w-4.jpg",
+        "out/media/2026-11-29-RXDMcG9FVR8w-5.jpg",
+        "out/media/2026-11-29-RXDMcG9FVR8w-6.jpg",
+        "out/media/2026-11-29-RXDMcG9FVR8w-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "1,659 reviews. 4.7 stars. At a place most tourists walk straight past.\n\nHai Bột Eatery & Homestay sits on 54 Đường Venice and it is quietly stacking one of the highest ratings on the island. Local food, real portions, the kind of spot that earns reviews through repeat visits not resort marketing.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "4.7 stars and 1,659 people can't be wrong. Watch what lands on the table at Hai Bột Eatery & Homestay on Đường Venice. This is what Phu Quoc actually tastes like.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips #PhuQuocTips #VietnamFood"
+        },
+        "instagram": {
+          "caption": "1,659 reviews. 4.7 stars. Hai Bột Eatery & Homestay on Đường Venice.\nTag your travel buddy.",
+          "video_caption": "Real Phu Quoc food earning 4.7 stars from 1,659 people. Hai Bột Eatery & Homestay delivers.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodTok"
+        },
+        "tiktok": {
+          "caption": "4.7 stars. 1,659 reviews. Hai Bột Eatery on Đường Venice hits different. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "1,659 reviews. 4.7 stars.",
+          "scenes": [
+            "Exterior shot: 54 Đường Venice signage",
+            "Pan across packed tables, locals eating",
+            "Close-up: steaming bowls arriving",
+            "Chopsticks lifting noodles, slow pull",
+            "Cut to Google rating on screen: 4.7"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJBZASQZ6NpzERfkHFOYJvawM",
+      "placeName": "Tarapaca Cafe",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-11-29-RfkHFOYJvawM-0.jpg",
+        "out/media/2026-11-29-RfkHFOYJvawM-1.jpg",
+        "out/media/2026-11-29-RfkHFOYJvawM-2.jpg",
+        "out/media/2026-11-29-RfkHFOYJvawM-3.jpg",
+        "out/media/2026-11-29-RfkHFOYJvawM-4.jpg",
+        "out/media/2026-11-29-RfkHFOYJvawM-5.jpg",
+        "out/media/2026-11-29-RfkHFOYJvawM-6.jpg",
+        "out/media/2026-11-29-RfkHFOYJvawM-7.jpg"
+      ],
+      "videoPath": "out/media/2026-11-29-RfkHFOYJvawM.mp4",
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you duck into a café on Trần Hưng Đạo and forget you're in a beach town. Tarapaca Cafe pulls 4.7 stars across 756 reviews for a reason. Good coffee, real atmosphere, no resort markup. Budget around $15-30 a head. Save this for your Phu Quoc trip.",
+          "video_caption": "Cup hits the table. City-café energy in the middle of Phu Quoc. Tarapaca Cafe on Trần Hưng Đạo is not what you expect. 4.7 stars. 756 reviews. Go find out why.",
+          "first_comment": "#PhuQuoc #PhuQuocCafe #ThingsToDoPhuQuoc #VisitVietnam #VietnamTravel #CoffeeVietnam #PhuQuocTips"
+        },
+        "instagram": {
+          "caption": "POV: you walked into Tarapaca Cafe and didn't leave for two hours. 4.7★, 756 reviews, Trần Hưng Đạo. Tag your travel buddy.",
+          "video_caption": "First sip. You're staying longer than planned. Tarapaca Cafe, Phu Quoc. 4.7 stars doesn't lie.",
+          "hashtags": "#PhuQuocCafe #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #CoffeeVietnam #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "Walked in for one coffee. Left two hours later. Tarapaca Cafe is that spot. #PhuQuoc #PhuQuocCafe #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "POV: best café in Phu Quoc",
+          "scenes": [
+            "Exterior shot: Trần Hưng Đạo street sign visible",
+            "Push through the café door, slow motion",
+            "Barista pulls espresso, steam rising close-up",
+            "Cup placed on table, hands wrap around it",
+            "Wide shot: full café interior, relaxed crowd"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJj0CLlcuTpzERosWOlPYPO2k",
+      "placeName": "Sora & Umi",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-11-29-RosWOlPYPO2k-0.jpg",
+        "out/media/2026-11-29-RosWOlPYPO2k-1.jpg",
+        "out/media/2026-11-29-RosWOlPYPO2k-2.jpg",
+        "out/media/2026-11-29-RosWOlPYPO2k-3.jpg",
+        "out/media/2026-11-29-RosWOlPYPO2k-4.jpg",
+        "out/media/2026-11-29-RosWOlPYPO2k-5.jpg",
+        "out/media/2026-11-29-RosWOlPYPO2k-6.jpg",
+        "out/media/2026-11-29-RosWOlPYPO2k-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "EMOTIONAL_HIT",
+        "facebook": {
+          "caption": "Some restaurants you eat at. Some you remember for years. Sora & Umi at InterContinental's Bãi Trường property is the second kind. Asian cuisine, ocean setting, 4.9 stars across 738 reviews. That rating doesn't happen by accident. Book a table, slow down, eat well. Save this for your Phu Quoc trip.",
+          "video_caption": "Chopsticks down. Ocean in front. This is Sora & Umi inside InterContinental Phu Quoc Long Beach Resort on Bãi Trường. 4.9 stars. 738 people didn't lie. Tag your travel buddy.",
+          "first_comment": "#PhuQuoc #PhuQuocRestaurants #PhuQuocFood #VisitVietnam #TravelTips #AsianFood #VietnamTravel"
+        },
+        "instagram": {
+          "caption": "Some meals you forget. This one stays with you. Sora & Umi, Bãi Trường. 4.9★, 738 reviews. Save this for your Phu Quoc trip.",
+          "video_caption": "Ocean view. Asian flavors. 4.9 stars. Sora & Umi on Bãi Trường hits different. Tag your travel buddy.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocResort"
+        },
+        "tiktok": {
+          "caption": "4.9 stars. 738 reviews. Sora & Umi on Bãi Trường just reset my restaurant standards. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "This meal will stay with you.",
+          "scenes": [
+            "Wide shot: ocean horizon from dining terrace",
+            "Close-up: chopsticks lifting dish slowly",
+            "Pan across full table spread",
+            "Cut to 4.9★ review screen on phone",
+            "Final shot: last bite, person exhales, smiles"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJHalrczGMpzER22lEwxlew40",
+      "placeName": "Quoc An Pearl",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-11-29-R22lEwxlew40-0.jpg",
+        "out/media/2026-11-29-R22lEwxlew40-1.jpg",
+        "out/media/2026-11-29-R22lEwxlew40-2.jpg",
+        "out/media/2026-11-29-R22lEwxlew40-3.jpg",
+        "out/media/2026-11-29-R22lEwxlew40-4.jpg",
+        "out/media/2026-11-29-R22lEwxlew40-5.jpg",
+        "out/media/2026-11-29-R22lEwxlew40-6.jpg",
+        "out/media/2026-11-29-R22lEwxlew40-7.jpg"
+      ],
+      "videoPath": "out/media/2026-11-29-R22lEwxlew40.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "1,134 reviews on a jewelry store in Phu Quoc. That number stopped me mid-scroll.\n\nQuoc An Pearl sits in Khu phố Suối Mây and pulls in a 4.1-star rating across over a thousand buyers. Pearl jewelry direct from Vietnam's pearl island. That's not a coincidence.\n\nIf pearls are on your shopping list, this is the spot locals and tourists keep coming back to rate.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Walk through Quoc An Pearl in Khu phố Suối Mây. 1,134 reviews. Pearl jewelry straight from the island that grows them. Watch how the pieces catch the light.",
+          "first_comment": "#PhuQuoc #PhuQuocShopping #PhuQuocTips #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "1,134 reviews on a jewelry store. Phu Quoc delivers again.\n\nQuoc An Pearl, Khu phố Suối Mây. Pearls. Source island. Save this.",
+          "video_caption": "Pearl shopping in Phu Quoc. 1,134 reviews point here. Quoc An Pearl, Khu phố Suối Mây.",
+          "hashtags": "#PhuQuocShopping #PhuQuocTips #PhuQuocPearls #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "1,134 reviews on a pearl shop in Phu Quoc 👀 Quoc An Pearl delivers. #PhuQuoc #PhuQuocShopping #PhuQuocTips #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "1,134 reviews. One jewelry store.",
+          "scenes": [
+            "Pan across storefront sign: Quoc An Pearl",
+            "Close-up: pearl strands under display glass",
+            "Hands lifting a pearl necklace to light",
+            "Wide shot: busy shop floor, customers browsing",
+            "Text overlay: 4.1 stars, 1,134 reviews"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    }
+  ]
+}

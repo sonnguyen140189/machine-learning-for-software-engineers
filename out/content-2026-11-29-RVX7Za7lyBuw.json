@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you stop at a random spot on Đường Trần Hưng Đạo and it turns out to be one of the best meals on the island.\n\nLa Place coffee and eatery Phu Quoc. 4.7 stars across 557 reviews. Budget around $15-30 per person and you walk out full and happy.\n\nCoffee, food, good vibes. No resort markup. Save this for your Phu Quoc trip.",
+    "video_caption": "Sat down not expecting much. The food arrived and I stopped talking mid-sentence. La Place coffee and eatery Phu Quoc, 4.7 stars, $15-30 a head. Add it to the list.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: random stop on Đường Trần Hưng Đạo. 4.7 stars. 557 people were right.\n\nLa Place coffee and eatery Phu Quoc. $15-30/head. Tag your travel buddy.",
+    "video_caption": "Ordered coffee. Stayed for the food. La Place Phu Quoc hits different at $15-30 a head.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocCafe #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodTravel"
+  },
+  "tiktok": {
+    "caption": "Stopped here by accident. 4.7 stars and 557 reviews later I get why. La Place Phu Quoc #PhuQuoc #PhuQuocFood #PhuQuocTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "POV: best meal of the trip",
+    "scenes": [
+      "Pan across the cafe exterior on Đường Trần Hưng Đạo",
+      "Close-up: coffee poured, steam rising",
+      "Food plates landing on the table",
+      "Fork breaks into the dish, slow pull-back",
+      "Show Google rating 4.7, 557 reviews on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

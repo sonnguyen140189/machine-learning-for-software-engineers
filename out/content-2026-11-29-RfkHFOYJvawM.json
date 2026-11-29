@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you duck into a café on Trần Hưng Đạo and forget you're in a beach town. Tarapaca Cafe pulls 4.7 stars across 756 reviews for a reason. Good coffee, real atmosphere, no resort markup. Budget around $15-30 a head. Save this for your Phu Quoc trip.",
+    "video_caption": "Cup hits the table. City-café energy in the middle of Phu Quoc. Tarapaca Cafe on Trần Hưng Đạo is not what you expect. 4.7 stars. 756 reviews. Go find out why.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #ThingsToDoPhuQuoc #VisitVietnam #VietnamTravel #CoffeeVietnam #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "POV: you walked into Tarapaca Cafe and didn't leave for two hours. 4.7★, 756 reviews, Trần Hưng Đạo. Tag your travel buddy.",
+    "video_caption": "First sip. You're staying longer than planned. Tarapaca Cafe, Phu Quoc. 4.7 stars doesn't lie.",
+    "hashtags": "#PhuQuocCafe #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #CoffeeVietnam #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Walked in for one coffee. Left two hours later. Tarapaca Cafe is that spot. #PhuQuoc #PhuQuocCafe #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "POV: best café in Phu Quoc",
+    "scenes": [
+      "Exterior shot: Trần Hưng Đạo street sign visible",
+      "Push through the café door, slow motion",
+      "Barista pulls espresso, steam rising close-up",
+      "Cup placed on table, hands wrap around it",
+      "Wide shot: full café interior, relaxed crowd"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

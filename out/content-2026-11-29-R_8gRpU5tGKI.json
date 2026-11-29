@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "1,208 reviews. 4.7 stars. For a vegetarian café on a backstreet in Cửa Lấp.\n\nNora's Cafe - Restaurant is doing something right. Fresh plates, real flavors, $15-30 a head. No meat, no compromise.\n\nIf you think plant-based in Phu Quoc means sad salads, this place will change your mind fast.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "4.7 stars from 1,208 people at a vegetarian spot in Phu Quoc. Watch what lands on the table at Nora's Cafe - Restaurant and tell me you're not hungry.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #VegetarianTravel #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "1,208 reviews. 4.7 stars. Vegetarian café in Phu Quoc.\nNora's Cafe - Restaurant hits different. $15-30 a head. Tag your travel buddy.",
+    "video_caption": "4.7 stars earned one plate at a time. Nora's Cafe - Restaurant is the vegetarian spot Phu Quoc didn't tell you about.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #VegetarianTravel #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "1,208 reviews. 4.7 stars. Vegetarian in Phu Quoc. Nora's hits. #PhuQuoc #PhuQuocFood #VegetarianTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "1,208 reviews. Vegetarian.",
+    "scenes": [
+      "Pan down alley sign: Nora's Cafe",
+      "Hands lifting colorful veggie plate",
+      "Close-up: sauce poured over fresh bowl",
+      "Wide shot: cozy cafe interior, full tables",
+      "Receipt reveal: under $30 per person"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

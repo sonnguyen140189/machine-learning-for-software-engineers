@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes a bad travel day.\n\nHAPPY BEAR Live Music Bar & Bistro on Đường Trần Hưng Đạo hits different at night. Live band. Cold drinks. The kind of crowd that makes you forget you were tired.\n\n4.9 stars from 338 reviews. That's not luck, that's consistency.\n\nPhu Quoc nightlife doesn't have to mean tourist traps. This is the real version.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Band's already playing. Drinks are cold. 4.9 stars from 338 people who came back and said yes. HAPPY BEAR Live Music Bar & Bistro is what Phu Quoc nights should feel like.",
+    "first_comment": "#PhuQuoc #PhuQuocNightlife #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "This place fixes a bad travel day. Live music. Cold drinks. 4.9★ from 338 reviews.\n\nHAPPY BEAR Live Music Bar & Bistro, Phu Quoc.\n\nTag your travel buddy.",
+    "video_caption": "Band's on. Crowd's warm. 4.9 stars. HAPPY BEAR Live Music Bar & Bistro is your Phu Quoc night sorted.",
+    "hashtags": "#PhuQuocNightlife #PhuQuocBar #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #LiveMusic"
+  },
+  "tiktok": {
+    "caption": "Phu Quoc nights hit different here. 4.9★ 338 reviews. Live music every night. #PhuQuoc #PhuQuocNightlife #TravelTips"
+  },
+  "video_script": {
+    "hook": "This fixes a bad travel day.",
+    "scenes": [
+      "Exterior sign lit up at night",
+      "Band performing on stage, crowd swaying",
+      "Bartender sliding cold drinks across bar",
+      "Wide crowd shot, mix of locals and tourists",
+      "Close-up: 4.9★ review screen on phone"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

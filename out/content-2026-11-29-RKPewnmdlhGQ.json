@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "Walked down a temple alley on Đường Trần Hưng Đạo and found Lemongrass Restaurant. 1,390 reviews. 4.6 stars. No sign out front screaming at tourists. Just locals, good food, and $15-30 a head for a full sit-down meal. That alley earns its detour. Save this for your Phu Quoc trip.",
+    "video_caption": "Down a temple alley in Cửa Lấp, this family restaurant is pulling 4.6 stars from 1,390 reviews. Watch the food land on the table. Worth every wrong turn.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Took a wrong turn down a temple alley. Found Lemongrass Restaurant. 4.6★, 1,390 reviews, $15-30/head. Don't skip this one.",
+    "video_caption": "Temple alley. Family restaurant. 4.6 stars. The food does the talking.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodInVietnam"
+  },
+  "tiktok": {
+    "caption": "Wrong turn, right restaurant. Lemongrass in Cửa Lấp hits different. 4.6★ 1,390 reviews. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Took a wrong turn. Found this.",
+    "scenes": [
+      "Pan down narrow temple alley entrance",
+      "Reveal Lemongrass Restaurant signage",
+      "Packed tables, family dining in action",
+      "Close-up: dishes landing on the table",
+      "Cut to 4.6★ review screen, 1,390 count"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
