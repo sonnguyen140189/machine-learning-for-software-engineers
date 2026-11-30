@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes burnout.\n\nTiên Sơn Đỉnh sits above the noise of Phu Quoc and gives you back something you didn't know you lost. 4.8 stars across 447 reviews. That's not luck. That's a place people feel compelled to tell others about.\n\nGet up here before the crowds catch on.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "447 people rated this 4.8 stars. Watch why. Tiên Sơn Đỉnh delivers the kind of view that makes you put your phone down, then immediately pick it back up to film it.",
+    "first_comment": "#PhuQuoc #PhuQuocAttractions #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "This place fixes burnout. Tiên Sơn Đỉnh, 4.8★, 447 reviews. Phu Quoc from above hits different.\n\nSave this for your trip.",
+    "video_caption": "POV: you climbed to Tiên Sơn Đỉnh and forgot every resort existed. 4.8★ for a reason.",
+    "hashtags": "#PhuQuocTips #PhuQuocAttractions #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Tiên Sơn Đỉnh just reset my entire nervous system. 4.8★ 447 reviews. Go. #PhuQuoc #PhuQuocTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "This place fixes burnout.",
+    "scenes": [
+      "Winding path climbing toward the peak",
+      "Treetops dropping away below camera",
+      "Wide shot: coastline stretches both directions",
+      "Slow pan across 447-review rating on screen",
+      "Visitor stands silent, phone lowered"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

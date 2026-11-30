@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "706 reviews. 4.1 stars. And Suoi Tranh Waterfall still isn't on most tourists' itineraries.\n\nThis is one of the few natural waterfalls you can actually reach on Phu Quoc. Walk the trail, hear the water before you see it, then cool off in the pools below. No beach club. No cocktail menu. Just the real island.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Water crashing down rock in the middle of Phu Quoc. 706 people rated this spot and tourists keep walking past it. Suoi Tranh Waterfall deserves a morning on your itinerary.",
+    "first_comment": "#PhuQuoc #PhuQuocNature #ThingsToDoPhuQuoc #VisitVietnam #VietnamTravel #PhuQuocTips #TravelTips"
+  },
+  "instagram": {
+    "caption": "706 reviews. Still not on your Phu Quoc list?\n\nSuoi Tranh Waterfall is the real island, no beach club required. Save this.",
+    "video_caption": "Waterfall sound hits different when you've only seen resort pools. Suoi Tranh, Phu Quoc. Worth every step.",
+    "hashtags": "#PhuQuocNature #PhuQuocWaterfall #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocIsland"
+  },
+  "tiktok": {
+    "caption": "706 reviews and tourists still skip Suoi Tranh Waterfall. Don't be that person. #PhuQuoc #PhuQuocNature #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "706 reviews. Still empty.",
+    "scenes": [
+      "Trail entrance sign, dense jungle",
+      "Feet walking root-covered path",
+      "Water sound before waterfall appears",
+      "Wide shot: full waterfall cascade",
+      "Close-up: hands in cool pool water",
+      "Pull back: solo visitor, no crowds"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you took the trail nobody told you about and found Suối Đá Bàn.\n\nFlat granite boulders. Clear stream running through them. Zero crowds if you go early.\n\nThis is the Phu Quoc that doesn't show up on the resort map. 4.5 stars from 93 people who made the same wrong turn.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Jumping boulder to boulder above a clear jungle stream. That's Suối Đá Bàn, and it looks nothing like the beach posts. 4.5 stars. Bring water shoes. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocNationalPark #ThingsToDoPhuQuoc #VisitVietnam #TravelTips #VietnamTravel #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "POV: you took the jungle trail and found Suối Đá Bàn.\n\nGranite slabs. Crystal stream. No resort crowds. 4.5★\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Flat rocks. Clear water. No one else here. Suối Đá Bàn hits different when the trail is yours.",
+    "hashtags": "#PhuQuocNationalPark #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocIsland #VisitVietnam #NatureVietnam"
+  },
+  "tiktok": {
+    "caption": "Took the wrong trail and found Suối Đá Bàn. Worth every step. #PhuQuoc #VietnamTravel #PhuQuocTips #HiddenPhuQuoc #TravelTips"
+  },
+  "video_script": {
+    "hook": "POV: you found Suối Đá Bàn",
+    "scenes": [
+      "Trail entrance, dense jungle canopy",
+      "Feet stepping onto first granite slab",
+      "Wide shot: boulder field meets stream",
+      "Close-up: clear water rushing over rock",
+      "Person sitting on flat rock, no crowds",
+      "Pull back to reveal full stream vista"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

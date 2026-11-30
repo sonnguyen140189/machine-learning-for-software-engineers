@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "Took the road toward Gành Gió and almost turned back. Didn't. Found Seana coffee & More instead.\n\n4.8 stars. 84 reviews. A coffee shop on a road most tourists never drive.\n\nThe kind of place where your order arrives slow and nobody rushes you out. Exactly what Phu Quoc should feel like outside the resort strip.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the road to Gành Gió turn into this. Seana coffee & More, 4.8 stars, way off the tourist path. Your next slow morning in Phu Quoc starts here.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Took a wrong turn toward Gành Gió. Found Seana coffee & More. 4.8 stars. No regrets.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "POV: you stop at Seana coffee & More on the road to Gành Gió. 4.8 stars. Zero crowds. Perfect.",
+    "hashtags": "#PhuQuocCafe #PhuQuocTips #PhuQuocFood #VietnamTravel #TravelTips #TravelReels #CoffeeShop"
+  },
+  "tiktok": {
+    "caption": "POV: wrong turn. Best coffee stop in Phu Quoc. 4.8★ and barely anyone knows it. #PhuQuoc #PhuQuocCafe #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "POV: you almost drove past this.",
+    "scenes": [
+      "Exterior shot: quiet road to Gành Gió",
+      "Pull into Seana coffee & More entrance",
+      "Wide shot: empty seats, calm atmosphere",
+      "Close-up: coffee order arriving at table",
+      "Show Google Maps pin on D. Đông - Cửa Cạn"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

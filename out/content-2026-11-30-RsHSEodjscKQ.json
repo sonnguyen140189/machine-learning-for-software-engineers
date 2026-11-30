@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "536 reviews. 4.1 stars. And most tourists on the island have never heard of Suối Đá Bàn.\n\nThis eco-resort sits around a natural rock stream, the kind of place locals bring their families on weekends while the beach crowds fight for sun loungers.\n\nIf your Phu Quoc trip is starting to feel like every other beach trip, this is the reset.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Water rushing over flat rocks, shade everywhere, zero resort noise. This is Suối Đá Bàn, and 536 people rated it 4.1 stars for a reason. Worth the detour.",
+    "first_comment": "#PhuQuoc #PhuQuocNature #ThingsToDoPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "536 reviews. 4.1 stars. Most tourists walk straight past Suối Đá Bàn.\n\nNatural rock streams. Local crowds. Zero resort energy. Tag your travel buddy.",
+    "video_caption": "Rock streams, jungle shade, local families. Suối Đá Bàn hits different when every beach looks the same.",
+    "hashtags": "#PhuQuocNature #PhuQuocTips #SuoiDaBan #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocIsland"
+  },
+  "tiktok": {
+    "caption": "536 reviews and tourists still skip this. Suối Đá Bàn deserves better. #PhuQuoc #PhuQuocNature #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "536 reviews. Still empty.",
+    "scenes": [
+      "Aerial pan over jungle canopy",
+      "Close-up: water sliding over flat rocks",
+      "Families wading in shallow stream",
+      "Wide shot: shaded rock pools, no crowds",
+      "Text overlay: 4.1 stars, 536 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

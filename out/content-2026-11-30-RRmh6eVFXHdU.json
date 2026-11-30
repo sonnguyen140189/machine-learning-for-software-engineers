@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you stop chasing beaches for one afternoon and find this. Duong Dong Lake sits right in the middle of Phu Quoc's main town, and most tourists walk straight past it. It's a 4.1-star sports activity spot with a local crowd, open water, and zero resort pricing. Swap the sunbed for something different. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch what happens when you skip the beach for a day. Duong Dong Lake, Phu Quoc town. Local energy, open water, 4.1 stars. Most visitors never stop here. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocActivities #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: you found the lake tourists keep skipping. Duong Dong Lake, right in town. 4.1 stars, local crowd, zero fuss. Save this.",
+    "video_caption": "Stopped here on a whim. Duong Dong Lake hits different when every other tourist is at the beach.",
+    "hashtags": "#PhuQuocActivities #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Took a wrong turn in Phu Quoc town. Found Duong Dong Lake. 4.1 stars and nobody talks about it. #PhuQuoc #PhuQuocTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Took a wrong turn. Found this.",
+    "scenes": [
+      "Aerial pan over Duong Dong Lake",
+      "Locals arriving at the waterfront",
+      "Wide shot of open water activity",
+      "Close-up of calm lake surface",
+      "Contrast cut: packed beach vs empty lake"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "820 people rated this 4.6 stars. And most tourists walk right past it.\n\nVinwonders Fountain inside VinWonders Phu Quoc is one of those spots that hits different at night. Water, light, and music synced together in a way that stops you mid-step.\n\nIf you're already paying for the park, this is free. No extra ticket. Just show up and watch.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Water syncing with music and light at VinWonders Fountain, Phu Quoc. 820 reviews. 4.6 stars. Already inside the park? Don't skip this. Save this for your trip.",
+    "first_comment": "#PhuQuoc #PhuQuocThingsToDo #VinWondersPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "4.6 stars. 820 reviews. VinWonders Fountain hits different after dark.\n\nAlready in the park? Don't skip this. Tag your travel buddy.",
+    "video_caption": "Water, lights, music in sync. VinWonders Fountain, Phu Quoc. 820 reviews say don't walk past this.",
+    "hashtags": "#PhuQuocThingsToDo #VinWondersPhuQuoc #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocAttractions"
+  },
+  "tiktok": {
+    "caption": "820 reviews. 4.6 stars. VinWonders Fountain goes OFF at night. Don't skip it. #PhuQuoc #VinWondersPhuQuoc #VietnamTravel #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "4.6★ 820 reviews. Worth it?",
+    "scenes": [
+      "Wide shot: fountain off, crowd waiting",
+      "Water jets fire up in sequence",
+      "Lights shift colors across the water",
+      "Music kicks in, crowd reacts",
+      "Close-up: water arcs perfectly timed"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

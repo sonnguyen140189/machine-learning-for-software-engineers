@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you took a wrong turn in Phu Quoc and found a waterfall. Fairy Waterfall is real, it's rated 4.3 stars across 237 reviews, and most tourists drive straight past it. Jungle trail, cool water, zero resort crowds. This is what the island looks like before the beach chairs show up. Save this for your Phu Quoc trip.",
+    "video_caption": "Stepping into Fairy Waterfall while everyone else is at the beach. Cool water, jungle canopy, 237 people rated it 4.3 stars. Find it before the crowds do.",
+    "first_comment": "#PhuQuoc #PhuQuocWaterfall #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocTips #VietnamTravel #TravelTips"
+  },
+  "instagram": {
+    "caption": "Took a wrong turn. Found Fairy Waterfall. 4.3 stars, 237 reviews, zero resort energy. Tag your travel buddy.",
+    "video_caption": "Fairy Waterfall hits different when the trail is empty. Cool water. Jungle canopy. Go early.",
+    "hashtags": "#PhuQuocWaterfall #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocNature #VisitVietnam"
+  },
+  "tiktok": {
+    "caption": "POV: found Fairy Waterfall while everyone else queued for the beach. 4.3★, 237 reviews. #PhuQuoc #PhuQuocWaterfall #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "POV: wrong turn. Found this.",
+    "scenes": [
+      "Dirt trail cuts into jungle canopy",
+      "Roots and rocks underfoot, light filters through",
+      "Waterfall appears around a bend",
+      "Hand reaches into cool falling water",
+      "Wide shot: no crowds, just mist"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
