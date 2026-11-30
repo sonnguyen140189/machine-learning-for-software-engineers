@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJZ92iGQCLpzER_8noAX_Wcvs",
+    "ChIJ4b-mBReLpzERO-pqk4mlARM",
+    "ChIJoVjpabeNpzERP8XEX6ZMUic",
+    "ChIJsWqZg7gfCDERVA6dihKWpho",
+    "ChIJw9DS5DofCDERIiLSz3fmVKY",
+    "ChIJ4QSQI2yJpzERRmh6eVFXHdU",
+    "ChIJ-0XGzouOpzERbbOfSGDmmuU",
+    "ChIJqR3vbQCJpzERyD9DA0Mcihs",
+    "ChIJwaXLFgyJpzERsHSEodjscKQ",
+    "ChIJyUtXhYCPpzERS0pgKYm7hu4",
+    "ChIJCxSJFRGPpzERvq1ZTl4QO8c",
+    "ChIJd8N-u3CPpzERe2DX-mg_nWE",
     "ChIJHalrczGMpzER22lEwxlew40",
     "ChIJj0CLlcuTpzERosWOlPYPO2k",
     "ChIJBZASQZ6NpzERfkHFOYJvawM",
@@ -187,21 +199,189 @@
     "ChIJbYvoSyqNpzER-Damlo13tio",
     "ChIJH_PX_b6VpzERKTtTpGV5YXk",
     "ChIJ63dtv_KNpzERT8Yrx7sqVqs",
-    "ChIJ-1kNliGLpzERgYpHWiHbxf4",
-    "ChIJz-qKmxCLpzERSo4Oja1dZFo",
-    "ChIJFUbrywqVpzERZ-766zaQ1NE",
-    "ChIJM7ZmjUmNpzERLAWS1d-uWFA",
-    "ChIJ-y3_pUSLpzERdA_J9w9GuiM",
-    "ChIJaV6sC_KLpzERlAdjMI0q54s",
-    "ChIJCcDXjO2NpzERpuULcuYBz_U",
-    "ChIJqd0nQ8SNpzERSxVeIRn2Aes",
-    "ChIJhwi1TFqTpzERiZQmfO7PxUY",
-    "ChIJoXjKmgSNpzERianh5FZP7WE",
-    "ChIJB4_swjiNpzER0vsGaMBGTxg",
-    "ChIJHaad39SNpzERxyH_xEG63Kg",
-    "ChIJuV0Hp8KNpzER0WP9kmtfxoo"
+    "ChIJ-1kNliGLpzERgYpHWiHbxf4"
   ],
   "history": [
+    {
+      "date": "2026-11-30",
+      "placeId": "ChIJZ92iGQCLpzER_8noAX_Wcvs",
+      "placeName": "Seana coffee & More",
+      "results": {
+        "facebookVideo": {
+          "id": "29427292766920256"
+        },
+        "instagramReel": {
+          "id": "17901668001655051"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "placeId": "ChIJ4b-mBReLpzERO-pqk4mlARM",
+      "placeName": "Tree House Phu Quoc Restaurant and Coffee",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122135758821313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18653929516006750"
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "placeId": "ChIJoVjpabeNpzERP8XEX6ZMUic",
+      "placeName": "Swing Pier",
+      "results": {
+        "facebookVideo": {
+          "id": "1769133767529292"
+        },
+        "instagramReel": {
+          "id": "18136013365754537"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "placeId": "ChIJsWqZg7gfCDERVA6dihKWpho",
+      "placeName": "Vinwonders Fountain",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122135757783313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18123037825950823"
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "placeId": "ChIJw9DS5DofCDERIiLSz3fmVKY",
+      "placeName": "Cầu Ánh Sáng (Bridge of Light)",
+      "results": {
+        "facebookVideo": {
+          "id": "2091339884920818"
+        },
+        "instagramReel": {
+          "id": "18364226047219849"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "placeId": "ChIJ4QSQI2yJpzERRmh6eVFXHdU",
+      "placeName": "Duong Dong Lake",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122135756709313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18030992882699142"
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "placeId": "ChIJ-0XGzouOpzERbbOfSGDmmuU",
+      "placeName": "Tiên Sơn Đỉnh",
+      "results": {
+        "facebookVideo": {
+          "id": "1094335073665179"
+        },
+        "instagramReel": {
+          "id": "18117244976133690"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "placeId": "ChIJqR3vbQCJpzERyD9DA0Mcihs",
+      "placeName": "Suối Đá Bàn",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122135755587313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18142274395727861"
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "placeId": "ChIJwaXLFgyJpzERsHSEodjscKQ",
+      "placeName": "Khu du lịch sinh thái (Suối Đá Bàn)",
+      "results": {
+        "facebookVideo": {
+          "id": "2218067109060851"
+        },
+        "instagramReel": {
+          "id": "18110661392371561"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "placeId": "ChIJyUtXhYCPpzERS0pgKYm7hu4",
+      "placeName": "Khu du lịch Suối Tranh",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122135754441313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18120312260012557"
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "placeId": "ChIJCxSJFRGPpzERvq1ZTl4QO8c",
+      "placeName": "Fairy Waterfall",
+      "results": {
+        "facebookVideo": {
+          "id": "1863547878167295"
+        },
+        "instagramReel": {
+          "id": "18098763443171936"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "placeId": "ChIJd8N-u3CPpzERe2DX-mg_nWE",
+      "placeName": "Suoi Tranh Waterfall",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122135753379313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18118698341625429"
+        }
+      }
+    },
     {
       "date": "2026-11-29",
       "placeId": "ChIJHalrczGMpzER22lEwxlew40",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "id": "18154274398530027"
-        }
-      }
-    },
-    {
-      "date": "2026-11-13",
-      "placeId": "ChIJz-qKmxCLpzERSo4Oja1dZFo",
-      "placeName": "Mai Jo Restaurant",
-      "results": {
-        "facebookVideo": {
-          "id": "4673142416337273"
-        },
-        "instagramReel": {
-          "id": "17900030439613154"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-13",
-      "placeId": "ChIJFUbrywqVpzERZ-766zaQ1NE",
-      "placeName": "Mare",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133365787313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18118347710111073"
-        }
-      }
-    },
-    {
-      "date": "2026-11-13",
-      "placeId": "ChIJM7ZmjUmNpzERLAWS1d-uWFA",
-      "placeName": "NINH KITCHEN - VIETNAMESE CUISINE",
-      "results": {
-        "facebookVideo": {
-          "id": "1891284341876475"
-        },
-        "instagramReel": {
-          "id": "18128561836908098"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-13",
-      "placeId": "ChIJ-y3_pUSLpzERdA_J9w9GuiM",
-      "placeName": "FUSION Treats",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133364743313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18080231516584961"
-        }
-      }
-    },
-    {
-      "date": "2026-11-12",
-      "placeId": "ChIJaV6sC_KLpzERlAdjMI0q54s",
-      "placeName": "Kayaking Dynasty",
-      "results": {
-        "facebookVideo": {
-          "id": "3855416561263719"
-        },
-        "instagramReel": {
-          "id": "17958400236271011"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-12",
-      "placeId": "ChIJCcDXjO2NpzERpuULcuYBz_U",
-      "placeName": "Thuê cano riêng -FISHING TOUR",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133222705313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17931292644425047"
-        }
-      }
-    },
-    {
-      "date": "2026-11-12",
-      "placeId": "ChIJqd0nQ8SNpzERSxVeIRn2Aes",
-      "placeName": "Phu Quoc Local Guide - Snorkeling and Scuba Diving",
-      "results": {
-        "facebookVideo": {
-          "id": "1115845068090317"
-        },
-        "instagramReel": {
-          "id": "17940058557127542"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-12",
-      "placeId": "ChIJhwi1TFqTpzERiZQmfO7PxUY",
-      "placeName": "Rooty Trip Phú Quốc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133221577313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18027310283877196"
-        }
-      }
-    },
-    {
-      "date": "2026-11-12",
-      "placeId": "ChIJoXjKmgSNpzERianh5FZP7WE",
-      "placeName": "Kimie's Tours - Phu Quoc snorkeling",
-      "results": {
-        "facebookVideo": {
-          "id": "1737977757303113"
-        },
-        "instagramReel": {
-          "id": "18361236010219168"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-12",
-      "placeId": "ChIJB4_swjiNpzER0vsGaMBGTxg",
-      "placeName": "Onbird Phu Quoc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133220671313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18085758629346209"
-        }
-      }
-    },
-    {
-      "date": "2026-11-12",
-      "placeId": "ChIJHaad39SNpzERxyH_xEG63Kg",
-      "placeName": "Pacific Boat",
-      "results": {
-        "facebookVideo": {
-          "id": "1907459813569355"
-        },
-        "instagramReel": {
-          "id": "17911144572604333"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-12",
-      "placeId": "ChIJuV0Hp8KNpzER0WP9kmtfxoo",
-      "placeName": "Into The Blue - Phu Quoc Snorkeling Boat Trip",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133219669313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18110891222369380"
         }
       }
     }
