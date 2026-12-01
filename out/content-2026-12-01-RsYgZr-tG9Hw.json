@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists walk through Chợ đêm Phú Quốc once and leave. Locals come back every week. The difference? They know which stalls to hit. Fresh seafood grilled to order. Fruit you've never seen before. Street food under $3. Skip the resort dinner and come here instead. 6,762 reviews at 4.0 stars. This market earns it. Save this for your Phu Quoc trip.",
+    "video_caption": "Grilled squid, neon lights, and zero tourists staring at a menu they can't read. Chợ đêm Phú Quốc hits different when you just point and eat. This is where the night starts.",
+    "first_comment": "#PhuQuoc #PhuQuocNightMarket #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "Tourists leave. Locals stay. Chợ đêm Phú Quốc, 6,762 reviews, 4.0 stars. Come hungry. Tag your travel buddy.",
+    "video_caption": "Point at something. Pay almost nothing. Eat immediately. Chợ đêm Phú Quốc does not miss.",
+    "hashtags": "#PhuQuocNightMarket #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #StreetFoodVietnam"
+  },
+  "tiktok": {
+    "caption": "What the resort staff actually eat after their shift. Chợ đêm Phú Quốc, every night. #PhuQuoc #PhuQuocFood #VietnamStreetFood #NightMarket"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this.",
+    "scenes": [
+      "Aerial pan over lit market stalls at night",
+      "Vendor grills whole squid on open flame",
+      "Close-up: steaming bowl handed across counter",
+      "Crowd of locals eating at plastic tables",
+      "Hands pointing at unfamiliar tropical fruit",
+      "Wide shot: neon signs, full market in motion"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

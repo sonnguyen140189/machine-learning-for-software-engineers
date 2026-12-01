@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "SHOCK_PRICE",
+  "facebook": {
+    "caption": "Under $30 for a full seafood spread in Phu Quoc. That's Huong Bien Restaurant on 1 Võ Thị Sáu doing the work. 807 reviews and a 4.7 rating back it up. Fresh catch, Vietnamese classics, prices that make no sense for how good the food is. This is the spot locals and repeat visitors keep returning to. Save this for your Phu Quoc trip.",
+    "video_caption": "Plates hitting the table at Huong Bien Restaurant and the bill still coming in under $30. 4.7 stars, 807 reviews, and seafood this fresh. Phu Quoc delivers again.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocSeafood #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Under $30 for a full seafood spread. Huong Bien Restaurant, 4.7★ from 807 reviews. Phu Quoc pricing hits different. Save this for your trip.",
+    "video_caption": "Fresh seafood. $30 max. 4.7 stars. Huong Bien Restaurant is doing something special. Tag your travel buddy.",
+    "hashtags": "#PhuQuocFood #PhuQuocSeafood #PhuQuocRestaurants #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "Full seafood dinner under $30 in Phu Quoc. Huong Bien Restaurant. 4.7★. 807 reviews. No debate. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "Full seafood meal. Under $30.",
+    "scenes": [
+      "Exterior shot of 1 Võ Thị Sáu entrance",
+      "Busy tables, plates arriving fast",
+      "Close-up: whole grilled fish landing",
+      "Close-up: shellfish, dipping sauces",
+      "Phone screen showing 4.7★, 807 reviews",
+      "Bill arrives, camera lingers on total"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

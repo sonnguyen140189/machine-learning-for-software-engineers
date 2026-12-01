@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 1,073 reviews. At a seafood spot on Trần Hưng Đạo.\n\nMYLA SEAFOOD keeps showing up in every 'where to eat in Phu Quoc' conversation for a reason. Fresh catch, real portions, the kind of place locals and tourists both actually go back to.\n\n98 Đường Trần Hưng Đạo, Khu phố 7. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch the seafood land on this table. MYLA SEAFOOD. 4.8 stars across 1,073 reviews. 98 Đường Trần Hưng Đạo. This is where you eat tonight.",
+    "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocFood #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.8★ from 1,073 reviews. MYLA SEAFOOD is not a fluke.\n\nFresh catch. Consistent ratings. 98 Đường Trần Hưng Đạo. Save this.",
+    "video_caption": "Plate after plate. MYLA SEAFOOD hits 4.8 stars across 1,073 reviews. Book a table tonight.",
+    "hashtags": "#PhuQuocFood #PhuQuocSeafood #PhuQuocRestaurant #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "4.8★ from 1,073 people. MYLA SEAFOOD is the move. 98 Đường Trần Hưng Đạo #PhuQuoc #PhuQuocFood #SeafoodLovers"
+  },
+  "video_script": {
+    "hook": "4.8★. 1,073 reviews. One restaurant.",
+    "scenes": [
+      "Exterior shot: MYLA SEAFOOD sign",
+      "Staff carrying loaded seafood platters",
+      "Close-up: grilled prawns hitting the table",
+      "Wide shot: packed dining room, full tables",
+      "Text overlay: 98 Đường Trần Hưng Đạo, Phu Quoc"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

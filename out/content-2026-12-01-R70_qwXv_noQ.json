@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you ducked into a side alley off Trần Phú and found Đảo Hải Sản.\n\n4.7 stars. 1,403 reviews. $15-30 a head for fresh seafood in Phu Quoc. That math hits different.\n\nHẻm 111 Trần Phú, Khu 6. Write it down before the crowds figure it out.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Walking into Đảo Hải Sản for the first time. 4.7 stars, $15-30 a head, fresh seafood straight off the boat. Hẻm 111 Trần Phú. This alley is doing serious work.",
+    "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocFood #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #PhuQuocRestaurants"
+  },
+  "instagram": {
+    "caption": "POV: you followed a local into an alley and ended up at Đảo Hải Sản.\n4.7★, 1,403 reviews, $15-30 a head. Tag your travel buddy.",
+    "video_caption": "Fresh seafood. Side alley. 4.7 stars. Đảo Hải Sản earns every review.",
+    "hashtags": "#PhuQuocFood #PhuQuocSeafood #PhuQuocRestaurants #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "Followed an alley in Phu Quoc. Found Đảo Hải Sản. 4.7★ 1,403 reviews. $15-30/head. Worth every step. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "POV: best seafood in a Phu Quoc alley",
+    "scenes": [
+      "Pan down narrow Hẻm 111 alley entrance",
+      "Reveal packed tables, steaming dishes",
+      "Close-up: fresh crab lands on table",
+      "Reaction shot: first bite, eyes wide",
+      "Cut to: 4.7★ review screen capture"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
