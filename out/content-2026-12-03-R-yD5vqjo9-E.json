@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "5.0 stars. 75 reviews. Zero complaints.\n\nBUM Cafe & Food at 139 Đoàn Thị Điểm is pulling a perfect score and people keep coming back. The $$ price range keeps it real: solid food, solid drinks, without the resort markup. Not many cafes in Phu Quoc hold a 5.0 this long. This one does.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the food land on the table at BUM Cafe & Food. Perfect 5.0 rating, 75 reviews in, still no slip. The $$ price point makes it even harder to ignore. 139 Đoàn Thị Điểm. Put it in your map now.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #PhuQuocFood #ThingsToDoPhuQuoc #VisitVietnam #VietnamTravel #TravelTips"
+  },
+  "instagram": {
+    "caption": "5.0 stars. 75 reviews. BUM Cafe & Food hasn't slipped once.\n\n139 Đoàn Thị Điểm. Save it before your trip.",
+    "video_caption": "Food arriving. 5.0 rating holding. BUM Cafe & Food earns every star. 139 Đoàn Thị Điểm, Phu Quoc.",
+    "hashtags": "#PhuQuocCafe #PhuQuocFood #PhuQuocTips #PhúQuốc #VietnamTravel #TravelTips #TravelReels #CafeVibes"
+  },
+  "tiktok": {
+    "caption": "5.0 stars. 75 reviews. No dip. BUM Cafe & Food, Phu Quoc. #PhuQuoc #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "5.0 STARS. 75 REVIEWS.",
+    "scenes": [
+      "Exterior shot: cafe sign at 139 Đoàn Thị Điểm",
+      "Drinks being set on table, close-up",
+      "Food plate lands, steam rising",
+      "Phone screen shows 5.0 rating, 75 reviews",
+      "Wide shot: tables filling with customers"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "SHOCK_PRICE",
+  "facebook": {
+    "caption": "Under $30 for a full night out at House No. 1. Cocktails, atmosphere, 4.8 stars from 833 people. This bar on 58 Đường Bạch Đằng is the kind of place that makes you forget what you paid back home. $15-30 per person. That's it. Save this for your Phu Quoc trip.",
+    "video_caption": "Cocktails pouring. Crowd buzzing. Bill arrives under $30. House No. 1 on 58 Đường Bạch Đằng is what a Phu Quoc night out actually looks like. 4.8 stars. 833 reviews. Go.",
+    "first_comment": "#PhuQuoc #PhuQuocNightlife #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocTips #VietnamBars #TravelTips"
+  },
+  "instagram": {
+    "caption": "$30 max. 4.8 stars. 833 people agree House No. 1 is the bar in Phu Quoc. Save this.",
+    "video_caption": "Bar tab under $30. Night you won't forget. House No. 1 delivers every time.",
+    "hashtags": "#PhuQuocNightlife #PhuQuocBars #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc #VisitVietnam"
+  },
+  "tiktok": {
+    "caption": "Under $30 for THIS bar experience in Phu Quoc? House No. 1 is unreal. #PhuQuoc #PhuQuocNightlife #VietnamTravel #TravelTips #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "Under $30. All night. Phu Quoc.",
+    "scenes": [
+      "Exterior shot: 58 Đường Bạch Đằng sign lit up",
+      "Bartender shaking cocktail, close-up pour",
+      "Crowd filling the bar, energy building",
+      "Wide shot: full atmosphere, people laughing",
+      "Close-up: bill arriving, total under $30"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

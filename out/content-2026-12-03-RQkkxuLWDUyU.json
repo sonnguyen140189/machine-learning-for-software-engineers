@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "7,861 reviews. 4.8 stars. Premier Village Phu Quoc Resort keeps showing up at the top for a reason. Private pool villas, direct beach access, and a resort layout that actually gives you space. Not a crowd. If you're planning a Phu Quoc trip and want one splurge, this is the one people keep coming back to rate. Save this for your Phu Quoc trip.",
+    "video_caption": "4.8 stars across 7,861 reviews. Walk through Premier Village Phu Quoc Resort and you'll see exactly why. Private pools, beachfront villas, zero crowds. This is what a Phu Quoc resort stay actually looks like.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips #VietnamTravel #LuxuryTravel"
+  },
+  "instagram": {
+    "caption": "7,861 reviews. 4.8 stars. Premier Village Phu Quoc Resort earns it. Private pool villas, beachfront access, real space. Save this for your Phu Quoc trip.",
+    "video_caption": "4.8 stars. 7,861 people rated this. Walk through Premier Village Phu Quoc Resort and see why it stacks up.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #LuxuryResort #VisitVietnam #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "4.8 stars and 7,861 reviews. Premier Village Phu Quoc Resort just built different. #PhuQuoc #PhuQuocResort #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "7,861 reviews. 4.8 stars.",
+    "scenes": [
+      "Aerial pan over beachfront villas",
+      "Close-up: private pool, still water",
+      "Walk through open-air villa entrance",
+      "Beach access, no crowds, clear water",
+      "Guest rating screen: 4.8, review count"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "176 reviews. 4.2 stars. And it's a Highlands Coffee in Phú Quốc.\n\nYeah, the chain. But this location on Nguyễn Trung Trực pulls consistent crowds for a reason. AC, reliable Wi-Fi, iced cà phê sữa that actually hits. When you need a break from the beach and your legs are done, this is the move.\n\nPrice range sits at $$. Solid for what you get.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Iced coffee order coming in at Highlands Coffee Nguyễn Trung Trực. AC on full blast, 4.2 stars across 176 reviews. Sometimes the chain is the right call. No shame.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #ThingsToDoPhuQuoc #VisitVietnam #VietnamCoffee #CafeVibes #TravelTips"
+  },
+  "instagram": {
+    "caption": "176 reviews. 4.2 stars. The Highlands Coffee Nguyễn Trung Trực earns it.\n\nAC. Iced coffee. Wi-Fi. Done.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Cold brew landing at Highlands Coffee Nguyễn Trung Trực. 176 people rated this. They were right.",
+    "hashtags": "#PhuQuocCafe #PhuQuocTips #VietnamCoffee #VietnamTravel #TravelTips #TravelReels #CoffeeShop #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "176 reviews on a chain café in Phú Quốc. Here's why it works. #PhuQuoc #VietnamCoffee #PhuQuocTips #TravelTips"
+  },
+  "video_script": {
+    "hook": "176 reviews. Chain café. Worth it.",
+    "scenes": [
+      "Pan across busy café interior, AC vents visible",
+      "Close-up: iced cà phê sữa placed on table",
+      "Wide shot: Nguyễn Trung Trực street through glass window",
+      "Screen recording: 4.2 stars, 176 reviews on maps"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

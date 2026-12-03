@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "SHOCK_PRICE",
+  "facebook": {
+    "caption": "Fresh seafood on Đường Trần Hưng Đạo for $15-30 a head. That's it. That's the post.\n\nAloha Beach Bar is pulling 4.7 stars across 2,200 reviews and the prices still haven't caught up. Grilled, steamed, or straight from the tank. Right on the beach strip in Khu 1, Phú Quốc.\n\nBook a table or just walk in. Either way, don't skip it.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the seafood land on this table. $15-30 per person at Aloha Beach Bar, 4.7 stars, 2,200 people not lying. Đường Trần Hưng Đạo, Khu 1, Phú Quốc. Go.",
+    "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "$15-30 for fresh seafood. 4.7★ from 2,200 reviews. Aloha Beach Bar, Phú Quốc.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Seafood, beach bar, $30 max. Aloha Beach Bar on Đường Trần Hưng Đạo is not a secret. It's just underrated.",
+    "hashtags": "#PhuQuocSeafood #PhuQuocRestaurants #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodieTravel"
+  },
+  "tiktok": {
+    "caption": "Fresh seafood in Phú Quốc under $30. 4.7★ from 2,200 people. Aloha Beach Bar hits. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "$30 seafood. 4.7★. 2,200 reviews.",
+    "scenes": [
+      "Pan across full seafood spread on table",
+      "Close-up: grilled prawns, steam rising",
+      "Wide shot: beachside tables filling up",
+      "Reaction shot: first bite, nod of approval",
+      "Price tag or menu price visible on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

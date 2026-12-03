@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "Some coffee shops just fix something in you.\n\nHi Coffee on 11 Đường Trần Hưng Đạo does that. 4.8 stars across 275 reviews. The kind of place locals return to, not just tourists passing through. Order slow. Stay longer than you planned. Phu Quoc runs at a different pace here.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the cup land on the table. Watch the condensation form. Watch yourself stop checking your phone. Hi Coffee, 11 Đường Trần Hưng Đạo, Phú Quốc. 4.8 stars. 275 people agree. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #CoffeeVietnam #VisitVietnam #TravelTips #PhuQuocTips #VietnamCoffee"
+  },
+  "instagram": {
+    "caption": "This place fixes burnout. Hi Coffee, 4.8★, 275 reviews. Phu Quoc at its quietest.\n\nSave this for your trip.",
+    "video_caption": "Slow pour. No rush. Hi Coffee on Trần Hưng Đạo hits different. 4.8★ and you'll understand why.",
+    "hashtags": "#PhuQuocCafe #PhuQuocTips #CoffeeVietnam #VietnamTravel #TravelTips #TravelReels #PhuQuoc #VietnamCoffee #ThingsToDoPhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Phu Quoc coffee that actually slows you down. 4.8★, 275 reviews. #PhuQuoc #VietnamCoffee #PhuQuocTips #TravelTips"
+  },
+  "video_script": {
+    "hook": "This place fixes burnout.",
+    "scenes": [
+      "Exterior shot: 11 Đường Trần Hưng Đạo sign",
+      "Barista pouring Vietnamese drip coffee",
+      "Cup hits table in slow motion",
+      "Wide shot: calm seating area, few people",
+      "Close-up: 4.8★ rating on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

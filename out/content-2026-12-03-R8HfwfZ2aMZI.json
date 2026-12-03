@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you booked Regent Phu Quoc and now every other hotel feels like a downgrade.\n\n4.9 stars. 1,756 reviews. That's not luck, that's consistency.\n\nKhu Phố Đường Bào puts you away from the crowd, close to the west coast sunsets. The kind of stay you stop scrolling and actually live.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Walking into Regent Phu Quoc for the first time. 4.9 stars. 1,756 people weren't exaggerating. This is what a proper Phu Quoc stay looks like. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: you picked Regent Phu Quoc and ruined all future hotels for yourself.\n\n4.9★, 1,756 reviews. Save this.",
+    "video_caption": "4.9 stars. 1,756 reviews. Regent Phu Quoc just set the bar.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocLife"
+  },
+  "tiktok": {
+    "caption": "POV: Regent Phu Quoc just ruined budget hotels forever. 4.9★, 1,756 reviews. #PhuQuoc #PhuQuocResort #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "POV: best hotel in Phu Quoc",
+    "scenes": [
+      "Drone pulls back over resort grounds",
+      "Slow push through lobby entrance",
+      "Pool at golden hour, no one in frame",
+      "Guest reacts seeing the room view",
+      "Rating card: 4.9★ 1,756 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

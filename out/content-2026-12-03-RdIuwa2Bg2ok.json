@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes burnout.\n\nSunset Beach Bar & Restaurant on Đường Trần Hưng Đạo. Cold drink in hand, feet in the sand, sky turning orange. $15-30 a person gets you food, drinks, and a front-row seat to the best hour of the day.\n\n4.4 stars across 2,602 reviews. The crowd knows.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the sky change color over the water at Sunset Beach Bar & Restaurant. That orange glow hits different when your drink costs $15. 4.4 stars, 2,602 reviews. Book the sunset slot.",
+    "first_comment": "#PhuQuoc #PhuQuocBar #SunsetPhuQuoc #VisitVietnam #TravelTips #PhuQuocRestaurant #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "This place fixes burnout. Sunset Beach Bar & Restaurant. $15-30, 4.4 stars, 2,602 reviews.\n\nTag your travel buddy.",
+    "video_caption": "Sky goes orange. Drink goes cold. Sunset Beach Bar & Restaurant delivers every time.",
+    "hashtags": "#PhuQuocBar #PhuQuocFood #SunsetPhuQuoc #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocRestaurant"
+  },
+  "tiktok": {
+    "caption": "Burnout cure found on Đường Trần Hưng Đạo. 4.4 stars, $15-30 a head. #PhuQuoc #PhuQuocBar #SunsetVibes #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "This place fixes burnout.",
+    "scenes": [
+      "Wide shot: beach bar at golden hour",
+      "Close-up: icy drink sweating in sun",
+      "Pan: crowd watching horizon glow",
+      "Cut: food plate lands on table",
+      "Zoom out: full sky turns deep orange"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
