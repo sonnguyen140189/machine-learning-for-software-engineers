@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJRQVFmFqNpzERu5Sg8_W6Zoo",
+    "ChIJjRr6GAKNpzERbsvxEBPABTc",
+    "ChIJ63dMC3OSpzERKnRGHebGU5E",
+    "ChIJE0W_Mu-NpzER4e-2jmhYJYI",
+    "ChIJCVbqKQCVpzERyNmZl5mrNcU",
+    "ChIJfcl6s46NpzERvFpgYpkmGe0",
+    "ChIJbYvoSyqNpzER-Damlo13tio",
+    "ChIJixiLeACNpzER0bDJkqmR1Ac",
+    "ChIJj9eeH0-XpzERR3O-7B0rxFo",
+    "ChIJR1rvyAmNpzERHEdIhXDMsII",
+    "ChIJTYin0oCMpzERKNvqd3rCAoQ",
+    "ChIJV-4XtMuNpzERGZ71Xi3iZJA",
     "ChIJq31LD1-MpzERdIuwa2Bg2ok",
     "ChIJAz1J0-mNpzERyQ40GMjmouI",
     "ChIJ06-yPMWNpzERvRqJgvDuNe8",
@@ -187,21 +199,189 @@
     "ChIJi-z2ewCNpzER4P73e0T61VE",
     "ChIJf3chCACNpzER9HKozVLUOpA",
     "ChIJYREw3iyNpzER4MEeLlm9Ju4",
-    "ChIJ5eqLUm2NpzERURd3wi62JoM",
-    "ChIJpz2x3xeLpzERgWgyuWd2czk",
-    "ChIJMSfrfEqNpzER9_6_sLzv_nk",
-    "ChIJdzmotOqNpzER3SFTNOAxFC4",
-    "ChIJj3KLVmuNpzERRcxS6PIioiI",
-    "ChIJVX1ODrIfCDERlnrDWWdlWYQ",
-    "ChIJ9avQtSSNpzERrhWZcMK8lbI",
-    "ChIJvXeYrq6NpzER68wVOXl4Edg",
-    "ChIJXWMScYiMpzERFW5SXq8DfXs",
-    "ChIJ-_0E4DSNpzERdh1-L4xrPi4",
-    "ChIJMemrMgSNpzERRHKLDaKlO9k",
-    "ChIJA4C4QwaNpzERJ7MA3oUHL5E",
-    "ChIJ04EPezKNpzERUCu48VTEXnw"
+    "ChIJ5eqLUm2NpzERURd3wi62JoM"
   ],
   "history": [
+    {
+      "date": "2026-12-04",
+      "placeId": "ChIJRQVFmFqNpzERu5Sg8_W6Zoo",
+      "placeName": "Kingkong Mart",
+      "results": {
+        "facebookVideo": {
+          "id": "1177498127990378"
+        },
+        "instagramReel": {
+          "id": "17982733554138669"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "placeId": "ChIJjRr6GAKNpzERbsvxEBPABTc",
+      "placeName": "EXMoney Phu Quoc Night Market | Currency Exchange",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136230901313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17882300100562582"
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "placeId": "ChIJ63dMC3OSpzERKnRGHebGU5E",
+      "placeName": "Sonasea Shopping Center",
+      "results": {
+        "facebookVideo": {
+          "id": "1867889381052150"
+        },
+        "instagramReel": {
+          "id": "18070831085795734"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "placeId": "ChIJE0W_Mu-NpzER4e-2jmhYJYI",
+      "placeName": "Day market",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136230013313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18112039889523576"
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "placeId": "ChIJCVbqKQCVpzERyNmZl5mrNcU",
+      "placeName": "Chợ đêm Vui Fest",
+      "results": {
+        "facebookVideo": {
+          "id": "1132793089587225"
+        },
+        "instagramReel": {
+          "id": "18168657658468950"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "placeId": "ChIJfcl6s46NpzERvFpgYpkmGe0",
+      "placeName": "Chợ Dương Đông Phú Quốc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136229065313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18136769245748346"
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "placeId": "ChIJbYvoSyqNpzER-Damlo13tio",
+      "placeName": "PHU QUOC CENTRE",
+      "results": {
+        "facebookVideo": {
+          "id": "1827919891792250"
+        },
+        "instagramReel": {
+          "id": "18085861943711773"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "placeId": "ChIJixiLeACNpzER0bDJkqmR1Ac",
+      "placeName": "LOCA - Night Market",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136227919313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18114757628002499"
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "placeId": "ChIJj9eeH0-XpzERR3O-7B0rxFo",
+      "placeName": "CÁI MÂM BISTRO",
+      "results": {
+        "facebookVideo": {
+          "id": "1631469081501093"
+        },
+        "instagramReel": {
+          "id": "18185192254440799"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "placeId": "ChIJR1rvyAmNpzERHEdIhXDMsII",
+      "placeName": "Trần Hưng Đạo Bún Quậy Kiến-Xây",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136226989313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18084912299713770"
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "placeId": "ChIJTYin0oCMpzERKNvqd3rCAoQ",
+      "placeName": "Bánh Canh Phụng",
+      "results": {
+        "facebookVideo": {
+          "id": "2129609524333485"
+        },
+        "instagramReel": {
+          "id": "18081845459730300"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "placeId": "ChIJV-4XtMuNpzERGZ71Xi3iZJA",
+      "placeName": "Bánh Mì Sài Gòn - Phú Quốc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136225885313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18115578248092256"
+        }
+      }
+    },
     {
       "date": "2026-12-03",
       "placeId": "ChIJq31LD1-MpzERdIuwa2Bg2ok",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "id": "18121909510948249"
-        }
-      }
-    },
-    {
-      "date": "2026-11-16",
-      "placeId": "ChIJpz2x3xeLpzERgWgyuWd2czk",
-      "placeName": "TIỆM CHAY TÂM AN",
-      "results": {
-        "facebookVideo": {
-          "id": "1859164668558007"
-        },
-        "instagramReel": {
-          "id": "17957056989298952"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-16",
-      "placeId": "ChIJMSfrfEqNpzER9_6_sLzv_nk",
-      "placeName": "Maharaja Lounge - Authentic Indian 100% Veg Restaurant",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133735687313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18457467178122517"
-        }
-      }
-    },
-    {
-      "date": "2026-11-16",
-      "placeId": "ChIJdzmotOqNpzER3SFTNOAxFC4",
-      "placeName": "Krishna Garden Pure Veg Indian",
-      "results": {
-        "facebookVideo": {
-          "id": "1169580999057011"
-        },
-        "instagramReel": {
-          "id": "18121032226782467"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-16",
-      "placeId": "ChIJj3KLVmuNpzERRcxS6PIioiI",
-      "placeName": "RASOI INDIAN PURE VEGETARIAN RESTAURANT",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133733869313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18130729660921565"
-        }
-      }
-    },
-    {
-      "date": "2026-11-15",
-      "placeId": "ChIJVX1ODrIfCDERlnrDWWdlWYQ",
-      "placeName": "Mai Hương Restaurant - Grand World Phú Quốc",
-      "results": {
-        "facebookVideo": {
-          "id": "2106866160715722"
-        },
-        "instagramReel": {
-          "id": "18135490961508319"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-15",
-      "placeId": "ChIJ9avQtSSNpzERrhWZcMK8lbI",
-      "placeName": "Bò Tơ Quán Đảo Phú Quốc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133615183313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18581239159078894"
-        }
-      }
-    },
-    {
-      "date": "2026-11-15",
-      "placeId": "ChIJvXeYrq6NpzER68wVOXl4Edg",
-      "placeName": "MEDITERRAN Greek & Italian Restaurant (pizza, pasta & souvlaki)",
-      "results": {
-        "facebookVideo": {
-          "id": "1115557041350003"
-        },
-        "instagramReel": {
-          "id": "18133914712805720"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-15",
-      "placeId": "ChIJXWMScYiMpzERFW5SXq8DfXs",
-      "placeName": "Saigonese Eatery",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133614349313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17917387872536144"
-        }
-      }
-    },
-    {
-      "date": "2026-11-15",
-      "placeId": "ChIJ-_0E4DSNpzERdh1-L4xrPi4",
-      "placeName": "Mộc Cuisine Phú Quốc",
-      "results": {
-        "facebookVideo": {
-          "id": "1802361631092864"
-        },
-        "instagramReel": {
-          "id": "18118949180587612"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-15",
-      "placeId": "ChIJMemrMgSNpzERRHKLDaKlO9k",
-      "placeName": "Aigue-Marine French Bistro by Hidden Gem",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133613137313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18195996280401895"
-        }
-      }
-    },
-    {
-      "date": "2026-11-15",
-      "placeId": "ChIJA4C4QwaNpzERJ7MA3oUHL5E",
-      "placeName": "The Spice House Restaurant at Cassia Cottage Phu Quoc",
-      "results": {
-        "facebookVideo": {
-          "id": "1455173214356880"
-        },
-        "instagramReel": {
-          "id": "17975568816178415"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-15",
-      "placeId": "ChIJ04EPezKNpzERUCu48VTEXnw",
-      "placeName": "The Waterfront Restaurant",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133612171313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17907509355351509"
         }
       }
     }
