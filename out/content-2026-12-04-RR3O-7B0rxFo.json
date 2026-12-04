@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "1,284 reviews. 4.7 stars. At a bistro inside Chợ đêm Vuifest - Sunset Town.\n\nCÁI MÂM BISTRO is not flying under the radar anymore, but most tourists still walk past it. $15-30 a head. Night market atmosphere. Food that earns those numbers.\n\nIf you're in Sunset Town after dark, this is where you stop. Save this for your Phu Quoc trip.",
+    "video_caption": "Night market lights on. Table full. CÁI MÂM BISTRO inside Chợ đêm Vuifest is doing 4.7 stars for a reason. $15-30 a person and the crowd proves it every night.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #SunsetTownPhuQuoc #VisitVietnam #VietnamFood #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.7 stars. 1,284 reviews. CÁI MÂM BISTRO inside Chợ đêm Vuifest is earning every one.\n\n$15-30/head. Night market setting. Tag your travel buddy.",
+    "video_caption": "Night market, full tables, 4.7 stars. CÁI MÂM BISTRO at Chợ đêm Vuifest after dark. Under $30 a head.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #SunsetTownPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "4.7 stars & 1,284 reviews at a night market bistro. CÁI MÂM BISTRO hits different after dark. #PhuQuoc #PhuQuocFood #VietnamTravel #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "4.7★ from 1,284 people.",
+    "scenes": [
+      "Aerial pull-back: Chợ đêm Vuifest lights up",
+      "Tracking shot: weaving through night market stalls",
+      "Close-up: dishes landing on table",
+      "Cut to: packed tables, animated crowd",
+      "Price card: $15-30 per person on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

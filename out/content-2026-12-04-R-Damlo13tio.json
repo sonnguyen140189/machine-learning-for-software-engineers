@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you skip the resort shops and end up at Phu Quoc Centre on Đường Trần Hưng Đạo. Local vendors, real prices, zero tourist markup. This is where you stock up on snacks, souvenirs, and anything you forgot to pack. 4.2 stars from 191 reviews. Not flashy. Just useful. Save this for your Phu Quoc trip.",
+    "video_caption": "Walking into Phu Quoc Centre and the prices make sense for once. Vendors lined up, bags in hand, locals doing actual shopping. This is the market version of Phu Quoc nobody reels about.",
+    "first_comment": "#PhuQuoc #PhuQuocMarket #PhuQuocTips #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: you found the market locals actually shop at. Phu Quoc Centre, Đường Trần Hưng Đạo. Real prices. 4.2★, 191 reviews. Tag your travel buddy.",
+    "video_caption": "Ditched the resort gift shop. Ended up at Phu Quoc Centre. Big difference in price. Bigger difference in vibe.",
+    "hashtags": "#PhuQuocMarket #PhuQuocTips #PhuQuocShopping #VietnamTravel #TravelTips #TravelReels #PhuQuocLife"
+  },
+  "tiktok": {
+    "caption": "POV: found the market tourists walk past. Phu Quoc Centre hits different. #PhuQuoc #PhuQuocTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "POV: locals shop here, not tourists",
+    "scenes": [
+      "Exterior shot: Phu Quoc Centre sign",
+      "Pan across vendor stalls, full shelves",
+      "Close-up: price tags, local goods",
+      "Shoppers bargaining, bags filling up",
+      "Wide shot: busy market floor"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
