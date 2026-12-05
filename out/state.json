@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJL0VA6XSNpzERkXZ9BjZxZlM",
+    "ChIJTZlTGwCNpzERcOusT0_hYo4",
+    "ChIJ9avQtSSNpzERrhWZcMK8lbI",
+    "ChIJXWMScYiMpzERFW5SXq8DfXs",
+    "ChIJMemrMgSNpzERRHKLDaKlO9k",
+    "ChIJvXeYrq6NpzER68wVOXl4Edg",
+    "ChIJ-_0E4DSNpzERdh1-L4xrPi4",
+    "ChIJh_DUIYeNpzERDqbaRMxPgTY",
+    "ChIJA4C4QwaNpzERJ7MA3oUHL5E",
+    "ChIJ04EPezKNpzERUCu48VTEXnw",
+    "ChIJF33R8xCLpzERFtTAVV7G-14",
+    "ChIJz8pb8YmNpzERI6yCJJsKwFE",
     "ChIJRQVFmFqNpzERu5Sg8_W6Zoo",
     "ChIJjRr6GAKNpzERbsvxEBPABTc",
     "ChIJ63dMC3OSpzERKnRGHebGU5E",
@@ -187,21 +199,189 @@
     "ChIJPXLuTs2NpzERES05dJcH7Jc",
     "ChIJiyzaO4CNpzERTH6QKehpvBw",
     "ChIJw0auYQCNpzER8BCjNBsmIBs",
-    "ChIJCT7IJHeNpzERsmyKSQegiig",
-    "ChIJwUzGbH-MpzERwZw0BxLOowU",
-    "ChIJ2SBPKCONpzER36aEkpOGpyk",
-    "ChIJgw37s0-XpzERx2gWzxP5Qfg",
-    "ChIJFfC9MFqMpzERCramrnXjUjA",
-    "ChIJY6GhjSaNpzERAuI657sZah0",
-    "ChIJR4_RrzuVpzERTNZI9HaezLk",
-    "ChIJ1Tz0QOcfCDER2oug-pJV_TA",
-    "ChIJq00LoVofCDER9kzksPf7Axs",
-    "ChIJi-z2ewCNpzER4P73e0T61VE",
-    "ChIJf3chCACNpzER9HKozVLUOpA",
-    "ChIJYREw3iyNpzER4MEeLlm9Ju4",
-    "ChIJ5eqLUm2NpzERURd3wi62JoM"
+    "ChIJCT7IJHeNpzERsmyKSQegiig"
   ],
   "history": [
+    {
+      "date": "2026-12-05",
+      "placeId": "ChIJL0VA6XSNpzERkXZ9BjZxZlM",
+      "placeName": "TUNA Restaurant",
+      "results": {
+        "facebookVideo": {
+          "id": "1559491792671072"
+        },
+        "instagramReel": {
+          "id": "18086114879415010"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "placeId": "ChIJTZlTGwCNpzERcOusT0_hYo4",
+      "placeName": "SORI Restaurant",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136397377313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18117366773350865"
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "placeId": "ChIJ9avQtSSNpzERrhWZcMK8lbI",
+      "placeName": "Bò Tơ Quán Đảo Phú Quốc",
+      "results": {
+        "facebookVideo": {
+          "id": "29508617022125708"
+        },
+        "instagramReel": {
+          "id": "17954382033349694"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "placeId": "ChIJXWMScYiMpzERFW5SXq8DfXs",
+      "placeName": "Saigonese Eatery",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136396489313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18064787402802589"
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "placeId": "ChIJMemrMgSNpzERRHKLDaKlO9k",
+      "placeName": "Aigue-Marine French Bistro by Hidden Gem",
+      "results": {
+        "facebookVideo": {
+          "id": "2243691786182300"
+        },
+        "instagramReel": {
+          "id": "17972055057233872"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "placeId": "ChIJvXeYrq6NpzER68wVOXl4Edg",
+      "placeName": "MEDITERRAN Greek & Italian Restaurant (pizza, pasta & souvlaki)",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136395367313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17997478932025821"
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "placeId": "ChIJ-_0E4DSNpzERdh1-L4xrPi4",
+      "placeName": "Mộc Cuisine Phú Quốc",
+      "results": {
+        "facebookVideo": {
+          "id": "1174314828405126"
+        },
+        "instagramReel": {
+          "id": "18052675610829339"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "placeId": "ChIJh_DUIYeNpzERDqbaRMxPgTY",
+      "placeName": "Hải sản Động Tôm Hùm - Lobster Cave seafood",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136394353313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18141798556650900"
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "placeId": "ChIJA4C4QwaNpzERJ7MA3oUHL5E",
+      "placeName": "The Spice House Restaurant at Cassia Cottage Phu Quoc",
+      "results": {
+        "facebookVideo": {
+          "id": "1192677826518326"
+        },
+        "instagramReel": {
+          "id": "18652736920004981"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "placeId": "ChIJ04EPezKNpzERUCu48VTEXnw",
+      "placeName": "The Waterfront Restaurant",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136393399313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17930935137429678"
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "placeId": "ChIJF33R8xCLpzERFtTAVV7G-14",
+      "placeName": "Camia Restaurant",
+      "results": {
+        "facebookVideo": {
+          "id": "29032907609725772"
+        },
+        "instagramReel": {
+          "id": "18120976694328178"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "placeId": "ChIJz8pb8YmNpzERI6yCJJsKwFE",
+      "placeName": "Bánh canh chả cá chợ đêm",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136392163313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18098772986162021"
+        }
+      }
+    },
     {
       "date": "2026-12-04",
       "placeId": "ChIJRQVFmFqNpzERu5Sg8_W6Zoo",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "id": "18131878069868001"
-        }
-      }
-    },
-    {
-      "date": "2026-11-18",
-      "placeId": "ChIJwUzGbH-MpzERwZw0BxLOowU",
-      "placeName": "Catamaran Sarita Phu Quoc",
-      "results": {
-        "facebookVideo": {
-          "id": "1207219295165730"
-        },
-        "instagramReel": {
-          "id": "18029784998946904"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-18",
-      "placeId": "ChIJ2SBPKCONpzER36aEkpOGpyk",
-      "placeName": "Nice Tours Phu Quoc - Tailor Made Travel",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134029543313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18154194763510219"
-        }
-      }
-    },
-    {
-      "date": "2026-11-18",
-      "placeId": "ChIJgw37s0-XpzERx2gWzxP5Qfg",
-      "placeName": "VEGAYACHTS - Phu Quoc",
-      "results": {
-        "facebookVideo": {
-          "id": "1949954835967369"
-        },
-        "instagramReel": {
-          "id": "18119492876084971"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-18",
-      "placeId": "ChIJFfC9MFqMpzERCramrnXjUjA",
-      "placeName": "John's Tours Phú Quốc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134028355313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "error": "IG Graph /17841415599286595/media_publish failed: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"error_user_title\":\"Cannot Publish\",\"fbtrace_id\":\"AcdaLxCpNecIajCsYvQ51qe\"}}"
-        }
-      }
-    },
-    {
-      "date": "2026-11-16",
-      "placeId": "ChIJY6GhjSaNpzERAuI657sZah0",
-      "placeName": "Bombay Pure Vegetarian Indian Restaurant",
-      "results": {
-        "facebookVideo": {
-          "id": "1140354895165129"
-        },
-        "instagramReel": {
-          "id": "18118462529081469"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-16",
-      "placeId": "ChIJR4_RrzuVpzERTNZI9HaezLk",
-      "placeName": "Maharaja Lounge - 100% Pure Veg Authentic Indian Restaurant Sunset Town",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133740115313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17916509634555355"
-        }
-      }
-    },
-    {
-      "date": "2026-11-16",
-      "placeId": "ChIJ1Tz0QOcfCDER2oug-pJV_TA",
-      "placeName": "Thali House - Best Indian 100% Vegetarian Food in Phu Quoc",
-      "results": {
-        "facebookVideo": {
-          "id": "1118440797627404"
-        },
-        "instagramReel": {
-          "id": "17889695064689078"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-16",
-      "placeId": "ChIJq00LoVofCDER9kzksPf7Axs",
-      "placeName": "Maa Vegetarian Indian Restaurant - 100% Pure Veg Food in Grand World Phu Quoc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133738921313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18108270584342751"
-        }
-      }
-    },
-    {
-      "date": "2026-11-16",
-      "placeId": "ChIJi-z2ewCNpzER4P73e0T61VE",
-      "placeName": "CƠM CHAY HIỀN ĐỨC",
-      "results": {
-        "facebookVideo": {
-          "id": "1136598045899402"
-        },
-        "instagramReel": {
-          "id": "18414423829090345"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-16",
-      "placeId": "ChIJf3chCACNpzER9HKozVLUOpA",
-      "placeName": "Desi Indian Restaurant (Pure Veg) - Phu Quoc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133737763313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18231081307334885"
-        }
-      }
-    },
-    {
-      "date": "2026-11-16",
-      "placeId": "ChIJYREw3iyNpzER4MEeLlm9Ju4",
-      "placeName": "Nhà hàng Chay Minh Tâm",
-      "results": {
-        "facebookVideo": {
-          "id": "1171862902460225"
-        },
-        "instagramReel": {
-          "id": "17979870495173260"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-16",
-      "placeId": "ChIJ5eqLUm2NpzERURd3wi62JoM",
-      "placeName": "Cơm chay tự chọn Bồ Đề Chay",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122133736689313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18121909510948249"
         }
       }
     }
