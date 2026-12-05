@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "SHOCK_PRICE",
+  "facebook": {
+    "caption": "Fresh seafood in Phu Quoc for under $30 a head. TUNA Restaurant on Trần Hưng Đạo is pulling 4.8 stars across 732 reviews and the prices still haven't caught up to the hype. Grilled fish, local catches, cold drinks. Right on the water at Cửa Lấp. No resort markup. No tourist-trap portion sizes. Just honest seafood at $$ prices that make zero sense for a place this good. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch the plate land. Whole grilled fish, piled shellfish, ice-cold beer. TUNA Restaurant at Cửa Lấp. 4.8 stars, $15-30 a person. This is what Phu Quoc seafood actually looks like.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocSeafood #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Under $30 for fresh seafood at a 4.8-star spot. TUNA Restaurant, Cửa Lấp, Phu Quoc. Save this before prices change.",
+    "video_caption": "Whole fish hitting the grill at TUNA Restaurant. $15-30 a head. 732 people rated this 4.8 stars. Enough said.",
+    "hashtags": "#PhuQuocFood #PhuQuocSeafood #PhuQuocRestaurants #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "Fresh seafood under $30 in Phu Quoc. 4.8 stars. 732 reviews. TUNA Restaurant goes crazy hard. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "$30 seafood feast. Phu Quoc.",
+    "scenes": [
+      "Exterior shot: TUNA Restaurant sign, waterfront setting",
+      "Hands point at live seafood selection",
+      "Whole fish placed on charcoal grill, smoke rising",
+      "Plates arriving: shellfish, grilled fish, greens",
+      "Close-up: fork breaks into white fish fillet",
+      "Bill on table: total under $30 per person"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

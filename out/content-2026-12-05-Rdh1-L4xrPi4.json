@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 276 reviews. And somehow Mộc Cuisine Phú Quốc still feels like a local secret.\n\nThis bistro on Đường Trần Hưng Đạo is doing something right. Fresh ingredients, calm atmosphere, and a menu that sits comfortably in the $15-30 range per person. No tourist-trap pricing. No chaos.\n\nJust really solid food that keeps people coming back.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Walk into Mộc Cuisine Phú Quốc and you immediately understand the 4.8 stars. The food lands fast, the vibe is easy, and $15-30 a head feels like a steal for this quality. Phu Quoc bistro dining done properly.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.8 stars. 276 reviews. Mộc Cuisine Phú Quốc is not flying under the radar for nothing.\n\n$15-30 per person. Save this.",
+    "video_caption": "Ordered at Mộc Cuisine Phú Quốc. The 4.8 stars make total sense now. Under $30 a head.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodInVietnam"
+  },
+  "tiktok": {
+    "caption": "4.8 stars in Phu Quoc and barely anyone talks about it. Mộc Cuisine Phú Quốc hits. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.8 stars. 276 reviews.",
+    "scenes": [
+      "Exterior shot: bistro signage on Đường Trần Hưng Đạo",
+      "Pan across clean, calm dining room",
+      "Close-up: dishes arriving at the table",
+      "Slow zoom on plated food, fresh ingredients visible",
+      "Cut to bill or menu showing $$ price range"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

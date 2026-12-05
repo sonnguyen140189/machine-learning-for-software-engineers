@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 1,111 reviews. On a Vietnamese island. For Greek and Italian food.\n\nMEDITERRAN on Đường Trần Hưng Đạo is doing something right. Pizza, pasta, souvlaki, all under one roof. Price sits at $15-30 a head. For that quality and consistency? Easy yes.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Wood-fired pizza in Phu Quoc. Souvlaki. Pasta. 1,111 people reviewed this place and gave it 4.8 stars. Watch why MEDITERRAN keeps pulling crowds on Đường Trần Hưng Đạo.",
+    "first_comment": "#PhuQuoc #PhuQuocRestaurants #PhuQuocFood #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "4.8 stars. 1,111 reviews. Greek and Italian food in Phu Quoc.\n\nMEDITERRAN delivers. $15-30 a head. Save this.",
+    "video_caption": "Pizza. Souvlaki. Pasta. 4.8 stars from 1,111 reviews. MEDITERRAN on Đường Trần Hưng Đạo hits different.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodInVietnam #PhuQuoc #FoodReels"
+  },
+  "tiktok": {
+    "caption": "4.8 stars, 1,111 reviews, Greek food in Phu Quoc. MEDITERRAN is real. #PhuQuoc #PhuQuocFood #VietnamTravel #FoodTok"
+  },
+  "video_script": {
+    "hook": "4.8★. 1,111 reviews. Phu Quoc.",
+    "scenes": [
+      "Exterior shot: MEDITERRAN sign, busy tables",
+      "Close-up: souvlaki plated and steaming",
+      "Pull-back: wood-fired pizza leaving the oven",
+      "Fork twirling fresh pasta, sauce dripping",
+      "Wide shot: full table spread, happy diners",
+      "End card: address on Đường Trần Hưng Đạo"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

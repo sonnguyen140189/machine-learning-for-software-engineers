@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists walk straight past this one. Aigue-Marine French Bistro by Hidden Gem sits on Đường Trần Hưng Đạo and most people never stop. 4.7 stars across 339 reviews says that's their loss. Proper French bistro food in Phu Quoc, $40-80 a head. Not a beach shack. Not a resort buffet. The real thing. Save this for your Phu Quoc trip.",
+    "video_caption": "French bistro. Phu Quoc. 339 people rated it 4.7 stars and most tourists still walk past. Aigue-Marine French Bistro by Hidden Gem on Đường Trần Hưng Đạo is the dinner upgrade your trip needs.",
+    "first_comment": "#PhuQuoc #PhuQuocRestaurants #FrenchFoodVietnam #DiningPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "Tourists keep walking past this. 4.7 stars, 339 reviews, Aigue-Marine French Bistro by Hidden Gem. Tag your travel buddy.",
+    "video_caption": "French food done right in Phu Quoc. Aigue-Marine on Đường Trần Hưng Đạo. 339 reviews don't lie.",
+    "hashtags": "#PhuQuocRestaurants #PhuQuocFood #PhuQuocTips #FrenchFoodVietnam #VietnamTravel #TravelTips #TravelReels #DiningInVietnam"
+  },
+  "tiktok": {
+    "caption": "Most tourists never find this French bistro in Phu Quoc. 4.7 stars says big mistake. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "Tourists walk past this daily.",
+    "scenes": [
+      "Exterior shot of Aigue-Marine on Đường Trần Hưng Đạo",
+      "Close-up of plated French bistro dish",
+      "Pan across intimate dining room interior",
+      "Google review count scrolling: 339 reviews, 4.7 stars",
+      "Final fork-to-mouth money shot"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

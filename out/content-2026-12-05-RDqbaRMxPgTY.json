@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "8,425 reviews. 4.8 stars. At a seafood restaurant in Phu Quoc.\n\nHải sản Động Tôm Hùm (Lobster Cave) on Đường Bạch Đằng isn't cheap. This is $100+ per person territory. But those numbers don't lie.\n\nFresh lobster pulled same-day. A cave-themed dining room that actually earns the drama. Right on the water.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Lobster cracked open at the table. 8,425 people rated Hải sản Động Tôm Hùm 4.8 stars and you can see exactly why. Đường Bạch Đằng, Phu Quoc. Worth every dollar.",
+    "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "8,425 reviews. 4.8 stars. Hải sản Động Tôm Hùm doesn't need an introduction.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Lobster. Cave dining. 4.8 stars from 8,425 people. Hải sản Động Tôm Hùm hits different.",
+    "hashtags": "#PhuQuocSeafood #PhuQuocFood #PhuQuocRestaurants #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "4.8 stars. 8,425 reviews. Hải sản Động Tôm Hùm is the seafood spot in Phu Quoc. #PhuQuoc #PhuQuocFood #SeafoodLovers #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "8,425 reviews. 4.8 stars.",
+    "scenes": [
+      "Exterior sign: Hải sản Động Tôm Hùm at night",
+      "Live lobster tank, hands pointing at catch",
+      "Chef splits lobster on the grill",
+      "Plated lobster arrives at candlelit table",
+      "Wide shot of packed dining room, cave decor",
+      "Close-up: fork into lobster, steam rising"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

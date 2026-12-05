@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.7 stars. 248 reviews. SORI Restaurant keeps delivering.\n\nVietnamese food in Phu Quoc at this rating doesn't stay quiet for long. The $$ price point means you're eating well without the resort markup. Real flavors, real portions, real repeat customers.\n\nThis one earns its stars. Save this for your Phu Quoc trip.",
+    "video_caption": "248 people rated SORI Restaurant 4.7 stars. Watch why. Vietnamese dishes landing on the table, one after another. Phu Quoc eating done right at $15-30 a head.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #VietnamFood #TravelTips #ThingsToDoPhuQuoc"
+  },
+  "instagram": {
+    "caption": "4.7 stars. 248 reviews. SORI Restaurant is not a fluke.\n\nVietnamese food, $15-30 a head, Phu Quoc. Save this.",
+    "video_caption": "SORI Restaurant. 4.7 stars from 248 diners. Vietnamese plates hitting the table at $$ prices. This is the one.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #VietnamFood #TravelTips #TravelReels"
+  },
+  "tiktok": {
+    "caption": "4.7 stars, 248 reviews. SORI Restaurant in Phu Quoc earns every one. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.7★ from 248 reviews.",
+    "scenes": [
+      "Exterior shot, SORI sign, busy tables visible",
+      "Hands placing Vietnamese dishes on table",
+      "Close-up: steaming bowl, chopsticks lifted",
+      "Wide shot: full spread, $$ price tag overlay",
+      "Reviewer score 4.7 animated on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
