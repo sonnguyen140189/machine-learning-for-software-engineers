@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJae-ceQCNpzERtWCIN8zNl3g",
+    "ChIJybqyDQCRpzER7ojvdd5xiqQ",
+    "ChIJVX1ODrIfCDERlnrDWWdlWYQ",
+    "ChIJFxJfXGiNpzER5oQGw5O9TkU",
+    "ChIJ6ZS5Zl6MpzERb-qhkr9ofs4",
+    "ChIJf6ykc4iMpzER-X7O0fSCJSs",
+    "ChIJxyir2P0fCDERr4lf9WU--CQ",
+    "ChIJze_KNYiMpzERLa0Mfzg3-ZE",
+    "ChIJv4cK9HiNpzER-Vx6JuZH1Sw",
+    "ChIJbd7_NgGNpzERqXUHaQ6Y6K4",
+    "ChIJFUbrywqVpzERZ-766zaQ1NE",
+    "ChIJk8rbTrmXpzERJtmse_K7fYA",
     "ChIJL0VA6XSNpzERkXZ9BjZxZlM",
     "ChIJTZlTGwCNpzERcOusT0_hYo4",
     "ChIJ9avQtSSNpzERrhWZcMK8lbI",
@@ -187,21 +199,189 @@
     "ChIJSQvg5PCNpzERilomshpyO-w",
     "ChIJd0gNgm2NpzERDXfIdWAqH0U",
     "ChIJgfT9NoygKU8R8P0qLndf3k0",
-    "ChIJjyDBQaiNpzER-ZJ13hHpdEw",
-    "ChIJb5faY8qNpzERH4uW3FwoE5s",
-    "ChIJTY3AWZeXpzERGkjQ8WfR3Fg",
-    "ChIJO-aIpaKNpzERkCLeSERC9yE",
-    "ChIJQz9pjguLpzERt20ZmhsgK9Y",
-    "ChIJLUpd9kSNpzER53HI0cebROw",
-    "ChIJE8hQn1ONpzER1K6-murM3g0",
-    "ChIJ3_BvKVqMpzERC9__5hfKN_Q",
-    "ChIJFQgAJs2NpzER0WPyHaJXWLk",
-    "ChIJPXLuTs2NpzERES05dJcH7Jc",
-    "ChIJiyzaO4CNpzERTH6QKehpvBw",
-    "ChIJw0auYQCNpzER8BCjNBsmIBs",
-    "ChIJCT7IJHeNpzERsmyKSQegiig"
+    "ChIJjyDBQaiNpzER-ZJ13hHpdEw"
   ],
   "history": [
+    {
+      "date": "2026-12-06",
+      "placeId": "ChIJae-ceQCNpzERtWCIN8zNl3g",
+      "placeName": "NHÀ HÀNG PHỐ ĐẢO PHÚ QUỐC",
+      "results": {
+        "facebookVideo": {
+          "id": "1794736058277049"
+        },
+        "instagramReel": {
+          "id": "18150224545599093"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "placeId": "ChIJybqyDQCRpzER7ojvdd5xiqQ",
+      "placeName": "Bè Nắng - Quán Ăn Hải Sản Tươi Sống Trên Bè Phú Quốc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136511581313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18443788258176479"
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "placeId": "ChIJVX1ODrIfCDERlnrDWWdlWYQ",
+      "placeName": "Mai Hương Restaurant - Grand World Phú Quốc",
+      "results": {
+        "facebookVideo": {
+          "id": "1816925742747056"
+        },
+        "instagramReel": {
+          "id": "17947843746363326"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "placeId": "ChIJFxJfXGiNpzER5oQGw5O9TkU",
+      "placeName": "Nhà hàng hải sản Thuận Kiều 2 - Fresh Seafood & Vietnamese Cuisine",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136510519313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18403807462200863"
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "placeId": "ChIJ6ZS5Zl6MpzERb-qhkr9ofs4",
+      "placeName": "Phuong Hoang Seafood Restaurant",
+      "results": {
+        "facebookVideo": {
+          "id": "4689526611369600"
+        },
+        "instagramReel": {
+          "id": "18119276060028855"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "placeId": "ChIJf6ykc4iMpzER-X7O0fSCJSs",
+      "placeName": "Si’s Crab House Seafood Restaurant",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136509121313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18017147648764063"
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "placeId": "ChIJxyir2P0fCDERr4lf9WU--CQ",
+      "placeName": "Mai Hương Beachfront",
+      "results": {
+        "facebookVideo": {
+          "id": "1637513947431516"
+        },
+        "instagramReel": {
+          "id": "17918230245561693"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "placeId": "ChIJze_KNYiMpzERLa0Mfzg3-ZE",
+      "placeName": "Xin Chao seafood restaurant",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136508125313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17986241510970445"
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "placeId": "ChIJv4cK9HiNpzER-Vx6JuZH1Sw",
+      "placeName": "Nhà hàng Vịnh Xanh Phú Quốc",
+      "results": {
+        "facebookVideo": {
+          "id": "2429134224501300"
+        },
+        "instagramReel": {
+          "id": "17921477754262552"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "placeId": "ChIJbd7_NgGNpzERqXUHaQ6Y6K4",
+      "placeName": "Blue seafood restaurant (블루씨푸드)",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136507159313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17892830292477604"
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "placeId": "ChIJFUbrywqVpzERZ-766zaQ1NE",
+      "placeName": "Mare",
+      "results": {
+        "facebookVideo": {
+          "id": "1206265321963989"
+        },
+        "instagramReel": {
+          "id": "18151088179564152"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "placeId": "ChIJk8rbTrmXpzERJtmse_K7fYA",
+      "placeName": "Apollo Cafe Phu Quoc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136506031313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18209690689374222"
+        }
+      }
+    },
     {
       "date": "2026-12-05",
       "placeId": "ChIJL0VA6XSNpzERkXZ9BjZxZlM",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "id": "18350533330262718"
-        }
-      }
-    },
-    {
-      "date": "2026-11-19",
-      "placeId": "ChIJb5faY8qNpzERH4uW3FwoE5s",
-      "placeName": "Vietnam Explorer PADI Dive Center",
-      "results": {
-        "facebookVideo": {
-          "id": "41317261694539264"
-        },
-        "instagramReel": {
-          "id": "18223313317345252"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-19",
-      "placeId": "ChIJTY3AWZeXpzERGkjQ8WfR3Fg",
-      "placeName": "Phu Quoc Snorkelling Tour - Island hopping",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134156161313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18225624787347294"
-        }
-      }
-    },
-    {
-      "date": "2026-11-19",
-      "placeId": "ChIJO-aIpaKNpzERkCLeSERC9yE",
-      "placeName": "Vietnam Active - PADI 5 Star Diving Center Phu Quoc",
-      "results": {
-        "facebookVideo": {
-          "id": "1133047739430949"
-        },
-        "instagramReel": {
-          "id": "18171780973486780"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-19",
-      "placeId": "ChIJQz9pjguLpzERt20ZmhsgK9Y",
-      "placeName": "Flipper diving club",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134155051313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18149262052605003"
-        }
-      }
-    },
-    {
-      "date": "2026-11-18",
-      "placeId": "ChIJLUpd9kSNpzER53HI0cebROw",
-      "placeName": "Little WIN SPA - MASSAGE (전신 마사지, 풋 마사지)",
-      "results": {
-        "facebookVideo": {
-          "id": "1478988640827180"
-        },
-        "instagramReel": {
-          "id": "18099724310481143"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-18",
-      "placeId": "ChIJE8hQn1ONpzER1K6-murM3g0",
-      "placeName": "Glow Day Spa Massage 1 ( 발 마사지, 바디 마사지,핫스톤 테라피)",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134033773313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17911659204396738"
-        }
-      }
-    },
-    {
-      "date": "2026-11-18",
-      "placeId": "ChIJ3_BvKVqMpzERC9__5hfKN_Q",
-      "placeName": "Phu Quoc Day Spa - 푸꾸옥 스파 마사지 - 富国岛的水疗按摩",
-      "results": {
-        "facebookVideo": {
-          "id": "1799054157861098"
-        },
-        "instagramReel": {
-          "id": "18117360293153973"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-18",
-      "placeId": "ChIJFQgAJs2NpzER0WPyHaJXWLk",
-      "placeName": "Green Paradise Spa - Massage (전신 마사지, 풋 마사지)",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134032693313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18140787010724755"
-        }
-      }
-    },
-    {
-      "date": "2026-11-18",
-      "placeId": "ChIJPXLuTs2NpzERES05dJcH7Jc",
-      "placeName": "푸꾸옥 티라운지 엔 문스파(t-lounge & moon spa ) 카카오톡",
-      "results": {
-        "facebookVideo": {
-          "id": "1168069515664406"
-        },
-        "instagramReel": {
-          "id": "18118260494332281"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-18",
-      "placeId": "ChIJiyzaO4CNpzERTH6QKehpvBw",
-      "placeName": "FIONA SPA",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134031841313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18019114676977093"
-        }
-      }
-    },
-    {
-      "date": "2026-11-18",
-      "placeId": "ChIJw0auYQCNpzER8BCjNBsmIBs",
-      "placeName": "LUA SPA",
-      "results": {
-        "facebookVideo": {
-          "id": "977668208335349"
-        },
-        "instagramReel": {
-          "id": "18138462754672419"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-18",
-      "placeId": "ChIJCT7IJHeNpzERsmyKSQegiig",
-      "placeName": "YUJU SPA Phu Quoc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134030575313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18131878069868001"
         }
       }
     }
