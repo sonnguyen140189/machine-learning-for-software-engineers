@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "3,556 reviews. 4.7 stars. And Nhà hàng Vịnh Xanh Phú Quốc still doesn't feel like a tourist trap.\n\nFresh seafood, waterfront setting, and a bill that reminds you this is a special-night restaurant. Budget $100+ per person and don't flinch. The grilled prawns and whole steamed fish have earned every star on that rating.\n\nBook ahead. This one fills up fast.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Grilled prawns land on the table. Steam rising. Water right beside you. This is why 3,556 people gave Nhà hàng Vịnh Xanh Phú Quốc a 4.7. Worth every dollar.",
+    "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "3,556 reviews. 4.7 stars. Nhà hàng Vịnh Xanh Phú Quốc earns both.\n\nFresh seafood, waterfront table, $100+ pp. Book ahead.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Steam off the grill. Water view. 3,556 people rated this 4.7. Nhà hàng Vịnh Xanh Phú Quốc hits different at night.",
+    "hashtags": "#PhuQuocSeafood #PhuQuocRestaurants #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodieTravel"
+  },
+  "tiktok": {
+    "caption": "3,556 reviews. 4.7 stars. Nhà hàng Vịnh Xanh Phú Quốc is the splurge dinner you'll talk about. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "3,556 reviews. 4.7 stars.",
+    "scenes": [
+      "Aerial pull-back: waterfront restaurant at dusk",
+      "Whole steamed fish arrives at table",
+      "Grilled prawns, steam rising close-up",
+      "Glasses raised, water glittering behind guests",
+      "Rating card: 4.7★ 3,556 reviews on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,524 @@
+{
+  "stamp": "2026-12-06",
+  "items": [
+    {
+      "placeId": "ChIJk8rbTrmXpzERJtmse_K7fYA",
+      "placeName": "Apollo Cafe Phu Quoc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-06-RJtmse_K7fYA-0.jpg",
+        "out/media/2026-12-06-RJtmse_K7fYA-1.jpg",
+        "out/media/2026-12-06-RJtmse_K7fYA-2.jpg",
+        "out/media/2026-12-06-RJtmse_K7fYA-3.jpg",
+        "out/media/2026-12-06-RJtmse_K7fYA-4.jpg",
+        "out/media/2026-12-06-RJtmse_K7fYA-5.jpg",
+        "out/media/2026-12-06-RJtmse_K7fYA-6.jpg",
+        "out/media/2026-12-06-RJtmse_K7fYA-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you're walking through Sunset Town and stumble into Apollo Cafe Phu Quoc. Inside Amalfi, Sunset Town, Phú Quốc. 4.4 stars. 130 reviews. The kind of cafe that makes you cancel your afternoon plans. Order something cold, grab a window seat, stay way longer than you planned. Save this for your Phu Quoc trip.",
+          "video_caption": "Walked into Apollo Cafe Phu Quoc without a plan. Left two hours later. Inside Amalfi, Sunset Town, Phú Quốc. 4.4 stars and you can see why the moment you walk in.",
+          "first_comment": "#PhuQuoc #PhuQuocCafe #SunsetTownPhuQuoc #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocTips #VietnamTravel"
+        },
+        "instagram": {
+          "caption": "POV: wrong turn in Sunset Town. Found Apollo Cafe Phu Quoc. 4.4 stars. No regrets. Tag your travel buddy.",
+          "video_caption": "Stumbled into Apollo Cafe Phu Quoc. Amalfi, Sunset Town. Stayed for hours. Worth every minute.",
+          "hashtags": "#PhuQuocCafe #SunsetTownPhuQuoc #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocFood"
+        },
+        "tiktok": {
+          "caption": "POV: wrong turn in Sunset Town leads you here. Apollo Cafe Phu Quoc, Amalfi. 4.4⭐ #PhuQuoc #PhuQuocCafe #SunsetTownPhuQuoc #PhuQuocTips"
+        },
+        "video_script": {
+          "hook": "Wrong turn. Best mistake.",
+          "scenes": [
+            "Exterior shot: Amalfi building, Sunset Town",
+            "Push through cafe entrance, reveal interior",
+            "Close-up: drinks arriving at table",
+            "Wide shot: window seat, afternoon light",
+            "Cut to rating card: 4.4 stars, 130 reviews"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJFUbrywqVpzERZ-766zaQ1NE",
+      "placeName": "Mare",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-06-RZ-766zaQ1NE-0.jpg",
+        "out/media/2026-12-06-RZ-766zaQ1NE-1.jpg",
+        "out/media/2026-12-06-RZ-766zaQ1NE-2.jpg",
+        "out/media/2026-12-06-RZ-766zaQ1NE-3.jpg",
+        "out/media/2026-12-06-RZ-766zaQ1NE-4.jpg",
+        "out/media/2026-12-06-RZ-766zaQ1NE-5.jpg",
+        "out/media/2026-12-06-RZ-766zaQ1NE-6.jpg",
+        "out/media/2026-12-06-RZ-766zaQ1NE-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-06-RZ-766zaQ1NE.mp4",
+      "content": {
+        "hookArchetype": "EMOTIONAL_HIT",
+        "facebook": {
+          "caption": "Some meals you remember for the food. Some for the view. Mare gives you both at once.\n\nItalian fine dining perched inside Sunset Town, with 4.7 stars across 949 reviews. At $100+ a head, it earns every dollar. The kind of dinner that makes Phu Quoc feel like a different world.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Sunset light hits the water. A plate of pasta arrives. This is Mare, inside Sunset Town, and 949 people gave it 4.7 stars for a reason. Italian fine dining that actually delivers.",
+          "first_comment": "#PhuQuoc #PhuQuocRestaurants #ThingsToDoPhuQuoc #VisitVietnam #TravelTips #VietnamFood #SunsetTown"
+        },
+        "instagram": {
+          "caption": "Some dinners just fix everything. Mare, Sunset Town. 4.7 stars, 949 reviews, Italian fine dining at its best.\n\nSave this.",
+          "video_caption": "Italian fine dining. Sunset Town backdrop. 4.7 stars and 949 people agree, Mare is worth every cent.",
+          "hashtags": "#PhuQuocRestaurants #PhuQuocFood #SunsetTownPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+        },
+        "tiktok": {
+          "caption": "This dinner in Phu Quoc will reset you. Mare, Sunset Town. 4.7★ 949 reviews. #PhuQuoc #PhuQuocFood #SunsetTown #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "This meal fixed my whole trip.",
+          "scenes": [
+            "Pan up Sunset Town facade at golden hour",
+            "Walk through Mare entrance, warm lighting",
+            "Close-up: pasta plated with precision",
+            "Wide shot: table with sea view behind",
+            "Reaction shot: first bite, eyes close"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJbd7_NgGNpzERqXUHaQ6Y6K4",
+      "placeName": "Blue seafood restaurant (블루씨푸드)",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-06-RqXUHaQ6Y6K4-0.jpg",
+        "out/media/2026-12-06-RqXUHaQ6Y6K4-1.jpg",
+        "out/media/2026-12-06-RqXUHaQ6Y6K4-2.jpg",
+        "out/media/2026-12-06-RqXUHaQ6Y6K4-3.jpg",
+        "out/media/2026-12-06-RqXUHaQ6Y6K4-4.jpg",
+        "out/media/2026-12-06-RqXUHaQ6Y6K4-5.jpg",
+        "out/media/2026-12-06-RqXUHaQ6Y6K4-6.jpg",
+        "out/media/2026-12-06-RqXUHaQ6Y6K4-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists keep walking past this place. 4.7 stars. 1,325 reviews. Sitting on Đường Nguyễn Trãi while the crowds head straight to the resort restaurants. Blue Seafood (블루씨푸드) is the seafood spot locals actually return to, not the one with the big sign out front. Fresh catch, real portions, Phu Quoc done right. Save this for your Phu Quoc trip.",
+          "video_caption": "Fresh seafood hitting the table at Blue Seafood (블루씨푸드) on Đường Nguyễn Trãi. 4.7 stars from 1,325 people who already know. Tag your travel buddy who needs to eat here.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocSeafood #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Locals don't post about Blue Seafood (블루씨푸드). 4.7 stars, 1,325 reviews, Đường Nguyễn Trãi. Save this before you book your resort dinner.",
+          "video_caption": "Fresh catch landing at Blue Seafood (블루씨푸드). 4.7 stars. Phu Quoc's quieter side of the plate.",
+          "hashtags": "#PhuQuocFood #PhuQuocSeafood #PhuQuocTips #PhuQuocRestaurant #VietnamTravel #TravelTips #TravelReels #FoodieTravel"
+        },
+        "tiktok": {
+          "caption": "Locals kept this one quiet. Blue Seafood 블루씨푸드, 4.7★, 1,325 reviews. #PhuQuoc #PhuQuocFood #SeafoodLovers #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "Locals don't post about this.",
+          "scenes": [
+            "Exterior shot: 34 Đường Nguyễn Trãi sign",
+            "Pan across fresh seafood display",
+            "Chef/staff plating a seafood dish",
+            "Close-up: food arriving at table",
+            "Wide shot: busy local crowd dining"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJv4cK9HiNpzER-Vx6JuZH1Sw",
+      "placeName": "Nhà hàng Vịnh Xanh Phú Quốc",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-06-R-Vx6JuZH1Sw-0.jpg",
+        "out/media/2026-12-06-R-Vx6JuZH1Sw-1.jpg",
+        "out/media/2026-12-06-R-Vx6JuZH1Sw-2.jpg",
+        "out/media/2026-12-06-R-Vx6JuZH1Sw-3.jpg",
+        "out/media/2026-12-06-R-Vx6JuZH1Sw-4.jpg",
+        "out/media/2026-12-06-R-Vx6JuZH1Sw-5.jpg",
+        "out/media/2026-12-06-R-Vx6JuZH1Sw-6.jpg",
+        "out/media/2026-12-06-R-Vx6JuZH1Sw-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-06-R-Vx6JuZH1Sw.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "3,556 reviews. 4.7 stars. And Nhà hàng Vịnh Xanh Phú Quốc still doesn't feel like a tourist trap.\n\nFresh seafood, waterfront setting, and a bill that reminds you this is a special-night restaurant. Budget $100+ per person and don't flinch. The grilled prawns and whole steamed fish have earned every star on that rating.\n\nBook ahead. This one fills up fast.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Grilled prawns land on the table. Steam rising. Water right beside you. This is why 3,556 people gave Nhà hàng Vịnh Xanh Phú Quốc a 4.7. Worth every dollar.",
+          "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "3,556 reviews. 4.7 stars. Nhà hàng Vịnh Xanh Phú Quốc earns both.\n\nFresh seafood, waterfront table, $100+ pp. Book ahead.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Steam off the grill. Water view. 3,556 people rated this 4.7. Nhà hàng Vịnh Xanh Phú Quốc hits different at night.",
+          "hashtags": "#PhuQuocSeafood #PhuQuocRestaurants #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodieTravel"
+        },
+        "tiktok": {
+          "caption": "3,556 reviews. 4.7 stars. Nhà hàng Vịnh Xanh Phú Quốc is the splurge dinner you'll talk about. #PhuQuoc #PhuQuocFood #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "3,556 reviews. 4.7 stars.",
+          "scenes": [
+            "Aerial pull-back: waterfront restaurant at dusk",
+            "Whole steamed fish arrives at table",
+            "Grilled prawns, steam rising close-up",
+            "Glasses raised, water glittering behind guests",
+            "Rating card: 4.7★ 3,556 reviews on screen"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJze_KNYiMpzERLa0Mfzg3-ZE",
+      "placeName": "Xin Chao seafood restaurant",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-06-RLa0Mfzg3-ZE-0.jpg",
+        "out/media/2026-12-06-RLa0Mfzg3-ZE-1.jpg",
+        "out/media/2026-12-06-RLa0Mfzg3-ZE-2.jpg",
+        "out/media/2026-12-06-RLa0Mfzg3-ZE-3.jpg",
+        "out/media/2026-12-06-RLa0Mfzg3-ZE-4.jpg",
+        "out/media/2026-12-06-RLa0Mfzg3-ZE-5.jpg",
+        "out/media/2026-12-06-RLa0Mfzg3-ZE-6.jpg",
+        "out/media/2026-12-06-RLa0Mfzg3-ZE-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "SHOCK_PRICE",
+        "facebook": {
+          "caption": "Upmarket seafood plates with a sea view terrace. Under $30 a head at Xin Chao.\n\nFresh catch, buzzing atmosphere, Đường Trần Hưng Đạo address in Duong Dong. 5,075 reviews at 4.2★ back it up. This is the kind of dinner that makes people rethink their resort meal plan.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Watch the plates land at Xin Chao. Upmarket seafood, open terrace over the water, $15-30 a person. 5,075 people rated this 4.2★ for a reason. Duong Dong's best-value seafood table.",
+          "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Upmarket seafood with a sea view. Under $30 a head at Xin Chao. 5,075 reviews at 4.2★.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Sea terrace. Fresh catch. $15-30 a person. Xin Chao is Duong Dong's seafood answer.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocSeafood #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+        },
+        "tiktok": {
+          "caption": "Upmarket seafood terrace for under $30. Phu Quoc eats different. #PhuQuocFood #PhuQuocTips #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "Upmarket seafood. Under $30.",
+          "scenes": [
+            "Exterior shot: busy terrace facing sea",
+            "Close-up: fresh seafood platter lands",
+            "Wide shot: packed dining floor, Duong Dong",
+            "Zoom in: price on menu, $15-30 range",
+            "Final frame: 4.2★ / 5,075 reviews on screen"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJxyir2P0fCDERr4lf9WU--CQ",
+      "placeName": "Mai Hương Beachfront",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-06-Rr4lf9WU--CQ-0.jpg",
+        "out/media/2026-12-06-Rr4lf9WU--CQ-1.jpg",
+        "out/media/2026-12-06-Rr4lf9WU--CQ-2.jpg",
+        "out/media/2026-12-06-Rr4lf9WU--CQ-3.jpg",
+        "out/media/2026-12-06-Rr4lf9WU--CQ-4.jpg",
+        "out/media/2026-12-06-Rr4lf9WU--CQ-5.jpg",
+        "out/media/2026-12-06-Rr4lf9WU--CQ-6.jpg",
+        "out/media/2026-12-06-Rr4lf9WU--CQ-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-06-Rr4lf9WU--CQ.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.9 stars. 3,885 reviews. At a beachfront restaurant in Phu Quoc.\n\nMai Hương Beachfront sits right on the Grand World waterfront at Quãng Trường Biển. That rating doesn't happen by accident. Nearly 4,000 people agreed. That's not luck, that's consistency.\n\nAdd this to your Phu Quoc itinerary now. Save this post.",
+          "video_caption": "Watch the food land on that beachfront table at Mai Hương Beachfront. Grand World views, 4.9 stars, 3,885 reviews. This is what a perfect Phu Quoc dinner looks like.",
+          "first_comment": "#PhuQuoc #PhuQuocRestaurants #PhuQuocFood #GrandWorldPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips"
+        },
+        "instagram": {
+          "caption": "4.9 stars. 3,885 reviews. Beachfront in Phu Quoc.\n\nMai Hương Beachfront at Quãng Trường Biển. Save this for your trip.",
+          "video_caption": "3,885 people rated this 4.9 stars. Mai Hương Beachfront delivers every time. Tag your travel buddy.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #GrandWorldPhuQuoc #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocEats"
+        },
+        "tiktok": {
+          "caption": "4.9 stars & 3,885 reviews at this Phu Quoc beachfront spot. Mai Hương Beachfront hits different. #PhuQuoc #PhuQuocFood #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "4.9★ / 3,885 reviews.",
+          "scenes": [
+            "Aerial pan: Grand World waterfront",
+            "Walk up to Mai Hương Beachfront entrance",
+            "Dishes arriving at beachfront table",
+            "Close-up: food detail, steam rising",
+            "Wide shot: ocean backdrop, diners eating"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJf6ykc4iMpzER-X7O0fSCJSs",
+      "placeName": "Si’s Crab House Seafood Restaurant",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-06-R-X7O0fSCJSs-0.jpg",
+        "out/media/2026-12-06-R-X7O0fSCJSs-1.jpg",
+        "out/media/2026-12-06-R-X7O0fSCJSs-2.jpg",
+        "out/media/2026-12-06-R-X7O0fSCJSs-3.jpg",
+        "out/media/2026-12-06-R-X7O0fSCJSs-4.jpg",
+        "out/media/2026-12-06-R-X7O0fSCJSs-5.jpg",
+        "out/media/2026-12-06-R-X7O0fSCJSs-6.jpg",
+        "out/media/2026-12-06-R-X7O0fSCJSs-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you wandered down Đường Nguyễn Trãi and found Si's Crab House Seafood Restaurant. 1,857 reviews. 4.3 stars. Crab, fresh from the water, cooked the way locals actually order it. Duong Dong's seafood scene has no shortage of options, but this one keeps pulling people back. Save this for your Phu Quoc trip.",
+          "video_caption": "Fresh crab, cracked open tableside at Si's Crab House Seafood Restaurant in Duong Dong. 1,857 people reviewed this place. Watch why.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocSeafood #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "POV: you found Si's Crab House Seafood Restaurant. 4.3 stars, 1,857 reviews. Duong Dong's crab spot. Tag your travel buddy.",
+          "video_caption": "Cracked crab, Duong Dong docks, 1,857 reviews. Si's Crab House delivers.",
+          "hashtags": "#PhuQuocFood #PhuQuocSeafood #PhuQuocTips #PhuQuocRestaurant #VietnamTravel #TravelTips #TravelReels #FoodReels"
+        },
+        "tiktok": {
+          "caption": "Walked down Đường Nguyễn Trãi and ended up here. 1,857 reviews don't lie. #PhuQuoc #PhuQuocFood #PhuQuocSeafood #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "POV: best crab in Duong Dong",
+          "scenes": [
+            "Exterior sign: Si's Crab House, Đường Nguyễn Trãi",
+            "Live crabs in tank, close-up shot",
+            "Chef cracks crab over open flame",
+            "Plate lands on table, steam rising",
+            "Fork pulls meat from shell, slow motion",
+            "Full table spread, happy diners"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ6ZS5Zl6MpzERb-qhkr9ofs4",
+      "placeName": "Phuong Hoang Seafood Restaurant",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-06-Rb-qhkr9ofs4-0.jpg",
+        "out/media/2026-12-06-Rb-qhkr9ofs4-1.jpg",
+        "out/media/2026-12-06-Rb-qhkr9ofs4-2.jpg",
+        "out/media/2026-12-06-Rb-qhkr9ofs4-3.jpg",
+        "out/media/2026-12-06-Rb-qhkr9ofs4-4.jpg",
+        "out/media/2026-12-06-Rb-qhkr9ofs4-5.jpg",
+        "out/media/2026-12-06-Rb-qhkr9ofs4-6.jpg",
+        "out/media/2026-12-06-Rb-qhkr9ofs4-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-06-Rb-qhkr9ofs4.mp4",
+      "content": {
+        "hookArchetype": "SHOCK_PRICE",
+        "facebook": {
+          "caption": "Fresh seafood for $15-30 a head. In Phu Quoc. At a spot with 2,087 reviews and 4.5 stars.\n\nPhuong Hoang Seafood Restaurant on Đường Trần Hưng Đạo is the move. Local crowds, real portions, no resort markup. Grilled, steamed, or stir-fried, your call.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Watch the seafood land on this table. 4.5 stars, 2,087 reviews, $15-30 per person. Phuong Hoang Seafood Restaurant is not playing around.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocSeafood #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "$15-30 for fresh seafood. 4.5 stars. 2,087 reviews. Phuong Hoang Seafood Restaurant delivers.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Seafood this fresh for under $30 a head. Phuong Hoang on Đường Trần Hưng Đạo. No debate.",
+          "hashtags": "#PhuQuocFood #PhuQuocSeafood #PhuQuocRestaurants #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+        },
+        "tiktok": {
+          "caption": "Fresh seafood, $15-30, 4.5 stars. Phuong Hoang Seafood Restaurant is the one. #PhuQuoc #PhuQuocFood #PhuQuocSeafood #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "$30 seafood feast. Phu Quoc.",
+          "scenes": [
+            "Pan across full table of seafood dishes",
+            "Close-up: grilled prawns hitting the plate",
+            "Show busy dining room, local crowd",
+            "Zoom into 4.5-star rating on screen",
+            "Fork pierces fish, steam rises"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJFxJfXGiNpzER5oQGw5O9TkU",
+      "placeName": "Nhà hàng hải sản Thuận Kiều 2 - Fresh Seafood & Vietnamese Cuisine",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-06-R5oQGw5O9TkU-0.jpg",
+        "out/media/2026-12-06-R5oQGw5O9TkU-1.jpg",
+        "out/media/2026-12-06-R5oQGw5O9TkU-2.jpg",
+        "out/media/2026-12-06-R5oQGw5O9TkU-3.jpg",
+        "out/media/2026-12-06-R5oQGw5O9TkU-4.jpg",
+        "out/media/2026-12-06-R5oQGw5O9TkU-5.jpg",
+        "out/media/2026-12-06-R5oQGw5O9TkU-6.jpg",
+        "out/media/2026-12-06-R5oQGw5O9TkU-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists walk straight past Nhà hàng hải sản Thuận Kiều 2 on Trần Hưng Đạo. Big mistake. 4.7 stars across 739 reviews, and the crowd inside is almost entirely local. That's the tell. Fresh seafood, Vietnamese classics, and zero tourist markup. Add this to your Phu Quoc list before the crowds catch on. Save this for your Phu Quoc trip.",
+          "video_caption": "Watch what locals are ordering at Nhà hàng hải sản Thuận Kiều 2. Fresh seafood hitting the table, 4.7 stars, 739 reviews deep. This is the spot on Trần Hưng Đạo the resort menus don't want you finding.",
+          "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocFood #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Locals don't post about Nhà hàng hải sản Thuận Kiều 2. 4.7★, 739 reviews, barely a tourist in sight. Tag your travel buddy.",
+          "video_caption": "739 reviews. Packed with locals. Zero tourist traps. Nhà hàng hải sản Thuận Kiều 2 is the real move on Trần Hưng Đạo.",
+          "hashtags": "#PhuQuocFood #PhuQuocSeafood #PhuQuocRestaurant #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+        },
+        "tiktok": {
+          "caption": "Locals eat here. Tourists walk past. Don't be that tourist. #PhuQuoc #PhuQuocFood #PhuQuocSeafood #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "Locals eat here. Tourists don't.",
+          "scenes": [
+            "Exterior shot: busy local crowd at entrance",
+            "Tanks of live seafood up close",
+            "Plates of fresh dishes arriving at table",
+            "Locals eating, no tourist faces in frame",
+            "Close-up: 4.7★ rating on screen"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJVX1ODrIfCDERlnrDWWdlWYQ",
+      "placeName": "Mai Hương Restaurant - Grand World Phú Quốc",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-06-RlnrDWWdlWYQ-0.jpg",
+        "out/media/2026-12-06-RlnrDWWdlWYQ-1.jpg",
+        "out/media/2026-12-06-RlnrDWWdlWYQ-2.jpg",
+        "out/media/2026-12-06-RlnrDWWdlWYQ-3.jpg",
+        "out/media/2026-12-06-RlnrDWWdlWYQ-4.jpg",
+        "out/media/2026-12-06-RlnrDWWdlWYQ-5.jpg",
+        "out/media/2026-12-06-RlnrDWWdlWYQ-6.jpg",
+        "out/media/2026-12-06-RlnrDWWdlWYQ-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-06-RlnrDWWdlWYQ.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.8 stars. 4,106 reviews. At a restaurant inside Grand World Phú Quốc.\n\nMai Hương Restaurant is not flying under the radar. Over four thousand people rated it and the score barely moved. That means consistency, not luck.\n\nIf you're staying near Grand World or just walking the strip, this is the one to stop at.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "4,106 reviews at Mai Hương Restaurant and the rating is still 4.8. Watch what comes out of this kitchen inside Grand World Phú Quốc. Your dinner plans just changed.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #GrandWorldPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "4.8 stars. 4,106 reviews. Mai Hương Restaurant at Grand World Phú Quốc.\n\nThat score doesn't hold without the food backing it up. Add it to the list.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "4,106 people rated this place and it's still sitting at 4.8. Mai Hương Restaurant, Grand World Phú Quốc. Don't walk past it.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #GrandWorldPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+        },
+        "tiktok": {
+          "caption": "4.8 stars from 4,106 reviews. Mai Hương Restaurant at Grand World Phú Quốc hits different. #PhuQuoc #PhuQuocFood #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "4,106 reviews. Still 4.8★.",
+          "scenes": [
+            "Pan across Grand World Phú Quốc entrance at night",
+            "Push into Mai Hương Restaurant signage",
+            "Close-up: dishes arriving on the table",
+            "Slow zoom on steaming bowl or plated dish",
+            "Cut to review screen: 4.8, 4106 ratings"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJybqyDQCRpzER7ojvdd5xiqQ",
+      "placeName": "Bè Nắng - Quán Ăn Hải Sản Tươi Sống Trên Bè Phú Quốc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-06-R7ojvdd5xiqQ-0.jpg",
+        "out/media/2026-12-06-R7ojvdd5xiqQ-1.jpg",
+        "out/media/2026-12-06-R7ojvdd5xiqQ-2.jpg",
+        "out/media/2026-12-06-R7ojvdd5xiqQ-3.jpg",
+        "out/media/2026-12-06-R7ojvdd5xiqQ-4.jpg",
+        "out/media/2026-12-06-R7ojvdd5xiqQ-5.jpg",
+        "out/media/2026-12-06-R7ojvdd5xiqQ-6.jpg",
+        "out/media/2026-12-06-R7ojvdd5xiqQ-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists keep walking past this. Bè Nắng is a floating seafood restaurant sitting right on the water in Phú Quốc. Fresh catch, $15-30 a head, 4.6 stars from people who actually found it. You pick your seafood live from the tank. It arrives grilled, steamed, or fried minutes later. Save this for your Phu Quoc trip.",
+          "video_caption": "Live tanks on a floating raft. You point, they cook. Bè Nắng delivers fresh seafood over the water for $15-30 a person. 4.6 stars and barely on the tourist radar.",
+          "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocFood #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Locals don't post about Bè Nắng. Floating seafood restaurant. Live tanks. $15-30 a head. 4.6 stars.\n\nTag your travel buddy.",
+          "video_caption": "Pick it live from the tank. Eat it on the water. Bè Nắng, Phú Quốc. Under $30 a head.",
+          "hashtags": "#PhuQuocFood #PhuQuocSeafood #PhuQuocTips #PhuQuocRestaurant #VietnamTravel #TravelTips #TravelReels #FoodieTravel"
+        },
+        "tiktok": {
+          "caption": "Floating seafood restaurant in Phú Quốc most tourists never find. $15-30 a head. 4.6 stars. #PhuQuoc #PhuQuocFood #SeafoodLovers"
+        },
+        "video_script": {
+          "hook": "Locals don't post this spot.",
+          "scenes": [
+            "Aerial: floating raft on blue water",
+            "Close-up: live crabs in tank",
+            "Hand points, staff lifts seafood out",
+            "Grill flames, smoke rising close-up",
+            "Full plate lands on wooden table",
+            "Wide shot: guests eating on the water"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJae-ceQCNpzERtWCIN8zNl3g",
+      "placeName": "NHÀ HÀNG PHỐ ĐẢO PHÚ QUỐC",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-06-RtWCIN8zNl3g-0.jpg",
+        "out/media/2026-12-06-RtWCIN8zNl3g-1.jpg",
+        "out/media/2026-12-06-RtWCIN8zNl3g-2.jpg",
+        "out/media/2026-12-06-RtWCIN8zNl3g-3.jpg",
+        "out/media/2026-12-06-RtWCIN8zNl3g-4.jpg",
+        "out/media/2026-12-06-RtWCIN8zNl3g-5.jpg",
+        "out/media/2026-12-06-RtWCIN8zNl3g-6.jpg",
+        "out/media/2026-12-06-RtWCIN8zNl3g-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-06-RtWCIN8zNl3g.mp4",
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Locals don't post about NHÀ HÀNG PHỐ ĐẢO PHÚ QUỐC. Under $10 a head. Fresh seafood on Đường 30 Tháng 4 in Dương Đông, far from the resort crowds. 4.9 stars from 51 real diners. That rating doesn't happen without seriously good food. Skip the tourist strip. Eat here instead. Save this for your Phu Quoc trip.",
+          "video_caption": "Watch the locals fill this place up. NHÀ HÀNG PHỐ ĐẢO PHÚ QUỐC, Dương Đông, under $10 a person. 4.9 stars. Plates hitting the table fast. This is where Phu Quoc actually eats.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocSeafood #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Locals don't post about this place. NHÀ HÀNG PHỐ ĐẢO PHÚ QUỐC. Under $10. 4.9 stars. Go. Save this for your Phu Quoc trip.",
+          "video_caption": "Fresh seafood. Under $10. 4.9 stars. NHÀ HÀNG PHỐ ĐẢO PHÚ QUỐC is where Phu Quoc locals actually eat.",
+          "hashtags": "#PhuQuocFood #PhuQuocSeafood #PhuQuocRestaurants #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+        },
+        "tiktok": {
+          "caption": "Locals keep this one quiet. NHÀ HÀNG PHỐ ĐẢO PHÚ QUỐC. Under $10. 4.9 stars. #PhuQuoc #PhuQuocFood #PhuQuocTips"
+        },
+        "video_script": {
+          "hook": "Locals keep this one quiet.",
+          "scenes": [
+            "Street-level sign: NHÀ HÀNG PHỐ ĐẢO PHÚ QUỐC",
+            "Packed tables, mostly local faces",
+            "Steaming seafood plates arriving fast",
+            "Close-up: fresh prawns, shells cracking",
+            "Price check on screen: under $10 pp",
+            "Rating card: 4.9 stars, 51 reviews"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    }
+  ]
+}

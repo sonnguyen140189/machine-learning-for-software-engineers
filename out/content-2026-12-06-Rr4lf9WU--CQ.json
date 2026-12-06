@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 3,885 reviews. At a beachfront restaurant in Phu Quoc.\n\nMai Hương Beachfront sits right on the Grand World waterfront at Quãng Trường Biển. That rating doesn't happen by accident. Nearly 4,000 people agreed. That's not luck, that's consistency.\n\nAdd this to your Phu Quoc itinerary now. Save this post.",
+    "video_caption": "Watch the food land on that beachfront table at Mai Hương Beachfront. Grand World views, 4.9 stars, 3,885 reviews. This is what a perfect Phu Quoc dinner looks like.",
+    "first_comment": "#PhuQuoc #PhuQuocRestaurants #PhuQuocFood #GrandWorldPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 3,885 reviews. Beachfront in Phu Quoc.\n\nMai Hương Beachfront at Quãng Trường Biển. Save this for your trip.",
+    "video_caption": "3,885 people rated this 4.9 stars. Mai Hương Beachfront delivers every time. Tag your travel buddy.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #GrandWorldPhuQuoc #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocEats"
+  },
+  "tiktok": {
+    "caption": "4.9 stars & 3,885 reviews at this Phu Quoc beachfront spot. Mai Hương Beachfront hits different. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4.9★ / 3,885 reviews.",
+    "scenes": [
+      "Aerial pan: Grand World waterfront",
+      "Walk up to Mai Hương Beachfront entrance",
+      "Dishes arriving at beachfront table",
+      "Close-up: food detail, steam rising",
+      "Wide shot: ocean backdrop, diners eating"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists walk straight past Nhà hàng hải sản Thuận Kiều 2 on Trần Hưng Đạo. Big mistake. 4.7 stars across 739 reviews, and the crowd inside is almost entirely local. That's the tell. Fresh seafood, Vietnamese classics, and zero tourist markup. Add this to your Phu Quoc list before the crowds catch on. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch what locals are ordering at Nhà hàng hải sản Thuận Kiều 2. Fresh seafood hitting the table, 4.7 stars, 739 reviews deep. This is the spot on Trần Hưng Đạo the resort menus don't want you finding.",
+    "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocFood #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Locals don't post about Nhà hàng hải sản Thuận Kiều 2. 4.7★, 739 reviews, barely a tourist in sight. Tag your travel buddy.",
+    "video_caption": "739 reviews. Packed with locals. Zero tourist traps. Nhà hàng hải sản Thuận Kiều 2 is the real move on Trần Hưng Đạo.",
+    "hashtags": "#PhuQuocFood #PhuQuocSeafood #PhuQuocRestaurant #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "Locals eat here. Tourists walk past. Don't be that tourist. #PhuQuoc #PhuQuocFood #PhuQuocSeafood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "Locals eat here. Tourists don't.",
+    "scenes": [
+      "Exterior shot: busy local crowd at entrance",
+      "Tanks of live seafood up close",
+      "Plates of fresh dishes arriving at table",
+      "Locals eating, no tourist faces in frame",
+      "Close-up: 4.7★ rating on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "SHOCK_PRICE",
+  "facebook": {
+    "caption": "Upmarket seafood plates with a sea view terrace. Under $30 a head at Xin Chao.\n\nFresh catch, buzzing atmosphere, Đường Trần Hưng Đạo address in Duong Dong. 5,075 reviews at 4.2★ back it up. This is the kind of dinner that makes people rethink their resort meal plan.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the plates land at Xin Chao. Upmarket seafood, open terrace over the water, $15-30 a person. 5,075 people rated this 4.2★ for a reason. Duong Dong's best-value seafood table.",
+    "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Upmarket seafood with a sea view. Under $30 a head at Xin Chao. 5,075 reviews at 4.2★.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Sea terrace. Fresh catch. $15-30 a person. Xin Chao is Duong Dong's seafood answer.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocSeafood #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "Upmarket seafood terrace for under $30. Phu Quoc eats different. #PhuQuocFood #PhuQuocTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Upmarket seafood. Under $30.",
+    "scenes": [
+      "Exterior shot: busy terrace facing sea",
+      "Close-up: fresh seafood platter lands",
+      "Wide shot: packed dining floor, Duong Dong",
+      "Zoom in: price on menu, $15-30 range",
+      "Final frame: 4.2★ / 5,075 reviews on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

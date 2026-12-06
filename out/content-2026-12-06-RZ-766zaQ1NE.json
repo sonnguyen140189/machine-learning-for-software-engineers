@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "Some meals you remember for the food. Some for the view. Mare gives you both at once.\n\nItalian fine dining perched inside Sunset Town, with 4.7 stars across 949 reviews. At $100+ a head, it earns every dollar. The kind of dinner that makes Phu Quoc feel like a different world.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Sunset light hits the water. A plate of pasta arrives. This is Mare, inside Sunset Town, and 949 people gave it 4.7 stars for a reason. Italian fine dining that actually delivers.",
+    "first_comment": "#PhuQuoc #PhuQuocRestaurants #ThingsToDoPhuQuoc #VisitVietnam #TravelTips #VietnamFood #SunsetTown"
+  },
+  "instagram": {
+    "caption": "Some dinners just fix everything. Mare, Sunset Town. 4.7 stars, 949 reviews, Italian fine dining at its best.\n\nSave this.",
+    "video_caption": "Italian fine dining. Sunset Town backdrop. 4.7 stars and 949 people agree, Mare is worth every cent.",
+    "hashtags": "#PhuQuocRestaurants #PhuQuocFood #SunsetTownPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "This dinner in Phu Quoc will reset you. Mare, Sunset Town. 4.7★ 949 reviews. #PhuQuoc #PhuQuocFood #SunsetTown #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "This meal fixed my whole trip.",
+    "scenes": [
+      "Pan up Sunset Town facade at golden hour",
+      "Walk through Mare entrance, warm lighting",
+      "Close-up: pasta plated with precision",
+      "Wide shot: table with sea view behind",
+      "Reaction shot: first bite, eyes close"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

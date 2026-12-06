@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you wandered down Đường Nguyễn Trãi and found Si's Crab House Seafood Restaurant. 1,857 reviews. 4.3 stars. Crab, fresh from the water, cooked the way locals actually order it. Duong Dong's seafood scene has no shortage of options, but this one keeps pulling people back. Save this for your Phu Quoc trip.",
+    "video_caption": "Fresh crab, cracked open tableside at Si's Crab House Seafood Restaurant in Duong Dong. 1,857 people reviewed this place. Watch why.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocSeafood #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: you found Si's Crab House Seafood Restaurant. 4.3 stars, 1,857 reviews. Duong Dong's crab spot. Tag your travel buddy.",
+    "video_caption": "Cracked crab, Duong Dong docks, 1,857 reviews. Si's Crab House delivers.",
+    "hashtags": "#PhuQuocFood #PhuQuocSeafood #PhuQuocTips #PhuQuocRestaurant #VietnamTravel #TravelTips #TravelReels #FoodReels"
+  },
+  "tiktok": {
+    "caption": "Walked down Đường Nguyễn Trãi and ended up here. 1,857 reviews don't lie. #PhuQuoc #PhuQuocFood #PhuQuocSeafood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "POV: best crab in Duong Dong",
+    "scenes": [
+      "Exterior sign: Si's Crab House, Đường Nguyễn Trãi",
+      "Live crabs in tank, close-up shot",
+      "Chef cracks crab over open flame",
+      "Plate lands on table, steam rising",
+      "Fork pulls meat from shell, slow motion",
+      "Full table spread, happy diners"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

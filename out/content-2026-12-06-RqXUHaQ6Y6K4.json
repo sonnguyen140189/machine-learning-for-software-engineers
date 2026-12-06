@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists keep walking past this place. 4.7 stars. 1,325 reviews. Sitting on Đường Nguyễn Trãi while the crowds head straight to the resort restaurants. Blue Seafood (블루씨푸드) is the seafood spot locals actually return to, not the one with the big sign out front. Fresh catch, real portions, Phu Quoc done right. Save this for your Phu Quoc trip.",
+    "video_caption": "Fresh seafood hitting the table at Blue Seafood (블루씨푸드) on Đường Nguyễn Trãi. 4.7 stars from 1,325 people who already know. Tag your travel buddy who needs to eat here.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocSeafood #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Locals don't post about Blue Seafood (블루씨푸드). 4.7 stars, 1,325 reviews, Đường Nguyễn Trãi. Save this before you book your resort dinner.",
+    "video_caption": "Fresh catch landing at Blue Seafood (블루씨푸드). 4.7 stars. Phu Quoc's quieter side of the plate.",
+    "hashtags": "#PhuQuocFood #PhuQuocSeafood #PhuQuocTips #PhuQuocRestaurant #VietnamTravel #TravelTips #TravelReels #FoodieTravel"
+  },
+  "tiktok": {
+    "caption": "Locals kept this one quiet. Blue Seafood 블루씨푸드, 4.7★, 1,325 reviews. #PhuQuoc #PhuQuocFood #SeafoodLovers #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this.",
+    "scenes": [
+      "Exterior shot: 34 Đường Nguyễn Trãi sign",
+      "Pan across fresh seafood display",
+      "Chef/staff plating a seafood dish",
+      "Close-up: food arriving at table",
+      "Wide shot: busy local crowd dining"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 4,106 reviews. At a restaurant inside Grand World Phú Quốc.\n\nMai Hương Restaurant is not flying under the radar. Over four thousand people rated it and the score barely moved. That means consistency, not luck.\n\nIf you're staying near Grand World or just walking the strip, this is the one to stop at.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "4,106 reviews at Mai Hương Restaurant and the rating is still 4.8. Watch what comes out of this kitchen inside Grand World Phú Quốc. Your dinner plans just changed.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #GrandWorldPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.8 stars. 4,106 reviews. Mai Hương Restaurant at Grand World Phú Quốc.\n\nThat score doesn't hold without the food backing it up. Add it to the list.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "4,106 people rated this place and it's still sitting at 4.8. Mai Hương Restaurant, Grand World Phú Quốc. Don't walk past it.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #GrandWorldPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "4.8 stars from 4,106 reviews. Mai Hương Restaurant at Grand World Phú Quốc hits different. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4,106 reviews. Still 4.8★.",
+    "scenes": [
+      "Pan across Grand World Phú Quốc entrance at night",
+      "Push into Mai Hương Restaurant signage",
+      "Close-up: dishes arriving on the table",
+      "Slow zoom on steaming bowl or plated dish",
+      "Cut to review screen: 4.8, 4106 ratings"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
