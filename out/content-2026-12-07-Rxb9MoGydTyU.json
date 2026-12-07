@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 1,284 reviews. For a cocktail bar in Phu Quoc.\n\nBittersweet - Cocktail & Chocolate on Đường Trần Hưng Đạo is not messing around. Craft cocktails paired with chocolate. That combo hits different at night.\n\nPrices run $15-30 per person. That's a full evening out, not just a drink.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Cocktails meet chocolate at Bittersweet and 1,284 people gave it 4.8 stars. Watch what lands on the table and tell me this isn't your next night out in Phu Quoc.",
+    "first_comment": "#PhuQuoc #PhuQuocNightlife #PhuQuocBars #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.8 stars. 1,284 reviews. Cocktails AND chocolate. Bittersweet, Phu Quoc.\n\n$15-30/person for a full night. Tag your travel buddy.",
+    "video_caption": "1,284 people rated this bar 4.8. Cocktails paired with chocolate on Đường Trần Hưng Đạo. Phu Quoc nights just leveled up.",
+    "hashtags": "#PhuQuocBars #PhuQuocNightlife #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "4.8 stars for a cocktail and chocolate bar in Phu Quoc. $15-30/person. Yeah. #PhuQuoc #PhuQuocBars #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.8★ 1,284 reviews. One bar.",
+    "scenes": [
+      "Pan across dark moody bar interior",
+      "Bartender pours layered cocktail slow",
+      "Chocolate pieces placed beside glass",
+      "Close-up: first sip, eyes close",
+      "Show street sign: Đường Trần Hưng Đạo"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

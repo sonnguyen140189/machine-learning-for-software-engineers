@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "306 reviews. Every single one gives Phở Feu 5 stars.\n\nThat's not luck. That's a kitchen that gets it right every time.\n\nBowl of pho on Đường Trần Hưng Đạo that locals and tourists both return to. Around $15-30 a head. No gimmicks, no rooftop views, just broth that earns a perfect score.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch this bowl land on the table. Steam rising, broth dark and deep. 306 people gave Phở Feu 5 stars, this is the reason why.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "306 reviews. Perfect 5 stars. Zero exceptions.\n\nPhở Feu on Đường Trần Hưng Đạo earns every one.\n\nTag your travel buddy.",
+    "video_caption": "Perfect 5 stars. 306 people. The broth at Phở Feu does not miss.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #Pho"
+  },
+  "tiktok": {
+    "caption": "306 reviews. All 5 stars. Phở Feu on Đường Trần Hưng Đạo is not an accident. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "306 reviews. All 5 stars.",
+    "scenes": [
+      "Close-up: steaming pho bowl hits table",
+      "Chopsticks lift thick rice noodles",
+      "Broth poured slow from ladle",
+      "Street sign: Đường Trần Hưng Đạo visible",
+      "Review screen showing 5.0 stars, 306 count"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

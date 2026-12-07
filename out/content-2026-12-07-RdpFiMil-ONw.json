@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes a bad travel day.\n\nROOFTOP LOUNGE on Đường Trần Hưng Đạo hits different at golden hour. Cold drink in hand, Phu Quoc sky going orange, 5.0 stars from 119 reviews, and you're paying $15-30 for the whole thing.\n\nNo loud music. No hustle. Just the kind of evening you came to Vietnam for.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the sky turn from blue to orange over Phu Quoc, drink in hand, rooftop all to yourself. ROOFTOP LOUNGE at 17 Đường Trần Hưng Đạo. 5.0 stars. $15-30 a person. This is the one.",
+    "first_comment": "#PhuQuoc #PhuQuocBars #PhuQuocNightlife #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "This place fixes a bad travel day. 5.0 stars. $15-30. Rooftop sunset over Phu Quoc.\n\nSave this for your trip.",
+    "video_caption": "Sky goes orange. Drink goes cold. ROOFTOP LOUNGE delivers every single time. 5.0 stars, 119 reviews.",
+    "hashtags": "#PhuQuocBars #PhuQuocNightlife #PhuQuocTips #PhuQuocFood #VietnamTravel #TravelTips #TravelReels #SunsetViews"
+  },
+  "tiktok": {
+    "caption": "5.0 stars on a rooftop in Phu Quoc for $15-30. This is the sunset bar. #PhuQuoc #PhuQuocBars #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "This fixes a bad travel day.",
+    "scenes": [
+      "Pan up staircase to rooftop entrance",
+      "Wide shot: Phu Quoc skyline at golden hour",
+      "Close-up: condensation on cold glass",
+      "Slow zoom out on empty rooftop chairs",
+      "Text overlay: 5.0 stars, 119 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

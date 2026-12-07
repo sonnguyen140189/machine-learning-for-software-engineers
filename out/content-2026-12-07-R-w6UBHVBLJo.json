@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists book the beach clubs. Locals who actually know rooftop bars point here.\n\nINK 360 sits on top of InterContinental Phu Quoc. Full 360-degree views. Cocktails at sunset. The kind of spot that makes every other bar on the island feel like a warm-up.\n\n4.7 stars across 825 reviews. That number doesn't lie.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "The sun drops. The whole South China Sea turns orange. And you're watching it from the highest rooftop bar in Phu Quoc. INK 360 at InterContinental does not miss. 4.7 stars. 825 people agree.",
+    "first_comment": "#PhuQuoc #PhuQuocBars #RooftopBarPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Tourists skip this. Big mistake.\n\nINK 360 rooftop bar. 4.7★, 825 reviews. Full 360 views at InterContinental Phu Quoc.\n\nTag your travel buddy.",
+    "video_caption": "360 degrees of ocean. One rooftop. INK 360 at InterContinental Phu Quoc hits different at golden hour.",
+    "hashtags": "#PhuQuocBars #RooftopPhuQuoc #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocNightlife"
+  },
+  "tiktok": {
+    "caption": "Nobody talks about this rooftop bar in Phu Quoc. INK 360. 4.7★. Go. #PhuQuoc #PhuQuocBars #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Tourists keep walking past this.",
+    "scenes": [
+      "Elevator doors open to rooftop",
+      "Camera pans full 360 ocean view",
+      "Bartender shakes cocktail, golden light",
+      "Sun hits horizon, crowd goes quiet",
+      "Shot of 4.7★ review screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

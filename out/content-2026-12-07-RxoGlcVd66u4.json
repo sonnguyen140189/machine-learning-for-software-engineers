@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes the bad travel day.\n\nVersailles - Beach Club Phú Quốc sits right on Đường Trần Hưng Đạo. Sand under your feet, cold drink in hand, sun going down. Dinner runs $15-30 a person. 4.6 stars across 476 reviews. For a beachfront club, that holds up.\n\nBook a table or just walk in at sunset. Either way, save this for your Phu Quoc trip.",
+    "video_caption": "Sun dropping over the water at Versailles - Beach Club Phú Quốc. Cold drink. Warm sand. $15-30 a head for all of this. 4.6 stars from 476 people who already know. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocRestaurants #BeachClubPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "This place fixes the bad travel day. Versailles - Beach Club Phú Quốc. Sunset, sand, $15-30/head. 4.6★ from 476 reviews.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Walk in. Sand underfoot. Sun almost gone. Versailles - Beach Club Phú Quốc hits differently at golden hour.",
+    "hashtags": "#PhuQuocBeaches #PhuQuocRestaurants #BeachClubVibes #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "Needed this after a rough travel day. Versailles - Beach Club Phú Quốc delivers. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "This place fixes burnout.",
+    "scenes": [
+      "Wide shot: beach club at golden hour",
+      "Feet in sand, waves behind",
+      "Drinks arriving at the table",
+      "Food spread, plates hit the table",
+      "Sun dipping below the horizon"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "983 reviews. 4.8 stars. For phở. In Phu Quoc.\n\nPHỞ HÒA ( Phố cổ Hà Nội) on Đường Trần Hưng Đạo is not a resort restaurant. It's the kind of bowl that makes you cancel your afternoon plans and order a second.\n\nRich broth, proper Hanoi-style pho, $15-30 per person. Worth every dong.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the broth hit the bowl. PHỞ HÒA ( Phố cổ Hà Nội) on Đường Trần Hưng Đạo. 983 people rated this 4.8 stars. One spoonful and you'll understand why.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "983 reviews. 4.8 stars. For a bowl of phở.\n\nPHỞ HÒA ( Phố cổ Hà Nội) hits different. Save this.",
+    "video_caption": "Broth this good at 4.8 stars. PHỞ HÒA ( Phố cổ Hà Nội), Phu Quoc. Order two bowls. Trust.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #Pho"
+  },
+  "tiktok": {
+    "caption": "983 reviews. 4.8 stars. This phở slaps. #PhuQuoc #PhuQuocFood #VietnamTravel #Pho"
+  },
+  "video_script": {
+    "hook": "983 reviews. 4.8 stars. Phở.",
+    "scenes": [
+      "Close-up: steaming broth poured into bowl",
+      "Hands pull apart fresh herbs, add to bowl",
+      "Chopsticks lift thick rice noodles slowly",
+      "Wide shot: packed local tables, no tourists",
+      "Spoon dips in, broth drips back golden"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

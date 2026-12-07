@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "SHOCK_PRICE",
+  "facebook": {
+    "caption": "Crab noodle soup for under $15. At Cua 350 in Duong Dong. Yes, that's a real place.\n\nThis bistro on Đường 30 Tháng 4 is pulling 4.9 stars across 149 reviews, and the price tag still doesn't make sense. Rich broth, fresh crab, Phu Quoc flavors done right, without the resort markup.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the broth hit the bowl. Cua 350 serves crab noodle soup at $$ prices with a 4.9-star track record. 149 people already know. Now you do too.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Crab noodle soup. Under $15. 4.9 stars. Cua 350 in Phu Quoc is not playing games.\n\nTag your travel buddy.",
+    "video_caption": "POV: you ordered crab noodle soup and it cost less than your airport coffee. Cua 350, Phu Quoc. 4.9★. Go.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodieTravel"
+  },
+  "tiktok": {
+    "caption": "4.9 stars. Crab noodle soup. Under $15. Cua 350 Phu Quoc hits different. #PhuQuoc #PhuQuocFood #VietnamFood #TravelTips"
+  },
+  "video_script": {
+    "hook": "Crab noodle soup. Under $15.",
+    "scenes": [
+      "Close-up: steaming broth poured into bowl",
+      "Pull back: full bowl lands on table",
+      "Fork lifts thick crab meat from soup",
+      "Wide shot: busy bistro, locals eating",
+      "Text overlay: 4.9★ 149 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
