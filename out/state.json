@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJiamiNwCNpzERGZfl84R9I3k",
+    "ChIJg86dEt2NpzERhuRCYB6zQoo",
+    "ChIJccUCppGNpzERY4DpGOmVA7o",
+    "ChIJH_PX_b6VpzERKTtTpGV5YXk",
+    "ChIJh6tNOEiNpzERxoGlcVd66u4",
+    "ChIJ-zqn9WCMpzER2Ko070p2nyo",
+    "ChIJa3OAsqONpzERxb9MoGydTyU",
+    "ChIJkX-ZsFiTpzER9TM2r77QY5g",
+    "ChIJg25lxluMpzERrx21QiH3gaI",
+    "ChIJ00OuQxuTpzER-w6UBHVBLJo",
+    "ChIJ-RvbtGiNpzER2H1IufKqjGc",
+    "ChIJgZXGLMmNpzERdpFiMil-ONw",
     "ChIJae-ceQCNpzERtWCIN8zNl3g",
     "ChIJybqyDQCRpzER7ojvdd5xiqQ",
     "ChIJVX1ODrIfCDERlnrDWWdlWYQ",
@@ -187,21 +199,189 @@
     "ChIJOawITM2NpzERxPm19sYAUpo",
     "ChIJjR83W0yNpzERUdxmKf-6ozw",
     "ChIJIxst3A-NpzERxKcvb8CHI2Y",
-    "ChIJT6Xejc2NpzERdkK-4arbWEI",
-    "ChIJH0aX5viNpzER9TG55g0FCcM",
-    "ChIJGXZel_ONpzERtQgInjMPXU4",
-    "ChIJTd2mCvyNpzERdeSpl6CVO3A",
-    "ChIJZTA3eeiNpzERbpv4uHBVcyY",
-    "ChIJqZTzF9-NpzERawUadUKlXUU",
-    "ChIJW-dwUgCNpzEROm6tVugd7qw",
-    "ChIJW0SI6z2NpzERKixqsVMmIkI",
-    "ChIJZ4DYfi6NpzERwk2Xbd77-PU",
-    "ChIJSQvg5PCNpzERilomshpyO-w",
-    "ChIJd0gNgm2NpzERDXfIdWAqH0U",
-    "ChIJgfT9NoygKU8R8P0qLndf3k0",
-    "ChIJjyDBQaiNpzER-ZJ13hHpdEw"
+    "ChIJT6Xejc2NpzERdkK-4arbWEI"
   ],
   "history": [
+    {
+      "date": "2026-12-07",
+      "placeId": "ChIJiamiNwCNpzERGZfl84R9I3k",
+      "placeName": "Cua 350 – Crab Noodle Soup Phu Quoc",
+      "results": {
+        "facebookVideo": {
+          "id": "1496979112392525"
+        },
+        "instagramReel": {
+          "id": "17949091002373455"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "placeId": "ChIJg86dEt2NpzERhuRCYB6zQoo",
+      "placeName": "Phở Feu",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136626325313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18182070697442923"
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "placeId": "ChIJccUCppGNpzERY4DpGOmVA7o",
+      "placeName": "PHỞ HÒA ( Phố cổ Hà Nội)",
+      "results": {
+        "facebookVideo": {
+          "id": "1852115352497786"
+        },
+        "instagramReel": {
+          "id": "18120972466804257"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "placeId": "ChIJH_PX_b6VpzERKTtTpGV5YXk",
+      "placeName": "Sunset Town",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136625419313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18354821506255189"
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "placeId": "ChIJh6tNOEiNpzERxoGlcVd66u4",
+      "placeName": "Versailles - Beach Club Phú Quốc",
+      "results": {
+        "facebookVideo": {
+          "id": "1686257893086428"
+        },
+        "instagramReel": {
+          "id": "18652468825014922"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "placeId": "ChIJ-zqn9WCMpzER2Ko070p2nyo",
+      "placeName": "The Rabbit Hole Irish Bar",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136624309313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17884731534631715"
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "placeId": "ChIJa3OAsqONpzERxb9MoGydTyU",
+      "placeName": "Bittersweet - Cocktail & Chocolate (비터스윗 - 칵테일 & 초콜릿)",
+      "results": {
+        "facebookVideo": {
+          "id": "2251646388731410"
+        },
+        "instagramReel": {
+          "id": "18113568491350143"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "placeId": "ChIJkX-ZsFiTpzER9TM2r77QY5g",
+      "placeName": "Fu Bar Regent Phu Quoc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136623445313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18119081564335796"
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "placeId": "ChIJg25lxluMpzERrx21QiH3gaI",
+      "placeName": "Blue Monkey Bar",
+      "results": {
+        "facebookVideo": {
+          "id": "2596832327480540"
+        },
+        "instagramReel": {
+          "id": "18151368733582499"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "placeId": "ChIJ00OuQxuTpzER-w6UBHVBLJo",
+      "placeName": "INK 360 Rooftop Bar",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136622509313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "error": "IG Graph /17841415599286595/media_publish failed: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"error_user_title\":\"Cannot Publish\",\"fbtrace_id\":\"A3rKWrxo70GxtooRFDga7kQ\"}}"
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "placeId": "ChIJ-RvbtGiNpzER2H1IufKqjGc",
+      "placeName": "Ocean Night Bar",
+      "results": {
+        "facebookVideo": {
+          "id": "1693675469001447"
+        },
+        "instagramReel": {
+          "id": "18136921681776263"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "placeId": "ChIJgZXGLMmNpzERdpFiMil-ONw",
+      "placeName": "ROOFTOP LOUNGE - PHU QUOC",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122136621525313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18092657213317129"
+        }
+      }
+    },
     {
       "date": "2026-12-06",
       "placeId": "ChIJae-ceQCNpzERtWCIN8zNl3g",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "error": "IG Graph /17841415599286595/media_publish failed: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"error_user_title\":\"Cannot Publish\",\"fbtrace_id\":\"ARW83sBq_ZexymsPwkWR8Tf\"}}"
-        }
-      }
-    },
-    {
-      "date": "2026-11-20",
-      "placeId": "ChIJH0aX5viNpzER9TG55g0FCcM",
-      "placeName": "A little Eatery",
-      "results": {
-        "facebookVideo": {
-          "id": "1699715378446827"
-        },
-        "instagramReel": {
-          "id": "18179646589452215"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-20",
-      "placeId": "ChIJGXZel_ONpzERtQgInjMPXU4",
-      "placeName": "Bún quậy THIỆN MỸ",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134343313313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18146629486586777"
-        }
-      }
-    },
-    {
-      "date": "2026-11-20",
-      "placeId": "ChIJTd2mCvyNpzERdeSpl6CVO3A",
-      "placeName": "Passion Pub & Sports Bar",
-      "results": {
-        "facebookVideo": {
-          "id": "4501374753456808"
-        },
-        "instagramReel": {
-          "id": "17972902395188189"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-20",
-      "placeId": "ChIJZTA3eeiNpzERbpv4uHBVcyY",
-      "placeName": "BEACH",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134342191313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18090782546295712"
-        }
-      }
-    },
-    {
-      "date": "2026-11-19",
-      "placeId": "ChIJqZTzF9-NpzERawUadUKlXUU",
-      "placeName": "Banana Garden",
-      "results": {
-        "facebookVideo": {
-          "id": "1167724466204682"
-        },
-        "instagramReel": {
-          "id": "18040013129909870"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-19",
-      "placeId": "ChIJW-dwUgCNpzEROm6tVugd7qw",
-      "placeName": "Ann Cafe & Brunch Phu Quoc ( Coffee Shop at Duong Dong Night Market )",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134160637313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18078411872773475"
-        }
-      }
-    },
-    {
-      "date": "2026-11-19",
-      "placeId": "ChIJW0SI6z2NpzERKixqsVMmIkI",
-      "placeName": "Bagels 'n Eggs",
-      "results": {
-        "facebookVideo": {
-          "id": "1684324476684013"
-        },
-        "instagramReel": {
-          "id": "18021058835971436"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-19",
-      "placeId": "ChIJZ4DYfi6NpzERwk2Xbd77-PU",
-      "placeName": "ANBA COFFEE",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134159635313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17997078444025762"
-        }
-      }
-    },
-    {
-      "date": "2026-11-19",
-      "placeId": "ChIJSQvg5PCNpzERilomshpyO-w",
-      "placeName": "Là-Men Coffee & Brunch Phu Quoc",
-      "results": {
-        "facebookVideo": {
-          "id": "2969348636751883"
-        },
-        "instagramReel": {
-          "id": "18401257363161745"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-19",
-      "placeId": "ChIJd0gNgm2NpzERDXfIdWAqH0U",
-      "placeName": "PHU QUOC DIVING CLUB - SSI DIVE CENTER",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134158471313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17915209845559729"
-        }
-      }
-    },
-    {
-      "date": "2026-11-19",
-      "placeId": "ChIJgfT9NoygKU8R8P0qLndf3k0",
-      "placeName": "Poseidon Diving School Phu Quoc Padi",
-      "results": {
-        "facebookVideo": {
-          "id": "1150600537928570"
-        },
-        "instagramReel": {
-          "id": "18130068571876789"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-19",
-      "placeId": "ChIJjyDBQaiNpzER-ZJ13hHpdEw",
-      "placeName": "Phil Hai Diving Club",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134157451313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18350533330262718"
         }
       }
     }
