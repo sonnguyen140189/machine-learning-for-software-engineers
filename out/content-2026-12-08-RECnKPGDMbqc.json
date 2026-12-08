@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "475 reviews. 4.5 stars. For a vegan restaurant in Phu Quoc.\n\nNhà Hàng Chay NẤM on Đường Nguyễn Trãi is not a compromise meal. It's the reason plant-based travelers keep coming back to this island. Around $15-30 per person for plates that earn that rating every single time.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch these plates land on the table and try not to book a table immediately. Nhà Hàng Chay NẤM has 475 reviews at 4.5 stars. The food does the talking. Around $15-30 per person. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #VeganVietnam #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocRestaurants #VeganTravel"
+  },
+  "instagram": {
+    "caption": "475 reviews. 4.5 stars. Vegan food in Phu Quoc hitting different at Nhà Hàng Chay NẤM. Around $15-30/person.\n\nSave this for your trip.",
+    "video_caption": "Plant-based plates, 4.5 stars, 475 people convinced. Nhà Hàng Chay NẤM deserves a spot on your Phu Quoc list.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #VeganVietnam #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #VeganTravel"
+  },
+  "tiktok": {
+    "caption": "475 reviews at 4.5 stars. Vegan done right in Phu Quoc. Nhà Hàng Chay NẤM is the one. #PhuQuoc #PhuQuocFood #VeganVietnam #VietnamTravel #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "475 reviews. 4.5★. Vegan.",
+    "scenes": [
+      "Exterior shot: 13 Đường Nguyễn Trãi sign",
+      "Hands lifting dish covers, steam rising",
+      "Close-up: colorful plant-based plates",
+      "Reviewer rating graphic: 4.5 stars, 475 reviews",
+      "Diner takes first bite, nods in approval"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

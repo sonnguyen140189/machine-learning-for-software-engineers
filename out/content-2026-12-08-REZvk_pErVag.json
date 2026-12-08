@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists walk straight past this place on Đường Trần Hưng Đạo. Big mistake.\n\nDgold Spa does body massage, foot massage, shampoo, and nails. All under one roof. 4.8 stars from 94 reviews, that's not luck, that's consistency.\n\nAfter a full day on the beach, your feet will thank you. Book ahead or walk in and hope for the gap.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Feet destroyed after a beach day? Watch this. Dgold Spa on Đường Trần Hưng Đạo. Body massage, foot massage, nails. 4.8 stars. The tourists keep walking past. Don't.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Tourists keep walking past Dgold Spa. 4.8 stars. 94 reviews. Body massage, foot massage, nails. All on Đường Trần Hưng Đạo.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Beach day wrecked your body. Dgold Spa on Đường Trần Hưng Đạo. 4.8 stars. Walk in. Walk out brand new.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SpaDay"
+  },
+  "tiktok": {
+    "caption": "The spa locals actually use in Phu Quoc. 4.8 stars. Zero tourist trap energy. #PhuQuoc #PhuQuocSpa #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this spa.",
+    "scenes": [
+      "Street-level shot: Dgold Spa sign on Đường Trần Hưng Đạo",
+      "Tourists walking past without stopping",
+      "Close-up: foot massage in progress",
+      "Nail station with client being served",
+      "Staff smiling, interior calm and clean",
+      "Text overlay: 4.8★, 94 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

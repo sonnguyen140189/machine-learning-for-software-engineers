@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists book the resort spa. Locals book Phu Quoc Day Spa - 푸꾸옥 스파 마사지 - 富国岛的水疗按摩.\n\n4.7 stars. 1,534 reviews. On Đường Trần Hưng Đạo, away from the main tourist drag.\n\nNo marble lobby. No inflated prices. Just solid massage work that earns repeat customers.\n\nIf your body needs a reset after beach days and long rides, this is the address.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Hands working, music low, street sounds outside. This is the Phu Quoc spa 1,534 people reviewed at 4.7 stars, and most tourists walk straight past it. Đường Trần Hưng Đạo is worth the detour.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #PhuQuocMassage #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Locals don't book the resort spa. They book this one. 4.7★, 1,534 reviews, Đường Trần Hưng Đạo.\n\nTag your travel buddy.",
+    "video_caption": "1,534 people found this Phu Quoc spa. Most tourists never do. Worth every minute on Đường Trần Hưng Đạo.",
+    "hashtags": "#PhuQuocSpa #PhuQuocMassage #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels"
+  },
+  "tiktok": {
+    "caption": "Tourists skip this. Locals don't. 4.7★ spa on Đường Trần Hưng Đạo. #PhuQuoc #PhuQuocSpa #PhuQuocTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this spa.",
+    "scenes": [
+      "Exterior shot: street-level sign, Đường Trần Hưng Đạo",
+      "Hands pouring massage oil, slow close-up",
+      "Client face-down, visibly relaxed",
+      "Google review screen: 4.7★, 1,534 reviews",
+      "Staff greeting at entrance, calm interior"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

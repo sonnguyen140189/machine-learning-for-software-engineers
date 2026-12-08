@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes burnout. YUJU SPA Phu Quoc on 99A Đường Trần Hưng Đạo has 5,956 reviews and a 4.9 star rating. That is not an accident. Walk in tense. Walk out like a different person. Book ahead, slots fill fast on this island. Save this for your Phu Quoc trip.",
+    "video_caption": "Hands working out every knot from that long-haul flight. YUJU SPA Phu Quoc. 4.9 stars across 5,956 reviews. Your body will thank you on day one.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "This place fixes burnout. YUJU SPA Phu Quoc. 4.9★ from 5,956 reviews. Book before you land. Save this for your Phu Quoc trip.",
+    "video_caption": "4.9 stars. 5,956 reviews. YUJU SPA Phu Quoc turns travel fatigue into full reset. Tag your travel buddy.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Walk in wrecked from travel. Walk out reset. YUJU SPA Phu Quoc, 4.9★, 5,956 reviews. #PhuQuoc #PhuQuocSpa #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "This place fixes burnout.",
+    "scenes": [
+      "Front entrance of YUJU SPA, calm lighting",
+      "Therapist hands pressing warm oil into back",
+      "Guest exhaling slowly, eyes closed",
+      "Close-up: 4.9 stars on booking screen",
+      "Guest stepping out, visibly relaxed"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

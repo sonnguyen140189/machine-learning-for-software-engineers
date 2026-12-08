@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 1,605 reviews. On a street most tourists never walk down.\n\nGlow Day Spa Massage 1 on 108 Đường Trần Hưng Đạo keeps showing up in every local recommendation list, and once you book a session you'll see why. Foot massage, full body massage, hot stone therapy. The kind of place that actually fixes the damage from a full day on the beach.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch what 1,605 people kept coming back for. Hot stone therapy at Glow Day Spa Massage 1, right on Đường Trần Hưng Đạo. Your legs will thank you after day one.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #PhuQuocTips #VisitVietnam #TravelTips #VietnamTravel #MassagePhuQuoc"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 1,605 reviews. Phu Quoc's most slept-on spa.\n\nGlow Day Spa Massage 1, foot to full body to hot stone. Tag your travel buddy.",
+    "video_caption": "Hot stone therapy. 4.9 stars. Book it before your legs give out. Glow Day Spa Massage 1.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SpaDay"
+  },
+  "tiktok": {
+    "caption": "4.9 stars with 1,605 reviews. Phu Quoc spa that actually delivers. #PhuQuoc #PhuQuocSpa #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.9★ 1,605 reviews. No hype.",
+    "scenes": [
+      "Exterior shot: 108 Đường Trần Hưng Đạo sign",
+      "Zoom in: Google rating 4.9, review count",
+      "Therapist setting up hot stones on table",
+      "Close-up: stones placed on client's back",
+      "Wide shot: calm spa interior, soft lighting",
+      "Final card: address text on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "5.0 stars. 112 reviews. Zero complaints.\n\nAurum Spa on Đ. 30 Tháng 4 is running a perfect score and the reviews back it up every single time. This is where you book a massage after a long beach day and actually feel the difference.\n\nPhu Quoc has a lot of spas. Most are fine. This one is not fine, it's flawless.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Hands moving. Tension leaving. 5.0 stars at Aurum Spa, 112 people rated it perfectly and not one went below that. Your rest day just got an upgrade.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "5.0 stars. 112 reviews. Aurum Spa doesn't miss.\n\nBook it before your beach day ends. Tag your travel buddy.",
+    "video_caption": "Perfect score. 112 people. Aurum Spa is the only massage spot in Phu Quoc running a flawless record.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocRelax #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "5.0 stars. 112 reviews. Aurum Spa is PERFECT. #PhuQuoc #PhuQuocSpa #TravelTips #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "5.0 STARS. 112 REVIEWS.",
+    "scenes": [
+      "Exterior shot: Aurum Spa entrance",
+      "Therapist prepares massage table",
+      "Hands work on client's shoulders",
+      "Close-up: relaxed face, eyes closed",
+      "Scroll through 5-star review screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

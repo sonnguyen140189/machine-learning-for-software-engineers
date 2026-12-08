@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists walk straight past this place on Đường Trần Hưng Đạo. Their loss.\n\nZEN Spa & Nail sits at 91/3 and pulls a 4.8★ from 479 reviews. That number does not happen by accident. Nails, spa treatments, real care. No upsell pressure. No resort markup.\n\nIf your feet have survived a week of Phu Quoc beaches, this is the stop you owe them.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "4.8 stars. 479 reviews. Zero hype on the tourist maps. Watch what ZEN Spa & Nail on Đường Trần Hưng Đạo actually looks like inside. This is why locals keep coming back.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Locals don't post about ZEN Spa & Nail. 4.8★, 479 reviews, zero tourist noise.\n\nTag your travel buddy.",
+    "video_caption": "479 people rated this 4.8★ and tourists still walk past it. ZEN Spa & Nail, Phu Quoc. Watch.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocNails #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Locals keep this one quiet. ZEN Spa & Nail, Phu Quoc. 4.8★ and no line. #PhuQuoc #PhuQuocSpa #TravelTips #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this spa.",
+    "scenes": [
+      "Exterior shot: 91/3 Đường Trần Hưng Đạo sign",
+      "Pan across clean, calm interior",
+      "Close-up: nail technician at work",
+      "Cut to: relaxed client, eyes closed",
+      "Zoom: 4.8★ rating on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
