@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "1,711 reviews. 4.1 stars. John's Tours Phú Quốc keeps showing up for a reason.\n\nBased on Đường Trần Hưng Đạo, this is the spot locals and repeat visitors point to when you ask about island tours. Snorkeling, island hopping, day trips, they run it all.\n\nIf you're planning time on the water, this is worth bookmarking before you land.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Over 1,700 people reviewed John's Tours Phú Quốc and kept the rating at 4.1. Watch what a day on the water actually looks like when you book through a name that holds up.",
+    "first_comment": "#PhuQuoc #PhuQuocTours #ThingsToDoPhuQuoc #VisitVietnam #TravelTips #IslandHopping #PhuQuocTravel"
+  },
+  "instagram": {
+    "caption": "1,711 reviews. 4.1 stars. John's Tours Phú Quốc earns it.\n\nIsland hopping, snorkeling, day trips, all in one place on Đường Trần Hưng Đạo. Save this.",
+    "video_caption": "4.1 stars from 1,711 people. John's Tours Phú Quốc on the water, no filters needed.",
+    "hashtags": "#PhuQuocTours #PhuQuocTravel #PhuQuocTips #IslandHopping #VietnamTravel #TravelTips #TravelReels"
+  },
+  "tiktok": {
+    "caption": "1,711 reviews and still delivering. John's Tours Phú Quốc hits different. #PhuQuoc #PhuQuocTours #IslandHopping #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "1,711 reviews. Still 4.1 stars.",
+    "scenes": [
+      "Boat pulling away from Phu Quoc shore",
+      "Gear loading, fins, masks, tanks",
+      "Underwater shot: coral and fish",
+      "Group on deck, island in background",
+      "Sign: John's Tours Phú Quốc, Đường Trần Hưng Đạo"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

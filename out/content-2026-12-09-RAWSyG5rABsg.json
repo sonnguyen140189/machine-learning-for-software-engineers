@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "19,767 reviews. 4.5 stars. And most tourists still don't put this on their list.\n\nSunworld Hòn Thơm runs the longest non-stop cable car over open sea in the world. You cross from Phu Quoc's south coast to Hòn Thơm island, water park on the other side, Ancient Rome theming throughout.\n\nThe views mid-cable are the kind you stop scrolling for.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Cable car launches off the mountain. Open ocean below. Hòn Thơm island ahead. Sunworld Hòn Thơm has 19,767 reviews for a reason. This is what the ride actually looks like.",
+    "first_comment": "#PhuQuoc #PhuQuocThingsToDo #HonThom #VisitVietnam #TravelTips #PhuQuocIsland #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "19,767 reviews. 4.5 stars. Still off most tourist itineraries.\n\nSunworld Hòn Thơm: cable car over open sea, water park, Ancient Rome vibes. Save this.",
+    "video_caption": "Open ocean 200m below your feet. Sunworld Hòn Thơm cable car, Phu Quoc. 19,767 reviews don't lie.",
+    "hashtags": "#PhuQuoc #PhuQuocThingsToDo #HonThomCableCar #PhuQuocTips #VietnamTravel #TravelReels #TravelTips #PhuQuocIsland #ThingsToDoPhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Longest sea cable car in the world. Phu Quoc. 19,767 reviews. #PhuQuoc #HonThom #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "19,767 reviews. See why.",
+    "scenes": [
+      "Cable car cabin lifts off mountain station",
+      "Open ocean stretches below, no land in sight",
+      "Island grows closer through cabin window",
+      "Water park slides and pools on arrival",
+      "Ancient Rome archways and statues on ground",
+      "Wide shot: full cable span over sea at golden hour"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

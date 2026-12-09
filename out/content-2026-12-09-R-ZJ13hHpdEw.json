@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 135 reviews. And most tourists walk straight past it.\n\nPhil Hai Diving Club on Đường Trần Hưng Đạo is quietly one of Phu Quoc's highest-rated dive operators. No flashy resort branding. Just serious divers who know the reefs around this island better than anyone.\n\nIf scuba is on your Phu Quoc list, this is the one to book.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Gear up, drop in, and see Phu Quoc from 10 meters below. Phil Hai Diving Club is sitting at 4.9 stars for a reason. 135 divers don't get it wrong.",
+    "first_comment": "#PhuQuoc #PhuQuocDiving #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 135 reviews. Phil Hai Diving Club earns every one.\n\nTop-rated dive spot on Đường Trần Hưng Đạo. Book it.\n\nTag your travel buddy.",
+    "video_caption": "Phu Quoc underwater. Phil Hai Diving Club. 4.9 stars. 135 divers agreed.",
+    "hashtags": "#PhuQuocDiving #PhuQuocTips #PhuQuocActivities #VietnamTravel #TravelTips #TravelReels #ScubaDiving"
+  },
+  "tiktok": {
+    "caption": "4.9 stars in Phu Quoc. The divers already know. #PhuQuoc #PhuQuocDiving #VietnamTravel #ScubaDiving"
+  },
+  "video_script": {
+    "hook": "4.9★. 135 dives rated.",
+    "scenes": [
+      "Diver suits up on the dock",
+      "Underwater shot: coral reef close-up",
+      "School of fish passes the camera",
+      "Diver signals thumbs up at depth",
+      "Surface shot: boat, blue water, Phu Quoc coast"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

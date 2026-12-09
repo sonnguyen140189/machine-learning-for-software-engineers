@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "1,575 reviews. Every single one gives 5 stars.\n\nVietnam Active - PADI 5 Star Diving Center Phú Quốc is not competing with other dive shops. It's in a different category.\n\nFirst dive? They've got you. Already certified? Go deeper. The reefs off Phu Quoc hit different when your instructor actually knows what they're doing.\n\nBook early. Slots fill fast in peak season.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch what a perfect 5-star dive briefing looks like. Gear check, reef rundown, zero nerves. Vietnam Active - PADI 5 Star Diving Center Phú Quốc makes first-timers feel like pros. This is why 1,575 people gave it a perfect score.",
+    "first_comment": "#PhuQuoc #PhuQuocDiving #DivingVietnam #VisitVietnam #TravelTips #PhuQuocTips #ScubaDiving"
+  },
+  "instagram": {
+    "caption": "1,575 reviews. Every one of them 5 stars. Vietnam Active - PADI 5 Star Diving Center Phú Quốc is the move.\n\nTag your dive buddy.",
+    "video_caption": "Perfect 5.0 from 1,575 divers. Vietnam Active - PADI 5 Star Diving Center Phú Quốc. Phu Quoc's reefs are waiting.",
+    "hashtags": "#PhuQuocDiving #PhuQuocTips #DivingVietnam #VietnamTravel #TravelTips #TravelReels #ScubaDiving #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "1,575 reviews. All 5 stars. No exceptions. Vietnam Active Phú Quốc just built different. #PhuQuocDiving #VietnamTravel #ScubaDiving #PhuQuoc"
+  },
+  "video_script": {
+    "hook": "1,575 reviews. All 5 stars.",
+    "scenes": [
+      "Diver gears up on sun-soaked dock",
+      "Instructor runs through reef map",
+      "Underwater shot: coral wall, fish swarm",
+      "Diver surfaces, big grin, thumbs up",
+      "5.0 star rating fills the screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

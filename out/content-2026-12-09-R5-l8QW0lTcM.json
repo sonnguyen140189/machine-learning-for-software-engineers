@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you stop scrolling tour operators and just book Liby Travel.\n\n4.8 stars across 250 reviews on Đường Trần Hưng Đạo. That number holds up.\n\nSnorkeling around Phu Quoc's reefs with a crew that actually knows the water. Not the crowded drop-and-go tours. Real stops, real coral.\n\nIf snorkeling is on your Phu Quoc list, this is where to start. Save this for your Phu Quoc trip.",
+    "video_caption": "Gear on. Boat moving. Reef below you in under an hour. Liby Travel snorkeling tours, 4.8 stars, 250 reviews. Book before the good dates fill up.",
+    "first_comment": "#PhuQuoc #PhuQuocSnorkeling #PhuQuocTours #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: you picked the right snorkeling tour on the first try. Liby Travel, 4.8★, 250 reviews. Save this for your Phu Quoc trip.",
+    "video_caption": "Mask on. Ocean under you. This is what 4.8 stars looks like. Liby Travel snorkeling tours, Phu Quoc.",
+    "hashtags": "#PhuQuocSnorkeling #PhuQuocTours #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #VisitVietnam #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "POV: found the snorkeling tour worth booking in Phu Quoc. 4.8★, 250 reviews. #PhuQuoc #PhuQuocSnorkeling #TravelTips"
+  },
+  "video_script": {
+    "hook": "POV: you found the right tour.",
+    "scenes": [
+      "Boat leaving Phu Quoc dock at dawn",
+      "Gear handed out, crew briefing guests",
+      "Underwater shot: colorful reef below",
+      "Snorkeler surfaces, big reaction",
+      "Review screen: 4.8★, 250 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

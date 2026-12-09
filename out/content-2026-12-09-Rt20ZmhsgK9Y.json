@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 440 reviews. Flipper Diving Club in Búng Gội, Phú Quốc is not flying under the radar anymore. Divers keep coming back and the rating keeps holding. Whether you're a first-time snorkeler or a certified diver chasing Phu Quoc's reefs, this is where locals and repeat visitors send you. Book early. Slots fill fast. Save this for your Phu Quoc trip.",
+    "video_caption": "Gear up, drop in. Flipper Diving Club is running 4.9 stars across 440 reviews and the reefs around Búng Gội, Phú Quốc deliver. Watch what happens when the water clears.",
+    "first_comment": "#PhuQuoc #PhuQuocDiving #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 440 dives worth of proof. Flipper Diving Club, Búng Gội, Phú Quốc. Tag your travel buddy.",
+    "video_caption": "440 reviews. Still 4.9. Flipper Diving Club earns it every single dive.",
+    "hashtags": "#PhuQuocDiving #PhuQuocTips #PhuQuocVietnam #VietnamTravel #TravelTips #TravelReels #ScubaDiving"
+  },
+  "tiktok": {
+    "caption": "4.9 stars. 440 reviews. Flipper Diving Club in Phú Quốc hits different underwater. #PhuQuoc #PhuQuocDiving #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4.9★ across 440 dives.",
+    "scenes": [
+      "Close-up: diver pulling on fins poolside",
+      "Boat cutting through Búng Gội bay",
+      "Underwater: coral reef comes into frame",
+      "Diver signals OK to camera",
+      "Surface shot: crew high-fiving on deck"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

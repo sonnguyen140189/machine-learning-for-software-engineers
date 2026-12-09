@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you booked an island hopping snorkel tour and had no idea what you were signing up for.\n\nThen you're underwater. Coral. Fish. Crystal water you couldn't have imagined from the beach.\n\n5.0 stars across 42 reviews. That's not luck. That's consistency.\n\nIf Phu Quoc is on your itinerary, this goes on the list first.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Mask on. Face in the water. And just like that, Phu Quoc looks completely different. 5.0 stars, 42 reviews. Book it before your dates fill up.",
+    "first_comment": "#PhuQuoc #PhuQuocTours #SnorkellingPhuQuoc #IslandHopping #VisitVietnam #TravelTips #PhuQuocIsland"
+  },
+  "instagram": {
+    "caption": "POV: you said yes to the snorkel tour and it became the best day of your trip.\n\n5.0 stars. 42 reviews. Zero complaints.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Face underwater. Coral everywhere. This is what island hopping in Phu Quoc actually looks like. 5.0 stars.",
+    "hashtags": "#PhuQuocTours #SnorkellingPhuQuoc #IslandHoppingVietnam #PhuQuocTips #VietnamTravel #TravelReels #TravelTips #PhuQuocIsland"
+  },
+  "tiktok": {
+    "caption": "POV: snorkel tour in Phu Quoc hits different when it's rated 5.0 stars 🐠 #PhuQuoc #IslandHopping #SnorkellingTour #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "POV: best day of your trip starts here",
+    "scenes": [
+      "Boat leaving shore, wake behind it",
+      "Mask and fins handed to camera",
+      "Underwater shot, coral and fish",
+      "Surfacing, laughing, sun overhead",
+      "Review overlay: 5.0 stars, 42 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

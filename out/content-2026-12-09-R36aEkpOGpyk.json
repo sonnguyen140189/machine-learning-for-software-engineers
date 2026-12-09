@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "199 reviews. 5.0 stars. Zero fluff.\n\nNice Tours Phu Quoc - Tailor Made Travel builds your Phu Quoc itinerary around what YOU actually want. No group bus. No rushed schedule. Just a custom plan from people who know this island inside out.\n\nFind them at 127 Tran Hung Dao alley, Duong Dong Town.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "A perfect 5.0 from 199 travellers. Watch how this team maps out a full custom Phu Quoc day in minutes. No cookie-cutter tours here.",
+    "first_comment": "#PhuQuoc #PhuQuocTours #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "199 reviews. 5.0 stars. Every single one.\n\nNice Tours Phu Quoc builds trips around you, not a group bus schedule.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Perfect 5.0. 199 travellers agree. This is how you plan Phu Quoc the right way.",
+    "hashtags": "#PhuQuocTours #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #CustomTour"
+  },
+  "tiktok": {
+    "caption": "199 reviews. 5.0 stars. The only tour operator that matters in Phu Quoc. #PhuQuoc #PhuQuocTours #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "199 reviews. 5.0 stars.",
+    "scenes": [
+      "Pan across 5-star review wall on phone screen",
+      "Team at desk mapping out island route",
+      "Close-up: custom itinerary printed and handed over",
+      "Traveller heads out solo, no tour bus in sight",
+      "Drone shot: Duong Dong Town street, 127 Tran Hung Dao"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

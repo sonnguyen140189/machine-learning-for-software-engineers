@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists keep scrolling past this. The basket boat tour at Dynasty Phu Quoc is the most fun you'll have on the water here. Spinning in a woven coracle, paddling a kayak through calm channels, 4.8 stars across 399 reviews. No big resort crowd. Just you, the water, and a local guide who actually knows these routes. Add this to your Phu Quoc itinerary before everyone else does. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch this basket boat spin. Dynasty Phu Quoc's coracle tour is 4.8 stars for a reason. Kayak, spin, laugh. This is the activity block your itinerary is missing.",
+    "first_comment": "#PhuQuoc #PhuQuocActivities #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Tourists keep walking past this water tour. 4.8 stars. 399 reviews. Basket boat plus kayak at Dynasty Phu Quoc. Tag your travel buddy.",
+    "video_caption": "Spinning a basket boat in Phu Quoc hits different. 4.8 stars. This one's worth blocking a morning for.",
+    "hashtags": "#PhuQuocActivities #PhuQuocTravel #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #BasketBoat"
+  },
+  "tiktok": {
+    "caption": "Locals don't tell tourists about this water tour. 4.8 stars, basket boat, kayak. Add it. #PhuQuoc #PhuQuocActivities #TravelTips"
+  },
+  "video_script": {
+    "hook": "Tourists keep skipping this.",
+    "scenes": [
+      "Basket boat spinning on calm water",
+      "Guide paddles coracle with ease",
+      "Tourist laughing mid-spin closeup",
+      "Kayak gliding through quiet channel",
+      "4.8 stars, 399 reviews on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

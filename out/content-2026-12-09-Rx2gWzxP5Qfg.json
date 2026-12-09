@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "2,317 reviews. Every single one is 5 stars. That's not luck. That's VEGAYACHTS delivering every time. Sunset cruises out of Sunset Town, An Thới, Phú Quốc. The kind of trip where you stop checking your phone. Book before your dates fill up. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch the sun drop into the sea from the deck of VEGAYACHTS. Sunset Town, An Thới. 2,317 people gave it 5 stars. Now you see why.",
+    "first_comment": "#PhuQuoc #PhuQuocYacht #PhuQuocTours #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "2,317 reviews. Perfect 5.0 stars. VEGAYACHTS, Sunset Town. This is what a flawless sunset cruise looks like. Tag your travel buddy.",
+    "video_caption": "Perfect 5.0. 2,317 times. VEGAYACHTS at sunset hits different. Watch.",
+    "hashtags": "#PhuQuocYacht #PhuQuocTours #PhuQuocSunset #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "2,317 reviews. All 5 stars. VEGAYACHTS in Phú Quốc just built different. #PhuQuoc #PhuQuocYacht #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "2,317 reviews. All 5 stars.",
+    "scenes": [
+      "Yacht leaves Sunset Town dock",
+      "Open ocean, wake spreading behind",
+      "Sun touching the horizon line",
+      "Guests watching in silence",
+      "Sky turns orange and pink",
+      "Final shot: 5.0 stars on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "5.0 stars. 216 reviews. Zero complaints.\n\nPoseidon Diving School Phu Quoc Padi is the dive school tourists walk past without knowing it exists. 216 divers later, the rating hasn't moved from perfect.\n\nWhether you're getting your first PADI cert or jumping back in after years, this is the spot locals and expats keep recommending to each other.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watching first-time divers hit the water at Poseidon Diving School Phu Quoc Padi. 5.0 stars across 216 reviews. The underwater world around Phu Quoc is waiting. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocDiving #ScubaDivingPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "5.0 stars. 216 reviews. Not one dip below perfect.\n\nPoseidon Diving School Phu Quoc Padi is the call. Save this.",
+    "video_caption": "216 divers rated this 5 stars. Poseidon Diving School Phu Quoc Padi. First dive or PADI cert, this is your spot.",
+    "hashtags": "#PhuQuocDiving #ScubaDivingPhuQuoc #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #DivingVietnam"
+  },
+  "tiktok": {
+    "caption": "5 stars. 216 reviews. Zero bad ones. Poseidon Diving School Phu Quoc Padi is the move. #PhuQuoc #PhuQuocDiving #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "5.0★ across 216 dives.",
+    "scenes": [
+      "Gear laid out on dock, pre-dive",
+      "Instructor checks student's equipment",
+      "First-timer enters water, big smile",
+      "Underwater shot, coral and fish close-up",
+      "Diver surfaces, fist pump"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

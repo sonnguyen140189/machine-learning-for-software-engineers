@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you booked a snorkel tour and ended up at a beach BBQ with a 5-star crew.\n\nLayla Mermaid Tours runs a premium 3-island escape out of Đường Trần Hưng Đạo. Snorkeling, beach time, and a full BBQ spread on the water. 237 reviews. Every single one a 5-star.\n\nThat's not luck. That's a boat crew that actually delivers.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Three islands. One BBQ. Zero complaints from 237 reviewers. Watch what a perfect day on the water looks like with Layla Mermaid Tours in Phu Quoc.",
+    "first_comment": "#PhuQuoc #PhuQuocIsland #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "POV: your Phu Quoc boat tour has 237 reviews and every one is 5 stars.\n\nLayla Mermaid Tours. 3 islands, snorkeling, beach BBQ. Tag your travel buddy.",
+    "video_caption": "Snorkeling at 3 islands then a beach BBQ. Layla Mermaid Tours is running a perfect day on the water.",
+    "hashtags": "#PhuQuocTours #PhuQuocIsland #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #IslandLife"
+  },
+  "tiktok": {
+    "caption": "POV: 237 reviews, 5.0 stars, beach BBQ included. Layla Mermaid Tours delivers. #PhuQuoc #PhuQuocTips #VietnamTravel #TravelReels"
+  },
+  "video_script": {
+    "hook": "POV: 5.0 stars. 237 reviews.",
+    "scenes": [
+      "Boat pulling away from shore, crew waving",
+      "Diver drops into clear blue water",
+      "Coral and fish close-up underwater",
+      "BBQ smoking on the beach, food plated up",
+      "Group eating on shoreline, island backdrop",
+      "Slow pan of empty island beach at noon"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
