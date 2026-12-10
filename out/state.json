@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJbWwp_zj1pzERg-_J_57c0UA",
+    "ChIJ4YZT316MpzERCRfSDHQgbtk",
+    "ChIJDz3c2puNpzERnfsc7Mo0TOQ",
+    "ChIJQ6NpnkEeCDER1xPLzXd8bKk",
+    "ChIJn6kim_SXpzERd6rlRMQmpZc",
+    "ChIJR8uGGm2TpzERCyP0dgpgLX0",
+    "ChIJQ4JcfECSpzER9dUT9AlYDJk",
+    "ChIJkcMAuZCNpzERRQmhoqfUVYk",
+    "ChIJGeOzddMfCDERWqFBHDihXo0",
+    "ChIJI6oge0mLpzERKUoKtQLR-oc",
+    "ChIJxfXY0YeMpzERVIRnrvcuBKE",
+    "ChIJLZPWxLiWpzERwrkgfIa1P8I",
     "ChIJEYK7sD6LpzERgAa_oy1mPEg",
     "ChIJ2SBPKCONpzER36aEkpOGpyk",
     "ChIJgw37s0-XpzERx2gWzxP5Qfg",
@@ -187,21 +199,189 @@
     "ChIJhzuiMZSNpzERWNr-SaAOJgQ",
     "ChIJYbElPPaLpzERTX725HPPGuM",
     "ChIJXQ4GN9SXpzERaYqVJ9Eod5Q",
-    "ChIJ-_tD7H2NpzERkBJsCHT_kk8",
-    "ChIJkXqwPFeNpzERTPv9JMJKOHg",
-    "ChIJGW6TumGMpzERhbri9iJjUhI",
-    "ChIJYVpQmqSJpzERQ2jruG6WqKE",
-    "ChIJ44prVx6LpzERai_OMQwtHu0",
-    "ChIJnSiMgv6LpzERwHPkMSy5JEc",
-    "ChIJ2fu7BmGNpzERyc_w8wahNio",
-    "ChIJF51T3SwlCDERZHJJPo-0tZQ",
-    "ChIJ5yaRNw-RpzEROC31Adl9gQE",
-    "ChIJqfezlgAfCDERaYwzQEp_Rkc",
-    "ChIJH58ibXKSpzERN59OMqttOUY",
-    "ChIJ4TCVW2ceCDERj-MHdcQ8iIw",
-    "ChIJvwhDHaaNpzERENdVmu6mI64"
+    "ChIJ-_tD7H2NpzERkBJsCHT_kk8"
   ],
   "history": [
+    {
+      "date": "2026-12-10",
+      "placeId": "ChIJbWwp_zj1pzERg-_J_57c0UA",
+      "placeName": "Green Bay Phu Quoc Resort & Spa",
+      "results": {
+        "facebookVideo": {
+          "id": "1233422315684535"
+        },
+        "instagramReel": {
+          "id": "17992284189089834"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "placeId": "ChIJ4YZT316MpzERCRfSDHQgbtk",
+      "placeName": "Cassia Cottage Resort & Spa Phu Quoc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137060095313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18028813454870713"
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "placeId": "ChIJDz3c2puNpzERnfsc7Mo0TOQ",
+      "placeName": "Dusit Princess Moonrise beach resort",
+      "results": {
+        "facebookVideo": {
+          "id": "1582696457011973"
+        },
+        "instagramReel": {
+          "id": "18506030623096284"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "placeId": "ChIJQ6NpnkEeCDER1xPLzXd8bKk",
+      "placeName": "Meliá Vinpearl Phu Quoc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137059237313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17889927807505724"
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "placeId": "ChIJn6kim_SXpzERd6rlRMQmpZc",
+      "placeName": "Premier Residences Phu Quoc Emerald Bay Managed by Accor",
+      "results": {
+        "facebookVideo": {
+          "id": "3376624189190726"
+        },
+        "instagramReel": {
+          "id": "18107391086566137"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "placeId": "ChIJR8uGGm2TpzERCyP0dgpgLX0",
+      "placeName": "Sailing Club Signature Resort Phu Quoc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137058301313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17915193570311109"
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "placeId": "ChIJQ4JcfECSpzER9dUT9AlYDJk",
+      "placeName": "InterContinental Phu Quoc Long Beach Resort by IHG",
+      "results": {
+        "facebookVideo": {
+          "id": "1161123206324274"
+        },
+        "instagramReel": {
+          "id": "18080114762751558"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "placeId": "ChIJkcMAuZCNpzERRQmhoqfUVYk",
+      "placeName": "Salinda Resort Phu Quoc Island",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137057173313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18167221504503455"
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "placeId": "ChIJGeOzddMfCDERWqFBHDihXo0",
+      "placeName": "Wyndham Grand Phu Quoc",
+      "results": {
+        "facebookVideo": {
+          "id": "1878376149950718"
+        },
+        "instagramReel": {
+          "id": "17979486479942717"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "placeId": "ChIJI6oge0mLpzERKUoKtQLR-oc",
+      "placeName": "Ocean Bay Resort & Spa Phu Quoc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137056057313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18130470409920327"
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "placeId": "ChIJxfXY0YeMpzERVIRnrvcuBKE",
+      "placeName": "Seashells Phu Quoc Hotel & Spa",
+      "results": {
+        "facebookVideo": {
+          "id": "1864055391299285"
+        },
+        "instagramReel": {
+          "id": "18101286662671860"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "placeId": "ChIJLZPWxLiWpzERwrkgfIa1P8I",
+      "placeName": "JW Marriott Phu Quoc Emerald Bay Resort & Spa",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137054983313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18157974709533689"
+        }
+      }
+    },
     {
       "date": "2026-12-09",
       "placeId": "ChIJEYK7sD6LpzERgAa_oy1mPEg",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "id": "17941985745404891"
-        }
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "placeId": "ChIJkXqwPFeNpzERTPv9JMJKOHg",
-      "placeName": "Chip Funny (Drinks - Foods - Bar)",
-      "results": {
-        "facebookVideo": {
-          "id": "2236384430631035"
-        },
-        "instagramReel": {
-          "id": "17919467295535683"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "placeId": "ChIJGW6TumGMpzERhbri9iJjUhI",
-      "placeName": "Boroda Bar",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134749009313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17972734836195629"
-        }
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "placeId": "ChIJYVpQmqSJpzERQ2jruG6WqKE",
-      "placeName": "Rory's Beach Bar",
-      "results": {
-        "facebookVideo": {
-          "id": "2121257341910213"
-        },
-        "instagramReel": {
-          "id": "18103018922420405"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "placeId": "ChIJ44prVx6LpzERai_OMQwtHu0",
-      "placeName": "Highball Bar",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134747971313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18133253554694256"
-        }
-      }
-    },
-    {
-      "date": "2026-11-22",
-      "placeId": "ChIJnSiMgv6LpzERwHPkMSy5JEc",
-      "placeName": "THÀNH DUY PHÚ QUỐC TRAVEL",
-      "results": {
-        "facebookVideo": {
-          "id": "4408808156097565"
-        },
-        "instagramReel": {
-          "id": "17964805382996760"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-22",
-      "placeId": "ChIJ2fu7BmGNpzERyc_w8wahNio",
-      "placeName": "GRACE'S TOUR PHÚ QUỐC- SIM CARD- MONEY EXCHANGE- ENGLISH SPEAKER- DIVING",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134611609313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18181658992453630"
-        }
-      }
-    },
-    {
-      "date": "2026-11-22",
-      "placeId": "ChIJF51T3SwlCDERZHJJPo-0tZQ",
-      "placeName": "Jini mud cafe(미니골프 갯벌체험 투명보트)",
-      "results": {
-        "facebookVideo": {
-          "id": "1451788057085262"
-        },
-        "instagramReel": {
-          "id": "18057333503596909"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-22",
-      "placeId": "ChIJ5yaRNw-RpzEROC31Adl9gQE",
-      "placeName": "Union Marina Phú Quốc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134610559313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18176107795460714"
-        }
-      }
-    },
-    {
-      "date": "2026-11-22",
-      "placeId": "ChIJqfezlgAfCDERaYwzQEp_Rkc",
-      "placeName": "ALOHA88 - Kayak & Snorkeling club",
-      "results": {
-        "facebookVideo": {
-          "id": "1507139017945196"
-        },
-        "instagramReel": {
-          "id": "17909924718406076"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-22",
-      "placeId": "ChIJH58ibXKSpzERN59OMqttOUY",
-      "placeName": "Best Western Premier Sonasea Phu Quoc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134609515313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17884574946629464"
-        }
-      }
-    },
-    {
-      "date": "2026-11-22",
-      "placeId": "ChIJ4TCVW2ceCDERj-MHdcQ8iIw",
-      "placeName": "Vinpearl Wonderworld Phu Quoc",
-      "results": {
-        "facebookVideo": {
-          "id": "1661670509076309"
-        },
-        "instagramReel": {
-          "id": "17978136723189544"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-22",
-      "placeId": "ChIJvwhDHaaNpzERENdVmu6mI64",
-      "placeName": "Tahiti Resort Phú Quốc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134608537313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18656905450060485"
         }
       }
     }
