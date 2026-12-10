@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "5,161 reviews. 4.9 stars. At a resort in Phu Quoc.\n\nSailing Club Signature Resort Phú Quốc is not playing around. The kind of place that earns that rating one checkout at a time.\n\nBeachfront. Pools. The whole setup.\n\nIf you're planning a Phu Quoc trip and want zero regrets on where you sleep, this is the shortlist. Save this for your Phu Quoc trip.",
+    "video_caption": "4.9 stars from over 5,000 guests. Watch what they keep coming back to at Sailing Club Signature Resort Phú Quốc. Pools, beach, and that view.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "5,161 reviews. 4.9 stars. Sailing Club Signature Resort Phú Quốc just built different.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "4.9 stars. 5,161 guests can't be wrong. Sailing Club Signature Resort Phú Quốc on film.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "5,161 reviews. 4.9 stars. Sailing Club Signature Resort Phú Quốc hits different. #PhuQuoc #PhuQuocResort #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "5,161 reviews. 4.9 stars.",
+    "scenes": [
+      "Aerial pull-back over beachfront pool",
+      "Guest walking onto private beach at sunrise",
+      "Close-up of 4.9 star rating on screen",
+      "Slow pan of resort pool at golden hour",
+      "Staff handing over room key at check-in"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

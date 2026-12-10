@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "9,381 reviews. 4.8 stars. Meliá Vinpearl Phu Quoc keeps showing up at the top for a reason. Located in the Cửa Cạn - Gành Dầu area, this is the quieter, less crowded side of Phu Quoc. Far from the main strip noise. Close to Bãi Dài beach. If you're planning a Phu Quoc stay and want the numbers to back your choice, this one's hard to argue with. Save this for your Phu Quoc trip.",
+    "video_caption": "4.8 stars from 9,381 guests at Meliá Vinpearl Phu Quoc. Watch what the Cửa Cạn side of the island actually looks like. This is not the busy south. Quieter beach, bigger sky. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocHotels #VisitVietnam #TravelTips #ThingsToDoPhuQuoc"
+  },
+  "instagram": {
+    "caption": "9,381 reviews. 4.8 stars. Meliá Vinpearl Phu Quoc. Cửa Cạn side. Quieter, bigger sky. Save this for your Phu Quoc trip.",
+    "video_caption": "4.8 stars. 9,381 guests. Meliá Vinpearl Phu Quoc delivers. Bãi Dài area. Far from the crowds.",
+    "hashtags": "#PhuQuocHotels #PhuQuocResort #BaiDai #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "9,381 reviews and 4.8 stars. Meliá Vinpearl Phu Quoc on the quiet side of the island. #PhuQuoc #PhuQuocHotels #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "9,381 reviews. 4.8 stars.",
+    "scenes": [
+      "Aerial shot: Cửa Cạn coastline at sunrise",
+      "Slow pan across resort pool to sea",
+      "Close-up: 4.8 star rating on screen",
+      "Walk along Bãi Dài, no crowds in frame",
+      "Guest relaxing, wide empty beach behind"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

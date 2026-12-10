@@ -1,0 +1,526 @@
+{
+  "stamp": "2026-12-10",
+  "items": [
+    {
+      "placeId": "ChIJLZPWxLiWpzERwrkgfIa1P8I",
+      "placeName": "JW Marriott Phu Quoc Emerald Bay Resort & Spa",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-10-RwrkgfIa1P8I-0.jpg",
+        "out/media/2026-12-10-RwrkgfIa1P8I-1.jpg",
+        "out/media/2026-12-10-RwrkgfIa1P8I-2.jpg",
+        "out/media/2026-12-10-RwrkgfIa1P8I-3.jpg",
+        "out/media/2026-12-10-RwrkgfIa1P8I-4.jpg",
+        "out/media/2026-12-10-RwrkgfIa1P8I-5.jpg",
+        "out/media/2026-12-10-RwrkgfIa1P8I-6.jpg",
+        "out/media/2026-12-10-RwrkgfIa1P8I-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.7 stars. 3,611 reviews. Zero arguments.\n\nJW Marriott Phu Quoc Emerald Bay sits right on Bãi Khem, one of the island's clearest stretches of sand. Three outdoor pools, five restaurants, and a spa that will make you forget what day it is. The architecture looks like a reimagined colonial university. Nothing else on the island comes close.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Bãi Khem from a sun lounger at JW Marriott Phu Quoc Emerald Bay. Three pools, five restaurants, 4.7 stars across 3,611 reviews. This is what a beach day looks like when you stop compromising. Tag your travel buddy.",
+          "first_comment": "#PhuQuoc #PhuQuocResort #LuxuryHotelsPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips #VietnamResorts"
+        },
+        "instagram": {
+          "caption": "4.7★ across 3,611 reviews. Bãi Khem. Five restaurants. Three pools. This one earns every star.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Three pools, five restaurants, one beach. JW Marriott Phu Quoc Emerald Bay hits different on Bãi Khem.",
+          "hashtags": "#PhuQuocResort #PhuQuocLuxury #BaiKhem #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocHotel #VisitVietnam"
+        },
+        "tiktok": {
+          "caption": "3,611 reviews. 4.7 stars. Bãi Khem. JW Marriott Phu Quoc Emerald Bay just built different. #PhuQuoc #PhuQuocResort #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "4.7★, 3,611 reviews.",
+          "scenes": [
+            "Aerial glide over Bãi Khem shoreline",
+            "Zoom in on resort facade, colonial arches",
+            "Slow pan across three outdoor pools",
+            "Plate lands at one of five restaurants",
+            "Spa room, candles lit, full table shot",
+            "Guest walks beach at golden hour"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJxfXY0YeMpzERVIRnrvcuBKE",
+      "placeName": "Seashells Phu Quoc Hotel & Spa",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-10-RVIRnrvcuBKE-0.jpg",
+        "out/media/2026-12-10-RVIRnrvcuBKE-1.jpg",
+        "out/media/2026-12-10-RVIRnrvcuBKE-2.jpg",
+        "out/media/2026-12-10-RVIRnrvcuBKE-3.jpg",
+        "out/media/2026-12-10-RVIRnrvcuBKE-4.jpg",
+        "out/media/2026-12-10-RVIRnrvcuBKE-5.jpg",
+        "out/media/2026-12-10-RVIRnrvcuBKE-6.jpg",
+        "out/media/2026-12-10-RVIRnrvcuBKE-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-10-RVIRnrvcuBKE.mp4",
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists book the big resort names. Locals know Seashells Phu Quoc Hotel & Spa on 01 Võ Thị Sáu delivers the same private beach, rooftop pool, and full spa, but with actual character. Free breakfast every morning. 4.4 stars across 3,026 reviews. Stylish rooms that don't look like every other hotel block on the island. This is the move for Dương Đông without overpaying for a name. Save this for your Phu Quoc trip.",
+          "video_caption": "Private beach. Rooftop pool. Free breakfast. Seashells Phu Quoc Hotel & Spa is sitting at 4.4 stars from 3,026 guests and most visitors still walk past it for the bigger resort names. Don't be that tourist.",
+          "first_comment": "#PhuQuoc #PhuQuocHotels #PhuQuocResort #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Tourists book the famous resorts. Smart travelers book Seashells Phu Quoc Hotel & Spa. Private beach, spa, free breakfast, 4.4 stars. Tag your travel buddy.",
+          "video_caption": "Private beach access, full spa, free breakfast. 4.4 stars. 3,026 reviews. Seashells Phu Quoc Hotel & Spa keeps flying under the radar.",
+          "hashtags": "#PhuQuocHotels #PhuQuocResort #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #VisitVietnam #PhuQuocVietnam"
+        },
+        "tiktok": {
+          "caption": "Skip the overrated resorts. Seashells Phu Quoc Hotel & Spa: private beach, spa, free breakfast, 4.4⭐ #PhuQuoc #PhuQuocHotels #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "Tourists keep skipping this hotel.",
+          "scenes": [
+            "Exterior shot: Seashells sign, clean facade",
+            "Pan across private beach area, calm water",
+            "Close-up: full breakfast spread, coffee poured",
+            "Slow walk through spa entrance, dim lighting",
+            "Pool drone shot, Dương Đông skyline behind",
+            "Text on screen: 4.4 stars, 3,026 reviews"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJI6oge0mLpzERKUoKtQLR-oc",
+      "placeName": "Ocean Bay Resort & Spa Phu Quoc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-10-RKUoKtQLR-oc-0.jpg",
+        "out/media/2026-12-10-RKUoKtQLR-oc-1.jpg",
+        "out/media/2026-12-10-RKUoKtQLR-oc-2.jpg",
+        "out/media/2026-12-10-RKUoKtQLR-oc-3.jpg",
+        "out/media/2026-12-10-RKUoKtQLR-oc-4.jpg",
+        "out/media/2026-12-10-RKUoKtQLR-oc-5.jpg",
+        "out/media/2026-12-10-RKUoKtQLR-oc-6.jpg",
+        "out/media/2026-12-10-RKUoKtQLR-oc-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you stop scrolling past Ông Lang and actually book it.\n\nOcean Bay Resort & Spa Phu Quoc sits in one of the quietest corners of the island. No beach-road chaos. No package-tour crowds. Just 4.6 stars across 3,277 reviews proving people keep coming back.\n\nIf you want Phu Quoc without the noise, this is your move.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "3,277 people rated this place 4.6 stars. Ocean Bay Resort & Spa Phu Quoc in Ông Lang, the side of the island most tourists skip entirely. Watch till the end.",
+          "first_comment": "#PhuQuoc #PhuQuocResort #OngLang #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "POV: you booked the quiet side of Phu Quoc.\n\n4.6★ across 3,277 reviews. Ocean Bay Resort & Spa in Ông Lang delivers.\n\nTag your travel buddy.",
+          "video_caption": "4.6 stars. 3,277 reviews. Ông Lang, Phu Quoc. The side of the island worth switching to.",
+          "hashtags": "#PhuQuocResort #PhuQuocHotel #OngLang #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+        },
+        "tiktok": {
+          "caption": "POV: found the quiet side of Phu Quoc 👀 4.6★ 3,277 reviews #PhuQuoc #PhuQuocResort #OngLang #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "POV: the quiet side of Phu Quoc",
+          "scenes": [
+            "Aerial drone pull-back over Ông Lang coastline",
+            "Resort entrance, lush grounds, no crowds",
+            "Pool shot at golden hour, still water",
+            "Close-up: 4.6★ review screen, 3,277 count",
+            "Guest walking path toward the beach"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJGeOzddMfCDERWqFBHDihXo0",
+      "placeName": "Wyndham Grand Phu Quoc",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-10-RWqFBHDihXo0-0.jpg",
+        "out/media/2026-12-10-RWqFBHDihXo0-1.jpg",
+        "out/media/2026-12-10-RWqFBHDihXo0-2.jpg",
+        "out/media/2026-12-10-RWqFBHDihXo0-3.jpg",
+        "out/media/2026-12-10-RWqFBHDihXo0-4.jpg",
+        "out/media/2026-12-10-RWqFBHDihXo0-5.jpg",
+        "out/media/2026-12-10-RWqFBHDihXo0-6.jpg",
+        "out/media/2026-12-10-RWqFBHDihXo0-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-10-RWqFBHDihXo0.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "31,018 reviews. 4.9 stars. That's not luck.\n\nWyndham Grand Phu Quoc sits right on Bãi Dài with 1,399 rooms, multiple dining spots, bars, and a full water park on-site. This is the kind of resort where you plan to explore the island and then don't leave for three days.\n\nBãi Dài is one of Phu Quoc's longest, least crowded stretches of beach. This puts you right on it.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Water park, beachfront bar, 4.9 stars from 31,018 guests. Watch what Wyndham Grand Phu Quoc actually looks like from check-in to sunset on Bãi Dài. This is why people don't leave the resort.",
+          "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "31,018 reviews. 4.9 stars. Wyndham Grand Phu Quoc on Bãi Dài.\n\nWater park, beachfront, 1,399 rooms. Save this.",
+          "video_caption": "Checked in. Never wanted to leave. Bãi Dài looks like this every morning at Wyndham Grand Phu Quoc.",
+          "hashtags": "#PhuQuocResort #PhuQuocHotel #BaiDai #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+        },
+        "tiktok": {
+          "caption": "4.9 stars from 31,018 people on Bãi Dài. Yeah. #PhuQuoc #PhuQuocResort #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "31,018 reviews. 4.9 stars.",
+          "scenes": [
+            "Aerial shot: Bãi Dài coastline at sunrise",
+            "Front entrance, lobby ceiling reveal",
+            "Water park slides, families mid-ride",
+            "Beachfront bar, drinks being poured",
+            "Ocean-view room, curtains pulled open",
+            "Guest walks onto private beach at golden hour"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJkcMAuZCNpzERRQmhoqfUVYk",
+      "placeName": "Salinda Resort Phu Quoc Island",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-10-RRQmhoqfUVYk-0.jpg",
+        "out/media/2026-12-10-RRQmhoqfUVYk-1.jpg",
+        "out/media/2026-12-10-RRQmhoqfUVYk-2.jpg",
+        "out/media/2026-12-10-RRQmhoqfUVYk-3.jpg",
+        "out/media/2026-12-10-RRQmhoqfUVYk-4.jpg",
+        "out/media/2026-12-10-RRQmhoqfUVYk-5.jpg",
+        "out/media/2026-12-10-RRQmhoqfUVYk-6.jpg",
+        "out/media/2026-12-10-RRQmhoqfUVYk-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.8 stars. 2,754 reviews. Salinda Resort Phu Quoc Island keeps delivering.\n\nBeachfront position in Cửa Lấp. Three restaurants on site. A full spa. Cocktail lounge when the sun drops. Outdoor pool steps from the sand.\n\nThis is the kind of resort where you plan two nights and stay five. The reviews don't lie.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Watch the pool blur into the ocean at Salinda Resort Phu Quoc Island. 4.8 stars across 2,754 reviews. Three restaurants, a spa, and a cocktail lounge, all on the beach in Cửa Lấp. Tag your travel buddy.",
+          "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "4.8★ across 2,754 reviews. Salinda Resort Phu Quoc Island. Beachfront. 3 restaurants. Spa. Cocktail lounge. Save this.",
+          "video_caption": "Pool to ocean in one frame. Salinda Resort Phu Quoc Island. 4.8 stars. 2,754 people can't be wrong.",
+          "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocBeaches #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #BeachResort"
+        },
+        "tiktok": {
+          "caption": "4.8★ and 2,754 reviews at Salinda Resort Phu Quoc Island. Beachfront pool, spa, 3 restaurants. This one earns it. #PhuQuoc #PhuQuocResort #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "4.8★. 2,754 reviews. See why.",
+          "scenes": [
+            "Aerial glide over beachfront pool",
+            "Pool water meets ocean horizon",
+            "Cocktail lounge at golden hour",
+            "Spa treatment room, candles lit",
+            "Plated dish at one of 3 restaurants",
+            "Guest walking barefoot to the beach"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJQ4JcfECSpzER9dUT9AlYDJk",
+      "placeName": "InterContinental Phu Quoc Long Beach Resort by IHG",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-10-R9dUT9AlYDJk-0.jpg",
+        "out/media/2026-12-10-R9dUT9AlYDJk-1.jpg",
+        "out/media/2026-12-10-R9dUT9AlYDJk-2.jpg",
+        "out/media/2026-12-10-R9dUT9AlYDJk-3.jpg",
+        "out/media/2026-12-10-R9dUT9AlYDJk-4.jpg",
+        "out/media/2026-12-10-R9dUT9AlYDJk-5.jpg",
+        "out/media/2026-12-10-R9dUT9AlYDJk-6.jpg",
+        "out/media/2026-12-10-R9dUT9AlYDJk-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-10-R9dUT9AlYDJk.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "9,352 reviews. 4.9 stars. At a beachfront resort on Bãi Trường.\n\nInterContinental Phú Quốc Long Beach Resort hits different when you see it in person. Chic rooms, multiple pools, oceanfront dining, and a rooftop bar that earns every one of those stars.\n\nThis is the benchmark for Phu Quoc luxury. Save this for your Phu Quoc trip.",
+          "video_caption": "Rooftop bar above the South China Sea. Pools stacked down to the beach. This is what 4.9 stars looks like at InterContinental Phú Quốc Long Beach Resort on Bãi Trường. No filter needed.",
+          "first_comment": "#PhuQuoc #PhuQuocResort #LuxuryTravel #VisitVietnam #PhuQuocHotel #TravelTips #PhuQuocTips"
+        },
+        "instagram": {
+          "caption": "9,352 reviews. 4.9 stars. Bãi Trường beachfront.\n\nInterContinental Phú Quốc Long Beach Resort sets the bar. Save this.",
+          "video_caption": "Pools to the ocean. Rooftop bar above it all. InterContinental Phú Quốc, 4.9 stars, 9,352 reviews. Earned.",
+          "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #LuxuryResort #BaiTruong"
+        },
+        "tiktok": {
+          "caption": "4.9 stars. 9,352 reviews. InterContinental Phú Quốc on Bãi Trường lives up. #PhuQuoc #PhuQuocResort #VietnamTravel #LuxuryHotel"
+        },
+        "video_script": {
+          "hook": "9,352 reviews. 4.9 stars.",
+          "scenes": [
+            "Aerial pull-back over Bãi Trường beachfront",
+            "Walk through grand resort lobby entrance",
+            "Pan across tiered infinity pools to ocean",
+            "Close-up: cocktail poured at rooftop bar",
+            "Sunset shot from suite balcony, sea below"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJR8uGGm2TpzERCyP0dgpgLX0",
+      "placeName": "Sailing Club Signature Resort Phu Quoc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-10-RCyP0dgpgLX0-0.jpg",
+        "out/media/2026-12-10-RCyP0dgpgLX0-1.jpg",
+        "out/media/2026-12-10-RCyP0dgpgLX0-2.jpg",
+        "out/media/2026-12-10-RCyP0dgpgLX0-3.jpg",
+        "out/media/2026-12-10-RCyP0dgpgLX0-4.jpg",
+        "out/media/2026-12-10-RCyP0dgpgLX0-5.jpg",
+        "out/media/2026-12-10-RCyP0dgpgLX0-6.jpg",
+        "out/media/2026-12-10-RCyP0dgpgLX0-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "5,161 reviews. 4.9 stars. At a resort in Phu Quoc.\n\nSailing Club Signature Resort Phú Quốc is not playing around. The kind of place that earns that rating one checkout at a time.\n\nBeachfront. Pools. The whole setup.\n\nIf you're planning a Phu Quoc trip and want zero regrets on where you sleep, this is the shortlist. Save this for your Phu Quoc trip.",
+          "video_caption": "4.9 stars from over 5,000 guests. Watch what they keep coming back to at Sailing Club Signature Resort Phú Quốc. Pools, beach, and that view.",
+          "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "5,161 reviews. 4.9 stars. Sailing Club Signature Resort Phú Quốc just built different.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "4.9 stars. 5,161 guests can't be wrong. Sailing Club Signature Resort Phú Quốc on film.",
+          "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "5,161 reviews. 4.9 stars. Sailing Club Signature Resort Phú Quốc hits different. #PhuQuoc #PhuQuocResort #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "5,161 reviews. 4.9 stars.",
+          "scenes": [
+            "Aerial pull-back over beachfront pool",
+            "Guest walking onto private beach at sunrise",
+            "Close-up of 4.9 star rating on screen",
+            "Slow pan of resort pool at golden hour",
+            "Staff handing over room key at check-in"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJn6kim_SXpzERd6rlRMQmpZc",
+      "placeName": "Premier Residences Phu Quoc Emerald Bay Managed by Accor",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-10-Rd6rlRMQmpZc-0.jpg",
+        "out/media/2026-12-10-Rd6rlRMQmpZc-1.jpg",
+        "out/media/2026-12-10-Rd6rlRMQmpZc-2.jpg",
+        "out/media/2026-12-10-Rd6rlRMQmpZc-3.jpg",
+        "out/media/2026-12-10-Rd6rlRMQmpZc-4.jpg",
+        "out/media/2026-12-10-Rd6rlRMQmpZc-5.jpg",
+        "out/media/2026-12-10-Rd6rlRMQmpZc-6.jpg",
+        "out/media/2026-12-10-Rd6rlRMQmpZc-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-10-Rd6rlRMQmpZc.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "10,578 reviews. 4.8 stars. And free breakfast on Bãi Khem beach.\n\nPremier Residences Phu Quoc Emerald Bay is not playing around. 5 restaurants on-site, a full spa, fitness center, and your room is steps from one of the best beaches on the island.\n\nThis is the resort you book when you're done compromising. Save this for your Phu Quoc trip.",
+          "video_caption": "Watch the sun hit Bãi Khem from your resort. Premier Residences Phu Quoc Emerald Bay. 4.8 stars, 10,578 reviews, 5 restaurants, free breakfast. This one earns every rating.",
+          "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips #BaiKhem #PhuQuocTips"
+        },
+        "instagram": {
+          "caption": "10,578 reviews. 4.8 stars. Free breakfast on Bãi Khem.\n\nPremier Residences Phu Quoc Emerald Bay. 5 restaurants, spa, beachfront. Save this.",
+          "video_caption": "Beachfront mornings at Premier Residences Phu Quoc Emerald Bay. 4.8 stars. 10,578 people already know. Tag your travel buddy.",
+          "hashtags": "#PhuQuocResort #PhuQuocHotel #BaiKhem #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "4.8 stars, 10,578 reviews, free breakfast on Bãi Khem beach. Premier Residences Phu Quoc Emerald Bay hits different. #PhuQuoc #PhuQuocResort #BaiKhem #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "10,578 reviews. 4.8 stars.",
+          "scenes": [
+            "Aerial shot: Bãi Khem coastline at sunrise",
+            "Walk through open-air lobby toward beach",
+            "Breakfast spread with ocean in background",
+            "Spa treatment room, slow pan",
+            "Guest dives into infinity pool at golden hour",
+            "Text overlay: 5 restaurants. Free breakfast. Bãi Khem."
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJQ6NpnkEeCDER1xPLzXd8bKk",
+      "placeName": "Meliá Vinpearl Phu Quoc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-10-R1xPLzXd8bKk-0.jpg",
+        "out/media/2026-12-10-R1xPLzXd8bKk-1.jpg",
+        "out/media/2026-12-10-R1xPLzXd8bKk-2.jpg",
+        "out/media/2026-12-10-R1xPLzXd8bKk-3.jpg",
+        "out/media/2026-12-10-R1xPLzXd8bKk-4.jpg",
+        "out/media/2026-12-10-R1xPLzXd8bKk-5.jpg",
+        "out/media/2026-12-10-R1xPLzXd8bKk-6.jpg",
+        "out/media/2026-12-10-R1xPLzXd8bKk-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "9,381 reviews. 4.8 stars. Meliá Vinpearl Phu Quoc keeps showing up at the top for a reason. Located in the Cửa Cạn - Gành Dầu area, this is the quieter, less crowded side of Phu Quoc. Far from the main strip noise. Close to Bãi Dài beach. If you're planning a Phu Quoc stay and want the numbers to back your choice, this one's hard to argue with. Save this for your Phu Quoc trip.",
+          "video_caption": "4.8 stars from 9,381 guests at Meliá Vinpearl Phu Quoc. Watch what the Cửa Cạn side of the island actually looks like. This is not the busy south. Quieter beach, bigger sky. Tag your travel buddy.",
+          "first_comment": "#PhuQuoc #PhuQuocHotels #VisitVietnam #TravelTips #ThingsToDoPhuQuoc"
+        },
+        "instagram": {
+          "caption": "9,381 reviews. 4.8 stars. Meliá Vinpearl Phu Quoc. Cửa Cạn side. Quieter, bigger sky. Save this for your Phu Quoc trip.",
+          "video_caption": "4.8 stars. 9,381 guests. Meliá Vinpearl Phu Quoc delivers. Bãi Dài area. Far from the crowds.",
+          "hashtags": "#PhuQuocHotels #PhuQuocResort #BaiDai #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+        },
+        "tiktok": {
+          "caption": "9,381 reviews and 4.8 stars. Meliá Vinpearl Phu Quoc on the quiet side of the island. #PhuQuoc #PhuQuocHotels #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "9,381 reviews. 4.8 stars.",
+          "scenes": [
+            "Aerial shot: Cửa Cạn coastline at sunrise",
+            "Slow pan across resort pool to sea",
+            "Close-up: 4.8 star rating on screen",
+            "Walk along Bãi Dài, no crowds in frame",
+            "Guest relaxing, wide empty beach behind"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJDz3c2puNpzERnfsc7Mo0TOQ",
+      "placeName": "Dusit Princess Moonrise beach resort",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-10-Rnfsc7Mo0TOQ-0.jpg",
+        "out/media/2026-12-10-Rnfsc7Mo0TOQ-1.jpg",
+        "out/media/2026-12-10-Rnfsc7Mo0TOQ-2.jpg",
+        "out/media/2026-12-10-Rnfsc7Mo0TOQ-3.jpg",
+        "out/media/2026-12-10-Rnfsc7Mo0TOQ-4.jpg",
+        "out/media/2026-12-10-Rnfsc7Mo0TOQ-5.jpg",
+        "out/media/2026-12-10-Rnfsc7Mo0TOQ-6.jpg",
+        "out/media/2026-12-10-Rnfsc7Mo0TOQ-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-10-Rnfsc7Mo0TOQ.mp4",
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists book the main strip. Savvy travelers end up at Dusit Princess Moonrise beach resort on Cửa Lấp. 4.7 stars across 2,720 reviews and it still flies under the radar. Beach access, resort pools, and that calm that the crowded hotels just don't deliver. If you want Phu Quoc without the noise, this is where you stay. Save this for your Phu Quoc trip.",
+          "video_caption": "Watch the morning light hit Dusit Princess Moonrise beach resort before anyone else is up. This is what 4.7 stars on the quiet side of Phu Quoc actually looks like. The crowds have no idea.",
+          "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Tourists skip right past Dusit Princess Moonrise beach resort. 4.7 stars, 2,720 reviews, still quiet. Phu Quoc without the chaos. Save this.",
+          "video_caption": "Pool. Beach. Zero crowds. Dusit Princess Moonrise beach resort is what the Phu Quoc resort lists keep leaving out.",
+          "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocTips #CuaLap #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "The resort travelers keep sleeping on in Phu Quoc. 4.7 stars. Still under the radar. #PhuQuoc #PhuQuocResort #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "Locals don't post about this resort.",
+          "scenes": [
+            "Aerial pan over beachfront at golden hour",
+            "Resort pool, no crowds, still water",
+            "Wide shot of Cửa Lấp shoreline at sunrise",
+            "Close-up of 4.7-star rating on screen",
+            "Guest walking empty beach path at the resort"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ4YZT316MpzERCRfSDHQgbtk",
+      "placeName": "Cassia Cottage Resort & Spa Phu Quoc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-10-RCRfSDHQgbtk-0.jpg",
+        "out/media/2026-12-10-RCRfSDHQgbtk-1.jpg",
+        "out/media/2026-12-10-RCRfSDHQgbtk-2.jpg",
+        "out/media/2026-12-10-RCRfSDHQgbtk-3.jpg",
+        "out/media/2026-12-10-RCRfSDHQgbtk-4.jpg",
+        "out/media/2026-12-10-RCRfSDHQgbtk-5.jpg",
+        "out/media/2026-12-10-RCRfSDHQgbtk-6.jpg",
+        "out/media/2026-12-10-RCRfSDHQgbtk-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "EMOTIONAL_HIT",
+        "facebook": {
+          "caption": "This place fixes burnout.\n\nCassia Cottage Resort & Spa Phu Quoc sits on a private beach stretch on Đường Trần Hưng Đạo. Outdoor pools, a beach bar, and 4.7 stars across 1,496 reviews. The kind of resort that slows your pulse within an hour of checking in.\n\nNot a party beach. Not a crowded strip. Just the water, the bar, and nothing on your schedule.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Poolside at Cassia Cottage Resort & Spa Phu Quoc. Private beach. Beach bar. 4.7 stars from 1,496 guests. Watch this and tell me you don't need a week here.",
+          "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "This place fixes burnout. Private beach, outdoor pools, beach bar. Cassia Cottage Resort & Spa Phu Quoc. 4.7★, 1,496 reviews. Tag your travel buddy.",
+          "video_caption": "Private beach. Beach bar. Zero crowds. Cassia Cottage Resort & Spa Phu Quoc does this every day.",
+          "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocBeaches #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #BeachResort"
+        },
+        "tiktok": {
+          "caption": "A private beach resort in Phu Quoc with 4.7 stars. Your burnout doesn't stand a chance. #PhuQuoc #PhuQuocResort #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "This place fixes burnout.",
+          "scenes": [
+            "Aerial glide over private beach at sunrise",
+            "Cold drink landing on beach bar counter",
+            "Guest floats in outdoor pool, eyes closed",
+            "Empty shoreline, tide rolling in slowly",
+            "Resort facade at golden hour, lights on"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJbWwp_zj1pzERg-_J_57c0UA",
+      "placeName": "Green Bay Phu Quoc Resort & Spa",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-10-Rg-_J_57c0UA-0.jpg",
+        "out/media/2026-12-10-Rg-_J_57c0UA-1.jpg",
+        "out/media/2026-12-10-Rg-_J_57c0UA-2.jpg",
+        "out/media/2026-12-10-Rg-_J_57c0UA-3.jpg",
+        "out/media/2026-12-10-Rg-_J_57c0UA-4.jpg",
+        "out/media/2026-12-10-Rg-_J_57c0UA-5.jpg",
+        "out/media/2026-12-10-Rg-_J_57c0UA-6.jpg",
+        "out/media/2026-12-10-Rg-_J_57c0UA-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-10-Rg-_J_57c0UA.mp4",
+      "content": {
+        "hookArchetype": "EMOTIONAL_HIT",
+        "facebook": {
+          "caption": "This place fixes burnout. Green Bay Phu Quoc Resort & Spa puts you in a beachfront bungalow, two open-air restaurants steps away, and a spa when your shoulders finally give in. 4.8 stars across 1,057 reviews. That number does not happen by accident. Beach. Eat. Repeat. Save this for your Phu Quoc trip.",
+          "video_caption": "Beachfront bungalow doors open straight onto the sand. Green Bay Phu Quoc Resort & Spa. 4.8 stars. 1,057 people already know. Now you do too.",
+          "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "This place fixes burnout. Beachfront bungalows. Open-air dining. A spa. 4.8★, 1,057 reviews. Green Bay Phu Quoc Resort & Spa. Save this.",
+          "video_caption": "Doors open. Sand right there. Green Bay Phu Quoc Resort & Spa. 4.8★ for a reason.",
+          "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocBeaches #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #BeachResort"
+        },
+        "tiktok": {
+          "caption": "Beachfront bungalow. Spa. Two open-air restaurants. 4.8★. Green Bay Phu Quoc Resort & Spa hits different. #PhuQuoc #PhuQuocResort #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "This place fixes burnout.",
+          "scenes": [
+            "Bungalow door swings open to beach",
+            "Feet in sand, water in frame",
+            "Open-air restaurant, sunset light",
+            "Spa treatment room, candles lit",
+            "Aerial pull-back of resort coastline"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    }
+  ]
+}

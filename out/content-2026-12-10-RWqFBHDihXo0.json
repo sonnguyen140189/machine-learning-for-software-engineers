@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "31,018 reviews. 4.9 stars. That's not luck.\n\nWyndham Grand Phu Quoc sits right on Bãi Dài with 1,399 rooms, multiple dining spots, bars, and a full water park on-site. This is the kind of resort where you plan to explore the island and then don't leave for three days.\n\nBãi Dài is one of Phu Quoc's longest, least crowded stretches of beach. This puts you right on it.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Water park, beachfront bar, 4.9 stars from 31,018 guests. Watch what Wyndham Grand Phu Quoc actually looks like from check-in to sunset on Bãi Dài. This is why people don't leave the resort.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "31,018 reviews. 4.9 stars. Wyndham Grand Phu Quoc on Bãi Dài.\n\nWater park, beachfront, 1,399 rooms. Save this.",
+    "video_caption": "Checked in. Never wanted to leave. Bãi Dài looks like this every morning at Wyndham Grand Phu Quoc.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #BaiDai #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "4.9 stars from 31,018 people on Bãi Dài. Yeah. #PhuQuoc #PhuQuocResort #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "31,018 reviews. 4.9 stars.",
+    "scenes": [
+      "Aerial shot: Bãi Dài coastline at sunrise",
+      "Front entrance, lobby ceiling reveal",
+      "Water park slides, families mid-ride",
+      "Beachfront bar, drinks being poured",
+      "Ocean-view room, curtains pulled open",
+      "Guest walks onto private beach at golden hour"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

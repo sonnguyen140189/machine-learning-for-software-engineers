@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 2,754 reviews. Salinda Resort Phu Quoc Island keeps delivering.\n\nBeachfront position in Cửa Lấp. Three restaurants on site. A full spa. Cocktail lounge when the sun drops. Outdoor pool steps from the sand.\n\nThis is the kind of resort where you plan two nights and stay five. The reviews don't lie.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the pool blur into the ocean at Salinda Resort Phu Quoc Island. 4.8 stars across 2,754 reviews. Three restaurants, a spa, and a cocktail lounge, all on the beach in Cửa Lấp. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.8★ across 2,754 reviews. Salinda Resort Phu Quoc Island. Beachfront. 3 restaurants. Spa. Cocktail lounge. Save this.",
+    "video_caption": "Pool to ocean in one frame. Salinda Resort Phu Quoc Island. 4.8 stars. 2,754 people can't be wrong.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocBeaches #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #BeachResort"
+  },
+  "tiktok": {
+    "caption": "4.8★ and 2,754 reviews at Salinda Resort Phu Quoc Island. Beachfront pool, spa, 3 restaurants. This one earns it. #PhuQuoc #PhuQuocResort #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.8★. 2,754 reviews. See why.",
+    "scenes": [
+      "Aerial glide over beachfront pool",
+      "Pool water meets ocean horizon",
+      "Cocktail lounge at golden hour",
+      "Spa treatment room, candles lit",
+      "Plated dish at one of 3 restaurants",
+      "Guest walking barefoot to the beach"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

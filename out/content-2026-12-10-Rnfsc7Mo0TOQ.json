@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists book the main strip. Savvy travelers end up at Dusit Princess Moonrise beach resort on Cửa Lấp. 4.7 stars across 2,720 reviews and it still flies under the radar. Beach access, resort pools, and that calm that the crowded hotels just don't deliver. If you want Phu Quoc without the noise, this is where you stay. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch the morning light hit Dusit Princess Moonrise beach resort before anyone else is up. This is what 4.7 stars on the quiet side of Phu Quoc actually looks like. The crowds have no idea.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Tourists skip right past Dusit Princess Moonrise beach resort. 4.7 stars, 2,720 reviews, still quiet. Phu Quoc without the chaos. Save this.",
+    "video_caption": "Pool. Beach. Zero crowds. Dusit Princess Moonrise beach resort is what the Phu Quoc resort lists keep leaving out.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocTips #CuaLap #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "The resort travelers keep sleeping on in Phu Quoc. 4.7 stars. Still under the radar. #PhuQuoc #PhuQuocResort #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this resort.",
+    "scenes": [
+      "Aerial pan over beachfront at golden hour",
+      "Resort pool, no crowds, still water",
+      "Wide shot of Cửa Lấp shoreline at sunrise",
+      "Close-up of 4.7-star rating on screen",
+      "Guest walking empty beach path at the resort"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

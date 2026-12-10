@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you stop scrolling past Ông Lang and actually book it.\n\nOcean Bay Resort & Spa Phu Quoc sits in one of the quietest corners of the island. No beach-road chaos. No package-tour crowds. Just 4.6 stars across 3,277 reviews proving people keep coming back.\n\nIf you want Phu Quoc without the noise, this is your move.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "3,277 people rated this place 4.6 stars. Ocean Bay Resort & Spa Phu Quoc in Ông Lang, the side of the island most tourists skip entirely. Watch till the end.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #OngLang #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: you booked the quiet side of Phu Quoc.\n\n4.6★ across 3,277 reviews. Ocean Bay Resort & Spa in Ông Lang delivers.\n\nTag your travel buddy.",
+    "video_caption": "4.6 stars. 3,277 reviews. Ông Lang, Phu Quoc. The side of the island worth switching to.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #OngLang #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "POV: found the quiet side of Phu Quoc 👀 4.6★ 3,277 reviews #PhuQuoc #PhuQuocResort #OngLang #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "POV: the quiet side of Phu Quoc",
+    "scenes": [
+      "Aerial drone pull-back over Ông Lang coastline",
+      "Resort entrance, lush grounds, no crowds",
+      "Pool shot at golden hour, still water",
+      "Close-up: 4.6★ review screen, 3,277 count",
+      "Guest walking path toward the beach"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

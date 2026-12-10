@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists book the big resort names. Locals know Seashells Phu Quoc Hotel & Spa on 01 Võ Thị Sáu delivers the same private beach, rooftop pool, and full spa, but with actual character. Free breakfast every morning. 4.4 stars across 3,026 reviews. Stylish rooms that don't look like every other hotel block on the island. This is the move for Dương Đông without overpaying for a name. Save this for your Phu Quoc trip.",
+    "video_caption": "Private beach. Rooftop pool. Free breakfast. Seashells Phu Quoc Hotel & Spa is sitting at 4.4 stars from 3,026 guests and most visitors still walk past it for the bigger resort names. Don't be that tourist.",
+    "first_comment": "#PhuQuoc #PhuQuocHotels #PhuQuocResort #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Tourists book the famous resorts. Smart travelers book Seashells Phu Quoc Hotel & Spa. Private beach, spa, free breakfast, 4.4 stars. Tag your travel buddy.",
+    "video_caption": "Private beach access, full spa, free breakfast. 4.4 stars. 3,026 reviews. Seashells Phu Quoc Hotel & Spa keeps flying under the radar.",
+    "hashtags": "#PhuQuocHotels #PhuQuocResort #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #VisitVietnam #PhuQuocVietnam"
+  },
+  "tiktok": {
+    "caption": "Skip the overrated resorts. Seashells Phu Quoc Hotel & Spa: private beach, spa, free breakfast, 4.4⭐ #PhuQuoc #PhuQuocHotels #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Tourists keep skipping this hotel.",
+    "scenes": [
+      "Exterior shot: Seashells sign, clean facade",
+      "Pan across private beach area, calm water",
+      "Close-up: full breakfast spread, coffee poured",
+      "Slow walk through spa entrance, dim lighting",
+      "Pool drone shot, Dương Đông skyline behind",
+      "Text on screen: 4.4 stars, 3,026 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "10,578 reviews. 4.8 stars. And free breakfast on Bãi Khem beach.\n\nPremier Residences Phu Quoc Emerald Bay is not playing around. 5 restaurants on-site, a full spa, fitness center, and your room is steps from one of the best beaches on the island.\n\nThis is the resort you book when you're done compromising. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch the sun hit Bãi Khem from your resort. Premier Residences Phu Quoc Emerald Bay. 4.8 stars, 10,578 reviews, 5 restaurants, free breakfast. This one earns every rating.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips #BaiKhem #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "10,578 reviews. 4.8 stars. Free breakfast on Bãi Khem.\n\nPremier Residences Phu Quoc Emerald Bay. 5 restaurants, spa, beachfront. Save this.",
+    "video_caption": "Beachfront mornings at Premier Residences Phu Quoc Emerald Bay. 4.8 stars. 10,578 people already know. Tag your travel buddy.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #BaiKhem #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "4.8 stars, 10,578 reviews, free breakfast on Bãi Khem beach. Premier Residences Phu Quoc Emerald Bay hits different. #PhuQuoc #PhuQuocResort #BaiKhem #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "10,578 reviews. 4.8 stars.",
+    "scenes": [
+      "Aerial shot: Bãi Khem coastline at sunrise",
+      "Walk through open-air lobby toward beach",
+      "Breakfast spread with ocean in background",
+      "Spa treatment room, slow pan",
+      "Guest dives into infinity pool at golden hour",
+      "Text overlay: 5 restaurants. Free breakfast. Bãi Khem."
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

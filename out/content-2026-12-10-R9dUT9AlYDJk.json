@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "9,352 reviews. 4.9 stars. At a beachfront resort on Bãi Trường.\n\nInterContinental Phú Quốc Long Beach Resort hits different when you see it in person. Chic rooms, multiple pools, oceanfront dining, and a rooftop bar that earns every one of those stars.\n\nThis is the benchmark for Phu Quoc luxury. Save this for your Phu Quoc trip.",
+    "video_caption": "Rooftop bar above the South China Sea. Pools stacked down to the beach. This is what 4.9 stars looks like at InterContinental Phú Quốc Long Beach Resort on Bãi Trường. No filter needed.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #LuxuryTravel #VisitVietnam #PhuQuocHotel #TravelTips #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "9,352 reviews. 4.9 stars. Bãi Trường beachfront.\n\nInterContinental Phú Quốc Long Beach Resort sets the bar. Save this.",
+    "video_caption": "Pools to the ocean. Rooftop bar above it all. InterContinental Phú Quốc, 4.9 stars, 9,352 reviews. Earned.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #LuxuryResort #BaiTruong"
+  },
+  "tiktok": {
+    "caption": "4.9 stars. 9,352 reviews. InterContinental Phú Quốc on Bãi Trường lives up. #PhuQuoc #PhuQuocResort #VietnamTravel #LuxuryHotel"
+  },
+  "video_script": {
+    "hook": "9,352 reviews. 4.9 stars.",
+    "scenes": [
+      "Aerial pull-back over Bãi Trường beachfront",
+      "Walk through grand resort lobby entrance",
+      "Pan across tiered infinity pools to ocean",
+      "Close-up: cocktail poured at rooftop bar",
+      "Sunset shot from suite balcony, sea below"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
