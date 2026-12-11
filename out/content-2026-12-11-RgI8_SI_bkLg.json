@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you wandered down Hoàng Văn Thụ and found Tiệm Cà Phê Đồng Giao before anyone else at your hotel did.\n\n4.9 stars. 32 reviews. That rating is almost unfair.\n\nThis is the kind of coffee shop you sit in for two hours without noticing. Order, slow down, repeat.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Walking into Tiệm Cà Phê Đồng Giao at 38 Hoàng Văn Thụ. 4.9 stars and somehow still quiet. Watch what lands on the table.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #ThingsToDoPhuQuoc #VisitVietnam #VietnamCoffee"
+  },
+  "instagram": {
+    "caption": "POV: you found Tiệm Cà Phê Đồng Giao before it blows up. 4.9 stars, 32 reviews, zero hype.\n\nTag your travel buddy.",
+    "video_caption": "First sip at Tiệm Cà Phê Đồng Giao. 4.9 stars. You'll understand in 10 seconds.",
+    "hashtags": "#PhuQuocCafe #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #CoffeeShopVibes"
+  },
+  "tiktok": {
+    "caption": "Walked past this twice. Don't be me. Tiệm Cà Phê Đồng Giao hits 4.9 stars for a reason. #PhuQuoc #PhuQuocCafe #VietnamCoffee #TravelTips"
+  },
+  "video_script": {
+    "hook": "Walked past this twice.",
+    "scenes": [
+      "Street-level exterior shot, 38 Hoàng Văn Thụ sign visible",
+      "Push through the door, reveal the interior",
+      "Barista preparing a Vietnamese coffee up close",
+      "Cup lands on the table, steam rising",
+      "Slow pan across the quiet, unhurried room"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

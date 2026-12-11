@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "SHOCK_PRICE",
+  "facebook": {
+    "caption": "Coffee for under $15 in Phu Quoc. At a place with 242 reviews and a 4.6-star rating. Hoa Đảo Viên Coffee - Phú Quốc is doing something right. Skip the resort lobby café charging triple. Come here instead. Save this for your Phu Quoc trip.",
+    "video_caption": "4.6 stars. 242 reviews. Under $15 a head. Watch what Hoa Đảo Viên Coffee - Phú Quốc actually looks like inside. This is where you're getting your morning coffee.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #ThingsToDoPhuQuoc #VisitVietnam #VietnamCoffee"
+  },
+  "instagram": {
+    "caption": "Under $15 coffee stop. 4.6 stars. 242 reviews. Hoa Đảo Viên Coffee - Phú Quốc just made your morning easy. Save this.",
+    "video_caption": "Resort café charging $20 for a latte. Hoa Đảo Viên Coffee - Phú Quốc charging half that. Watch the difference.",
+    "hashtags": "#PhuQuocCafe #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #CoffeeVietnam"
+  },
+  "tiktok": {
+    "caption": "Under $15 coffee in Phu Quoc with 4.6 stars. Hoa Đảo Viên Coffee - Phú Quốc. No resort markup. #PhuQuoc #VietnamCoffee #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "Under $15 coffee. 4.6 stars.",
+    "scenes": [
+      "Pan exterior signage of Hoa Đảo Viên",
+      "Zoom into 4.6-star Google rating on phone",
+      "Show menu prices in frame",
+      "Pour shot of Vietnamese coffee being made",
+      "Wide shot of seating area, real customers"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

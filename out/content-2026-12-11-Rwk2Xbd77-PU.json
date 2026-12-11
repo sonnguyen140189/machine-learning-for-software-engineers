@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes the mid-trip crash.\n\nANBA COFFEE on 131 Đường Trần Hưng Đạo is the kind of café you stop rushing for. 4.6 stars across 1,462 reviews. The crowd isn't lying.\n\nGood coffee. Real atmosphere. No hustle energy.\n\nPhu Quoc moves fast. This place doesn't. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch the vibe shift the second you walk into ANBA COFFEE. 4.6 stars. 1,462 people already knew. Now you do too. 131 Đường Trần Hưng Đạo, Phú Quốc.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #ThingsToDoPhuQuoc #VisitVietnam #VietnamCoffee #CafeVibes #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "This place fixes the mid-trip crash. ANBA COFFEE, 4.6★ across 1,462 reviews. Save this for your Phu Quoc trip.",
+    "video_caption": "1,462 people rated this café 4.6★. ANBA COFFEE hits different when you need to slow down.",
+    "hashtags": "#PhuQuocCafe #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #CoffeeLovers #PhuQuoc #VietnamCoffee"
+  },
+  "tiktok": {
+    "caption": "Mid-trip burnout is real. ANBA COFFEE on Đường Trần Hưng Đạo fixes it. 4.6★, 1,462 reviews. #PhuQuoc #PhuQuocCafe #VietnamTravel #TravelTips #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "This café fixes burnout.",
+    "scenes": [
+      "Slow push through café entrance",
+      "Coffee being poured, steam rising",
+      "Hands wrap around cup, shoulders drop",
+      "Wide shot: calm interior, soft light",
+      "Rating graphic: 4.6★ 1,462 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

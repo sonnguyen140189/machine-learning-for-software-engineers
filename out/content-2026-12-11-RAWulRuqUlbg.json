@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "Walked down Nguyễn Trung Trực and almost missed it. Shan - Trà Cổ Thụ Phú Quốc sits quietly off the main drag, serving ancient-tree tea and specialty coffee that most tourists never find. The kind of café where you order one drink and stay two hours. 4.2 stars, 86 reviews, priced at $$ so your wallet survives. Save this for your Phu Quoc trip.",
+    "video_caption": "Order placed. Cup arrives. The whole café feels like it slows time down. Shan - Trà Cổ Thụ Phú Quốc on Nguyễn Trung Trực, and yes, it's as good as it looks.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #ThingsToDoPhuQuoc #VisitVietnam #VietnamCoffee #CafeHopping #TravelTips"
+  },
+  "instagram": {
+    "caption": "Walked past twice. Third time I went in. Shan - Trà Cổ Thụ Phú Quốc delivers. Tag your travel buddy.",
+    "video_caption": "Ancient-tree tea. Quiet corner. Nobody else from your hotel here. Shan - Trà Cổ Thụ Phú Quốc.",
+    "hashtags": "#PhuQuocCafe #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #CafeHopping #VietnamCoffee"
+  },
+  "tiktok": {
+    "caption": "Took a wrong turn on Nguyễn Trung Trực. Found Shan - Trà Cổ Thụ Phú Quốc. Don't be me, just go. #PhuQuoc #PhuQuocCafe #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Walked past 3 times. Don't be me.",
+    "scenes": [
+      "Street-level exterior, easy to miss",
+      "Push open door, café interior revealed",
+      "Close-up: tea poured from ceramic pot",
+      "Hands wrap around warm cup, steam rises",
+      "Wide shot: near-empty café, natural light"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

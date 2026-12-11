@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "1,774 reviews. 4.9 stars. At a seafood restaurant in Sunset Town, Phu Quoc.\n\nMai Hương Restaurant earns that rating the hard way: fresh catches, honest prices ($15-30 per person), and the kind of meal you talk about on the flight home.\n\nSunset Town delivers on atmosphere. Mai Hương delivers on the plate.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch what 1,774 people kept coming back for. Fresh seafood, Sunset Town vibes, $15-30 a head. Mai Hương Restaurant is doing something right. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #SunsetTown #VisitVietnam #TravelTips #PhuQuocRestaurants #VietnamFood"
+  },
+  "instagram": {
+    "caption": "1,774 reviews. 4.9 stars. Seafood under $30 in Sunset Town.\n\nMai Hương Restaurant. Add it to the list.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Fresh seafood, golden hour, 4.9 stars. Mai Hương Restaurant in Sunset Town is the real deal.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #SunsetTown #VietnamTravel #TravelTips #TravelReels #PhuQuocTips #SeafoodVietnam"
+  },
+  "tiktok": {
+    "caption": "4.9 stars. 1,774 reviews. Seafood under $30. Mai Hương in Sunset Town hits different. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.9★ · 1,774 reviews · $15-30",
+    "scenes": [
+      "Exterior shot of Mai Hương at golden hour",
+      "Close-up: fresh seafood arriving at table",
+      "Wide shot: Sunset Town waterfront behind diners",
+      "Slow pan across full spread of dishes",
+      "Receipt reveal: total under $30 per person"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

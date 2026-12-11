@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 4,851 reviews. At a seafood spot right on Bãi Khem.\n\nAnn Seafood is not a fluke. Nearly five thousand people rated this place and the score barely moved. Fresh catch, beachside setting, the kind of meal you end up talking about on the flight home.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the seafood land on the table at Ann Seafood. 4.8 stars, 4,851 reviews. Bãi Khem delivers.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocSeafood #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4,851 reviews. 4.8 stars. Ann Seafood at Bãi Khem is not a coincidence.\n\nTag your travel buddy.",
+    "video_caption": "Fresh seafood. Beachside. 4.8 stars. Ann Seafood hits every time. #PhuQuoc",
+    "hashtags": "#PhuQuocFood #PhuQuocSeafood #PhuQuocTips #BaiKhem #VietnamTravel #TravelTips #TravelReels #PhuQuocRestaurants"
+  },
+  "tiktok": {
+    "caption": "4,851 reviews at a Phu Quoc seafood spot. This is why. #PhuQuoc #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4,851 reviews. ONE restaurant.",
+    "scenes": [
+      "Aerial shot: Bãi Khem coastline at dusk",
+      "Walk up to Ann Seafood entrance",
+      "Chef pulls fresh catch from ice display",
+      "Grilled seafood platter hits the table",
+      "Close-up: fork breaks into white fish",
+      "Wide shot: full table, ocean behind"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

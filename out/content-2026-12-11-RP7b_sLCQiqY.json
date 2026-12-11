@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.7 stars. 89 reviews. A riverside café with books on the shelves and coffee in your hands.\n\nGÓC CÀ PHÊ - Phú Quốc Riverside Coffee, Tea & Books sits along TL47 and punches way above its profile. Books to browse. Tea if you need a break from coffee. River views that slow the morning down.\n\nBudget around $15-30 per person. Worth every dong.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Crack open a book. Order something warm. Watch the river move. GÓC CÀ PHÊ - Phú Quốc Riverside Coffee, Tea & Books is the kind of place you stay two hours longer than planned.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #PhuQuocTips #VisitVietnam #VietnamCafe #TravelTips #CoffeeVietnam"
+  },
+  "instagram": {
+    "caption": "4.7 stars. 89 reviews. Riverside coffee and books on TL47.\n\nGÓC CÀ PHÊ - Phú Quốc Riverside Coffee, Tea & Books earns every star. Tag your travel buddy.",
+    "video_caption": "Books. Tea. River. 4.7 stars. GÓC CÀ PHÊ - Phú Quốc Riverside Coffee, Tea & Books just became your morning plan.",
+    "hashtags": "#PhuQuocCafe #PhuQuocTips #PhuQuocFood #VietnamTravel #TravelTips #TravelReels #CoffeeVietnam #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "4.7 stars and a river view. GÓC CÀ PHÊ hits different. #PhuQuoc #PhuQuocCafe #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.7 stars. River. Books.",
+    "scenes": [
+      "Exterior shot: riverside café sign, TL47",
+      "Pan across bookshelves inside",
+      "Close-up: coffee cup, steam rising",
+      "Wide shot: river view through open window",
+      "Cut to: someone reading, feet up, relaxed"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

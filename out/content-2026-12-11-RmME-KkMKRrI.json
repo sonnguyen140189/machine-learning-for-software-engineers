@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 1,328 reviews. At a cafe inside Sunset Town.\n\nLotus Home & Cafe at 69 Đ.Positano earns those numbers for a reason. The kind of place you plan to stay 30 minutes and leave two hours later.\n\nIf you're in Phú Quốc and skipping this, you're doing it wrong.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch what 1,328 people kept coming back to. Lotus Home & Cafe in Sunset Town, Phú Quốc. 4.8 stars. Zero surprises once you're inside. This one earns it.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #SunsetTownPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.8 stars. 1,328 reviews. At a Sunset Town cafe. Lotus Home & Cafe delivers every time. Save this.",
+    "video_caption": "1,328 people rated this 4.8. Lotus Home & Cafe, Phú Quốc. See why.",
+    "hashtags": "#PhuQuocCafe #SunsetTownPhuQuoc #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "4.8 stars from 1,328 people. Lotus Home & Cafe in Sunset Town hits different. #PhuQuoc #PhuQuocCafe #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4.8★ from 1,328 reviews.",
+    "scenes": [
+      "Exterior shot: 69 Đ.Positano signage",
+      "Pan across cafe interior, full seats",
+      "Close-up: drinks arrive at table",
+      "Cut to: reviewer count scrolling on screen",
+      "Wide shot: Sunset Town street outside"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

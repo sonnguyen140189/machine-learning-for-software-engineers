@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you wandered down Đường Phan Đình Phùng and stumbled into The Cake Corner. 4.9 stars from 72 reviews. That number does the talking. Pastries that look too good to eat, then disappear in 30 seconds flat. If you're in Khu 1, this is your stop. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch what comes out of The Cake Corner on Đường Phan Đình Phùng. 4.9 stars. 72 reviews. The pastry case does not miss. Tag your travel buddy who needs to see this.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocCafe #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Walked into The Cake Corner. 4.9 stars. Left with zero regrets and an empty box. Save this for your Phu Quoc trip.",
+    "video_caption": "POV: best pastry decision you'll make in Phu Quoc. The Cake Corner. 4.9★. 72 reviews.",
+    "hashtags": "#PhuQuocFood #PhuQuocCafe #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocEats"
+  },
+  "tiktok": {
+    "caption": "Stumbled into The Cake Corner in Phu Quoc. 4.9 stars. That pastry case is no joke. #PhuQuoc #PhuQuocFood #PhuQuocTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "POV: you found this bakery.",
+    "scenes": [
+      "Pan across storefront on Đường Phan Đình Phùng",
+      "Push in on the full pastry display case",
+      "Close-up: fork breaks into layered cake",
+      "Cut to 4.9★ rating on screen",
+      "Satisfied reaction, empty plate"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

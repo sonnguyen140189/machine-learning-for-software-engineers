@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 594 reviews. At a brunch spot inside Chợ đêm Phú Quốc.\n\nAnn Cafe & Brunch Phu Quoc pulls off something rare: proper brunch energy in the middle of a night market. Coffee that actually hits. Food worth sitting down for. $15-30 a person and no regrets.\n\nMost people walk straight past it hunting street food. Don't be most people.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the coffee land on the table at Ann Cafe & Brunch Phu Quoc. Inside Chợ đêm Phú Quốc, 4.8 stars, and way less crowded than it deserves to be. $15-30 a head. Your Phu Quoc mornings just got an upgrade.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #PhuQuocBrunch #ThingsToDoPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "4.8 stars. 594 reviews. Brunch inside a night market. Only in Phu Quoc.\n\nAnn Cafe & Brunch Phu Quoc, Chợ đêm Phú Quốc. $15-30 a person. Tag your travel buddy.",
+    "video_caption": "Brunch order arriving at Ann Cafe & Brunch Phu Quoc. 4.8 stars for a reason. Find it inside Chợ đêm Phú Quốc.",
+    "hashtags": "#PhuQuocCafe #PhuQuocBrunch #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #CoffeeShop"
+  },
+  "tiktok": {
+    "caption": "4.8 stars inside a night market. Ann Cafe & Brunch Phu Quoc is the move. #PhuQuoc #PhuQuocFood #PhuQuocTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4.8 stars. Inside a night market.",
+    "scenes": [
+      "Exterior shot: Chợ đêm Phú Quốc signage at dusk",
+      "Push through market crowd toward cafe entrance",
+      "Barista pouring specialty coffee, close-up",
+      "Brunch plate lands on table, steam rising",
+      "Wide shot: cozy cafe interior vs. busy market outside",
+      "Price graphic: $15-30 per person, 4.8★ 594 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

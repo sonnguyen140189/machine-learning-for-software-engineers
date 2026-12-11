@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 113 reviews. At a bakery in Phu Quoc.\n\nRyrao Bakery at 89 Positano An Thới is pulling numbers that most restaurants in this city would kill for. Fresh bakes, $15-30 a head, and a rating that keeps climbing.\n\nIf you're staying near An Thới, this is your morning sorted.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the morning spread at Ryrao Bakery. Fresh out of the oven, 4.8 stars, and sitting at 89 Positano An Thới. Your An Thới breakfast just got an upgrade.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #BakeryPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.8 stars. 113 reviews. It's a bakery. 🥐\n\nRyrao Bakery, 89 Positano An Thới. Save this for your Phu Quoc trip.",
+    "video_caption": "Fresh bakes. 4.8 stars. Ryrao Bakery is the An Thới breakfast spot nobody told you about.",
+    "hashtags": "#PhuQuocFood #PhuQuocTips #BakeryVibes #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "4.8 stars at a Phu Quoc bakery 👀 Ryrao Bakery, An Thới. Don't skip. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4.8 stars. It's a bakery.",
+    "scenes": [
+      "Exterior shot: 89 Positano An Thới sign",
+      "Pan across fresh baked goods in display case",
+      "Close-up: flaky pastry pulled apart",
+      "Google review counter: 113 reviews, 4.8 stars",
+      "Customer biting into a bake, reaction shot"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
