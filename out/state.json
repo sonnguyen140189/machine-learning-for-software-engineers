@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJdaBXGQCVpzERp96WmmKwHM4",
+    "ChIJcSuWQQ6NpzERWBZdPTXD4J4",
+    "ChIJMwe2gsuXpzERYM-EJba18Po",
+    "ChIJ1SUXRwCVpzERK21wkH1D7nM",
+    "ChIJh0oTEUaLpzERgI8_SI_bkLg",
+    "ChIJf82jTACNpzERAWulRuqUlbg",
+    "ChIJKzlafMuLpzERtBF-FredP28",
+    "ChIJi4uGpxKNpzERP7b_sLCQiqY",
+    "ChIJW-dwUgCNpzEROm6tVugd7qw",
+    "ChIJZ4DYfi6NpzERwk2Xbd77-PU",
+    "ChIJSQvg5PCNpzERilomshpyO-w",
+    "ChIJHfkAZ4WVpzERmME-KkMKRrI",
     "ChIJbWwp_zj1pzERg-_J_57c0UA",
     "ChIJ4YZT316MpzERCRfSDHQgbtk",
     "ChIJDz3c2puNpzERnfsc7Mo0TOQ",
@@ -187,21 +199,189 @@
     "ChIJYQY76P2NpzERlul1IUfk3N8",
     "ChIJo-0fmz6NpzERIEhHbz8e4T8",
     "ChIJE6Jt3vuVpzERA6ErTfB79es",
-    "ChIJZaB-ewCNpzERPBRid0eSO98",
-    "ChIJAWovfRONpzERI7y_gpk_6D0",
-    "ChIJa_lVMmeNpzERHonO5t2IKRg",
-    "ChIJy5_OrWqKpzERGaQHR6TfBU0",
-    "ChIJq6qqEz8eCDER7vOnb6Q6Ol8",
-    "ChIJG0ygU8-NpzERXtcRcF0Av7k",
-    "ChIJ0cqxY2ySpzERo9J49pxmTgY",
-    "ChIJb94_UYaMpzERLROoXapH5lI",
-    "ChIJn_OoioaMpzER6LmKuuTHasY",
-    "ChIJhzuiMZSNpzERWNr-SaAOJgQ",
-    "ChIJYbElPPaLpzERTX725HPPGuM",
-    "ChIJXQ4GN9SXpzERaYqVJ9Eod5Q",
-    "ChIJ-_tD7H2NpzERkBJsCHT_kk8"
+    "ChIJZaB-ewCNpzERPBRid0eSO98"
   ],
   "history": [
+    {
+      "date": "2026-12-11",
+      "placeId": "ChIJdaBXGQCVpzERp96WmmKwHM4",
+      "placeName": "Ryrao Bakery",
+      "results": {
+        "facebookVideo": {
+          "id": "1544116744206373"
+        },
+        "instagramReel": {
+          "id": "18108336440355702"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "placeId": "ChIJcSuWQQ6NpzERWBZdPTXD4J4",
+      "placeName": "The Cake Corner",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137207167313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18118337458877422"
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "placeId": "ChIJMwe2gsuXpzERYM-EJba18Po",
+      "placeName": "Ann Seafood",
+      "results": {
+        "facebookVideo": {
+          "id": "1482997343983023"
+        },
+        "instagramReel": {
+          "id": "18144493678617353"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "placeId": "ChIJ1SUXRwCVpzERK21wkH1D7nM",
+      "placeName": "Mai Hương Restaurant - Sunset Town",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137205883313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18132249433859695"
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "placeId": "ChIJh0oTEUaLpzERgI8_SI_bkLg",
+      "placeName": "Tiệm Cà Phê Đồng Giao",
+      "results": {
+        "facebookVideo": {
+          "id": "1204227752180331"
+        },
+        "instagramReel": {
+          "id": "18226417636351199"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "placeId": "ChIJf82jTACNpzERAWulRuqUlbg",
+      "placeName": "Shan - Trà Cổ Thụ Phú Quốc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137204869313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18390796717237548"
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "placeId": "ChIJKzlafMuLpzERtBF-FredP28",
+      "placeName": "Hoa Đảo Viên Coffee - Phú Quốc",
+      "results": {
+        "facebookVideo": {
+          "id": "1229916576388743"
+        },
+        "instagramReel": {
+          "id": "18224074354353572"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "placeId": "ChIJi4uGpxKNpzERP7b_sLCQiqY",
+      "placeName": "GÓC CÀ PHÊ - Phú Quốc Riverside Coffee, Tea & Books",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137203915313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18024724085731072"
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "placeId": "ChIJW-dwUgCNpzEROm6tVugd7qw",
+      "placeName": "Ann Cafe & Brunch Phu Quoc ( Coffee Shop at Duong Dong Night Market )",
+      "results": {
+        "facebookVideo": {
+          "id": "1173941988349379"
+        },
+        "instagramReel": {
+          "id": "18101202092395028"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "placeId": "ChIJZ4DYfi6NpzERwk2Xbd77-PU",
+      "placeName": "ANBA COFFEE",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137202901313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18145715302620401"
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "placeId": "ChIJSQvg5PCNpzERilomshpyO-w",
+      "placeName": "Là-Men Coffee & Brunch Phu Quoc",
+      "results": {
+        "facebookVideo": {
+          "id": "1156558650621362"
+        },
+        "instagramReel": {
+          "id": "18020888852973173"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "placeId": "ChIJHfkAZ4WVpzERmME-KkMKRrI",
+      "placeName": "Lotus Home & Cafe",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137201833313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18120829043467857"
+        }
+      }
+    },
     {
       "date": "2026-12-10",
       "placeId": "ChIJbWwp_zj1pzERg-_J_57c0UA",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "id": "18179436703455040"
-        }
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "placeId": "ChIJAWovfRONpzERI7y_gpk_6D0",
-      "placeName": "Devis Bakery Phu Quoc 데비스베이커리",
-      "results": {
-        "facebookVideo": {
-          "id": "2149909319744511"
-        },
-        "instagramReel": {
-          "id": "18091529831282981"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "placeId": "ChIJa_lVMmeNpzERHonO5t2IKRg",
-      "placeName": "Sugar Fusion Bakery",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134903125313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18131544082869850"
-        }
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "placeId": "ChIJy5_OrWqKpzERGaQHR6TfBU0",
-      "placeName": "Novotel Phu Quoc Resort",
-      "results": {
-        "facebookVideo": {
-          "id": "4834506743439632"
-        },
-        "instagramReel": {
-          "id": "18141898456730671"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "placeId": "ChIJq6qqEz8eCDER7vOnb6Q6Ol8",
-      "placeName": "Radisson Blu Resort, Phu Quoc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134902237313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17945092374100446"
-        }
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "placeId": "ChIJG0ygU8-NpzERXtcRcF0Av7k",
-      "placeName": "Ngoc Hien Pearl Farm",
-      "results": {
-        "facebookVideo": {
-          "id": "1614781236601419"
-        },
-        "instagramReel": {
-          "id": "18083708150721188"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "placeId": "ChIJ0cqxY2ySpzERo9J49pxmTgY",
-      "placeName": "Pullman Phu Quoc Beach Resort",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134753359313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18131363270310997"
-        }
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "placeId": "ChIJb94_UYaMpzERLROoXapH5lI",
-      "placeName": "Dinh Bà Thủy Long Thánh Mẫu",
-      "results": {
-        "facebookVideo": {
-          "id": "1139139412249442"
-        },
-        "instagramReel": {
-          "id": "18068369081542424"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "placeId": "ChIJn_OoioaMpzER6LmKuuTHasY",
-      "placeName": "Dinh Cậu",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134752267313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18406816780203280"
-        }
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "placeId": "ChIJhzuiMZSNpzERWNr-SaAOJgQ",
-      "placeName": "Hải Sản 154",
-      "results": {
-        "facebookVideo": {
-          "id": "2933923060326473"
-        },
-        "instagramReel": {
-          "id": "18157636270521839"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "placeId": "ChIJYbElPPaLpzERTX725HPPGuM",
-      "placeName": "Ốc Nhi (옥니 사이공)-해산물 BBQ & 샤브샤브 및 각종 안주",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134751175313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18121154792084722"
-        }
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "placeId": "ChIJXQ4GN9SXpzERaYqVJ9Eod5Q",
-      "placeName": "Đăng Khoa Trip",
-      "results": {
-        "facebookVideo": {
-          "id": "29280579698248945"
-        },
-        "instagramReel": {
-          "id": "18104314754385757"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "placeId": "ChIJ-_tD7H2NpzERkBJsCHT_kk8",
-      "placeName": "Horizon Beach Bar Phu Quoc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122134750035313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17941985745404891"
         }
       }
     }
