@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Locals don't post about Good Club. That's the point.\n\nSitting on 9e Hùng Vương in khu phố 1, this is Phu Quoc's $$$$ night out. Not the strip. Not the tourist bars. The kind of place where the crowd actually knows what they're doing.\n\n4.0 stars across 310 reviews. For a bar at this price point, that holds.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "The bar the resort crowd hasn't found yet. Good Club, 9e Hùng Vương. 310 reviews. $$$$ pricing. Phu Quoc nightlife, done properly.",
+    "first_comment": "#PhuQuoc #PhuQuocNightlife #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Locals don't post about Good Club. 310 reviews say it's worth finding.\n\n9e Hùng Vương, Phu Quoc. $$$$. Tag your night-out person.",
+    "video_caption": "Not the tourist strip. Good Club hits different. 9e Hùng Vương, Phu Quoc. $$$$.",
+    "hashtags": "#PhuQuocNightlife #PhuQuocBars #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #NightlifePhuQuoc"
+  },
+  "tiktok": {
+    "caption": "The bar locals keep off their feed. Good Club, Phu Quoc. $$$$ but worth it. #PhuQuoc #PhuQuocNightlife #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "Locals don't post this bar.",
+    "scenes": [
+      "Exterior shot: 9e Hùng Vương sign at night",
+      "Push through the entrance, crowd visible",
+      "Close-up: drinks being poured at the bar",
+      "Wide shot: atmosphere, lighting, full room",
+      "Text overlay: 4.0 stars, 310 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

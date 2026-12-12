@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 841 reviews. And most tourists drive straight past it.\n\nPhu Quoc Bee Farm is one of those stops that earns every single star. Watch bees work up close, taste honey straight from the comb, and slow down in a way the beach bars won't let you.\n\nKids love it. Adults need it. Add it to your Phu Quoc itinerary now.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Honey tasting, live hives, 841 five-star fans, Phu Quoc Bee Farm delivers something the beach crowd keeps missing. Worth every minute of the detour.",
+    "first_comment": "#PhuQuoc #PhuQuocFarm #ThingsToDoPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "4.8 stars. 841 reviews. Most tourists skip it anyway.\n\nPhu Quoc Bee Farm. Go. Save this for your Phu Quoc trip.",
+    "video_caption": "Live hives. Honey off the comb. 841 people rated this 4.8. Don't be the one who skips it.",
+    "hashtags": "#PhuQuocFarm #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocIsland"
+  },
+  "tiktok": {
+    "caption": "841 reviews, 4.8 stars, and the tourists keep walking past. Phu Quoc Bee Farm is the real deal. #PhuQuoc #PhuQuocTips #VietnamTravel #TravelReels"
+  },
+  "video_script": {
+    "hook": "4.8★. 841 reviews. Overlooked.",
+    "scenes": [
+      "Aerial shot: farm entrance, lush greenery",
+      "Close-up: bees moving across honeycomb",
+      "Hand lifts frame dripping fresh honey",
+      "Visitor tastes honey, genuine reaction",
+      "Wide shot: calm farm, no crowds"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,521 @@
+{
+  "stamp": "2026-12-12",
+  "items": [
+    {
+      "placeId": "ChIJ44prVx6LpzERai_OMQwtHu0",
+      "placeName": "Highball Bar",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-12-Rai_OMQwtHu0-0.jpg",
+        "out/media/2026-12-12-Rai_OMQwtHu0-1.jpg",
+        "out/media/2026-12-12-Rai_OMQwtHu0-2.jpg",
+        "out/media/2026-12-12-Rai_OMQwtHu0-3.jpg",
+        "out/media/2026-12-12-Rai_OMQwtHu0-4.jpg",
+        "out/media/2026-12-12-Rai_OMQwtHu0-5.jpg",
+        "out/media/2026-12-12-Rai_OMQwtHu0-6.jpg",
+        "out/media/2026-12-12-Rai_OMQwtHu0-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.9 stars. 657 reviews. For a cocktail bar down an alley in Phu Quoc.\n\nHighball Bar on Alley 118/3 Đường Trần Hưng Đạo is not an accident. Drinks land between $15-30 a person. That's a full night out, not just a round.\n\n657 people didn't all get it wrong. Save this for your Phu Quoc trip.",
+          "video_caption": "Watch the bartender work at Highball Bar, Alley 118/3 Đường Trần Hưng Đạo. 4.9 stars, $15-30 a head, and an alley address that filters out everyone who isn't paying attention.",
+          "first_comment": "#PhuQuoc #PhuQuocNightlife #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "4.9 stars. 657 reviews. Down an alley in Phu Quoc.\n\nHighball Bar, Alley 118/3 Đường Trần Hưng Đạo. Full night out for $15-30. Tag your travel buddy.",
+          "video_caption": "Cocktails down an alley. 4.9 stars. $15-30 a head. Highball Bar hits different.",
+          "hashtags": "#PhuQuocNightlife #PhuQuocBars #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #CocktailBar"
+        },
+        "tiktok": {
+          "caption": "4.9 stars down a Phu Quoc alley. $15-30 for a full night. Highball Bar is not a fluke. #PhuQuoc #PhuQuocNightlife #TravelTips #CocktailBar"
+        },
+        "video_script": {
+          "hook": "4.9 STARS. ALLEY BAR. PHU QUOC.",
+          "scenes": [
+            "Alley entrance, sign appears at night",
+            "Bartender shaking cocktail, close-up",
+            "Drinks lined up on the bar",
+            "Crowd shots, full but intimate space",
+            "Receipt or menu showing $15-30 range"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ_UyQR16MpzERxeEPTGIlsuA",
+      "placeName": "Luna Bar",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-12-RxeEPTGIlsuA-0.jpg",
+        "out/media/2026-12-12-RxeEPTGIlsuA-1.jpg",
+        "out/media/2026-12-12-RxeEPTGIlsuA-2.jpg",
+        "out/media/2026-12-12-RxeEPTGIlsuA-3.jpg",
+        "out/media/2026-12-12-RxeEPTGIlsuA-4.jpg",
+        "out/media/2026-12-12-RxeEPTGIlsuA-5.jpg",
+        "out/media/2026-12-12-RxeEPTGIlsuA-6.jpg",
+        "out/media/2026-12-12-RxeEPTGIlsuA-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-12-RxeEPTGIlsuA.mp4",
+      "content": {
+        "hookArchetype": "SHOCK_PRICE",
+        "facebook": {
+          "caption": "Cocktails in Phu Quoc for $15-30 a person. At a bar with 4.5 stars and 263 reviews. Luna Bar on 98 Đường Trần Hưng Đạo is the kind of place you stumble into and end up closing down. Cold drinks, solid crowd, and a bill that won't ruin your budget. This is how you do Phu Quoc nights right. Save this for your Phu Quoc trip.",
+          "video_caption": "Watch what $15-30 gets you at Luna Bar, Phu Quoc. Drinks in hand, 4.5-star bar on Đường Trần Hưng Đạo. Night just got cheaper than you expected.",
+          "first_comment": "#PhuQuoc #PhuQuocNightlife #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocTips #VietnamTravel #PhuQuocBars"
+        },
+        "instagram": {
+          "caption": "$15-30 a person. 4.5 stars. 263 reviews. Luna Bar on Đường Trần Hưng Đạo hits every time. Tag your travel buddy.",
+          "video_caption": "263 people rated this bar 4.5 stars. Your Phu Quoc night starts at Luna Bar. Under $30 a head.",
+          "hashtags": "#PhuQuocNightlife #PhuQuocBars #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "4.5 stars. 263 reviews. $15-30/person. Luna Bar Phu Quoc is the move. #PhuQuoc #PhuQuocNightlife #PhuQuocTips #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "$30/person. 4.5-star bar.",
+          "scenes": [
+            "Exterior shot: Luna Bar sign at night",
+            "Bartender pours cocktail, close-up",
+            "Pan across busy bar crowd",
+            "Hand holds drink, clink glasses",
+            "Receipt reveal: total under $30"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJGW6TumGMpzERhbri9iJjUhI",
+      "placeName": "Boroda Bar",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-12-Rhbri9iJjUhI-0.jpg",
+        "out/media/2026-12-12-Rhbri9iJjUhI-1.jpg",
+        "out/media/2026-12-12-Rhbri9iJjUhI-2.jpg",
+        "out/media/2026-12-12-Rhbri9iJjUhI-3.jpg",
+        "out/media/2026-12-12-Rhbri9iJjUhI-4.jpg",
+        "out/media/2026-12-12-Rhbri9iJjUhI-5.jpg",
+        "out/media/2026-12-12-Rhbri9iJjUhI-6.jpg",
+        "out/media/2026-12-12-Rhbri9iJjUhI-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "SHOCK_PRICE",
+        "facebook": {
+          "caption": "Under $10 a round. At a bar on Trần Hưng Đạo. Yes, Boroda Bar is real and it slaps.\n\n4.5 stars from 301 reviews. Cold drinks, good vibes, prices that make your home city look criminal.\n\nThis is where your Phu Quoc nights should start. Or end. Probably both.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Drinks clinking at Boroda Bar. 301 people rated it 4.5 stars. Your wallet stays intact. This is the Phu Quoc bar night you actually planned for.",
+          "first_comment": "#PhuQuoc #PhuQuocBars #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Under $10 a round at Boroda Bar. 4.5 stars. 301 reviews. Phu Quoc nightlife just got cheaper.\n\nTag your travel buddy.",
+          "video_caption": "Boroda Bar. Trần Hưng Đạo. $10 max. 301 reviews at 4.5 stars. Your Phu Quoc night starts here.",
+          "hashtags": "#PhuQuocBars #PhuQuocNightlife #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #BudgetTravel"
+        },
+        "tiktok": {
+          "caption": "Under $10 a round at Boroda Bar in Phu Quoc. 4.5 stars. 301 reviews. No notes. #PhuQuoc #PhuQuocBars #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "Under $10 a round. In PHU QUOC.",
+          "scenes": [
+            "Exterior shot: Boroda Bar sign lit up",
+            "Bartender pours drinks, condensation dripping",
+            "Wide crowd shot, bar buzzing at night",
+            "Close-up: receipt showing under $10",
+            "Screen text: 4.5 stars, 301 reviews"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJkXqwPFeNpzERTPv9JMJKOHg",
+      "placeName": "Chip Funny (Drinks - Foods - Bar)",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-12-RTPv9JMJKOHg-0.jpg",
+        "out/media/2026-12-12-RTPv9JMJKOHg-1.jpg",
+        "out/media/2026-12-12-RTPv9JMJKOHg-2.jpg",
+        "out/media/2026-12-12-RTPv9JMJKOHg-3.jpg",
+        "out/media/2026-12-12-RTPv9JMJKOHg-4.jpg",
+        "out/media/2026-12-12-RTPv9JMJKOHg-5.jpg",
+        "out/media/2026-12-12-RTPv9JMJKOHg-6.jpg",
+        "out/media/2026-12-12-RTPv9JMJKOHg-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-12-RTPv9JMJKOHg.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.8 stars. 293 reviews. And somehow Chip Funny (Drinks - Foods - Bar) on Đường Trần Hưng Đạo still doesn't have a line out the door. Drinks, food, full bar, all under $30 a head. That ratio is hard to beat anywhere on the island. Add it to your Phu Quoc itinerary now. Save this for your Phu Quoc trip.",
+          "video_caption": "Glasses clinking, bar stools filling up, and the tab stays under $30. Chip Funny earns that 4.8 for a reason. This is your Phu Quoc night sorted.",
+          "first_comment": "#PhuQuoc #PhuQuocNightlife #PhuQuocBars #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "4.8 stars. 293 reviews. Chip Funny delivers every single time. Drinks, food, full bar, under $30. Save this for your Phu Quoc trip.",
+          "video_caption": "Bar. Food. 4.8 stars. Under $30 a head. Chip Funny on Đường Trần Hưng Đạo is your Phu Quoc night done right.",
+          "hashtags": "#PhuQuocBars #PhuQuocNightlife #PhuQuocTips #PhuQuocFood #VietnamTravel #TravelTips #TravelReels #PhuQuocLife"
+        },
+        "tiktok": {
+          "caption": "4.8 stars and 293 reviews walk into a bar. That bar is Chip Funny, Phu Quoc. Under $30. #PhuQuoc #PhuQuocBars #PhuQuocTips #VisitVietnam"
+        },
+        "video_script": {
+          "hook": "4.8 STARS. 293 REVIEWS.",
+          "scenes": [
+            "Pan across full bar counter at Chip Funny",
+            "Close-up: cocktail poured, condensation dripping",
+            "Wide shot: busy tables, locals and tourists mixed",
+            "Hands lifting drinks, cheers motion",
+            "Receipt reveal: total under $30"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJAe-RVCeNpzERzcgEJ38gJY0",
+      "placeName": "Good club",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-12-RzcgEJ38gJY0-0.jpg",
+        "out/media/2026-12-12-RzcgEJ38gJY0-1.jpg",
+        "out/media/2026-12-12-RzcgEJ38gJY0-2.jpg",
+        "out/media/2026-12-12-RzcgEJ38gJY0-3.jpg",
+        "out/media/2026-12-12-RzcgEJ38gJY0-4.jpg",
+        "out/media/2026-12-12-RzcgEJ38gJY0-5.jpg",
+        "out/media/2026-12-12-RzcgEJ38gJY0-6.jpg",
+        "out/media/2026-12-12-RzcgEJ38gJY0-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Locals don't post about Good Club. That's the point.\n\nSitting on 9e Hùng Vương in khu phố 1, this is Phu Quoc's $$$$ night out. Not the strip. Not the tourist bars. The kind of place where the crowd actually knows what they're doing.\n\n4.0 stars across 310 reviews. For a bar at this price point, that holds.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "The bar the resort crowd hasn't found yet. Good Club, 9e Hùng Vương. 310 reviews. $$$$ pricing. Phu Quoc nightlife, done properly.",
+          "first_comment": "#PhuQuoc #PhuQuocNightlife #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Locals don't post about Good Club. 310 reviews say it's worth finding.\n\n9e Hùng Vương, Phu Quoc. $$$$. Tag your night-out person.",
+          "video_caption": "Not the tourist strip. Good Club hits different. 9e Hùng Vương, Phu Quoc. $$$$.",
+          "hashtags": "#PhuQuocNightlife #PhuQuocBars #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #NightlifePhuQuoc"
+        },
+        "tiktok": {
+          "caption": "The bar locals keep off their feed. Good Club, Phu Quoc. $$$$ but worth it. #PhuQuoc #PhuQuocNightlife #PhuQuocTips"
+        },
+        "video_script": {
+          "hook": "Locals don't post this bar.",
+          "scenes": [
+            "Exterior shot: 9e Hùng Vương sign at night",
+            "Push through the entrance, crowd visible",
+            "Close-up: drinks being poured at the bar",
+            "Wide shot: atmosphere, lighting, full room",
+            "Text overlay: 4.0 stars, 310 reviews"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ-_tD7H2NpzERkBJsCHT_kk8",
+      "placeName": "Horizon Beach Bar Phu Quoc",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-12-RkBJsCHT_kk8-0.jpg",
+        "out/media/2026-12-12-RkBJsCHT_kk8-1.jpg",
+        "out/media/2026-12-12-RkBJsCHT_kk8-2.jpg",
+        "out/media/2026-12-12-RkBJsCHT_kk8-3.jpg",
+        "out/media/2026-12-12-RkBJsCHT_kk8-4.jpg",
+        "out/media/2026-12-12-RkBJsCHT_kk8-5.jpg",
+        "out/media/2026-12-12-RkBJsCHT_kk8-6.jpg",
+        "out/media/2026-12-12-RkBJsCHT_kk8-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-12-RkBJsCHT_kk8.mp4",
+      "content": {
+        "hookArchetype": "EMOTIONAL_HIT",
+        "facebook": {
+          "caption": "This place fixes a bad travel day.\n\nHorizon Beach Bar Phu Quoc on Đường Trần Hưng Đạo. Cocktails, sea breeze, 4.6 stars. The kind of bar where you order one drink and stay for three.\n\n$15-30 a person. Worth every cent.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Sun dropping, drink in hand, feet in the sand. Horizon Beach Bar Phu Quoc delivers exactly what a beach bar should. 4.6 stars from 51 reviews. The vibe earns it.",
+          "first_comment": "#PhuQuoc #PhuQuocNightlife #PhuQuocBeachBar #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "One bad travel day. One good bar. Horizon Beach Bar Phu Quoc, 4.6 stars.\n\nTag your travel buddy.",
+          "video_caption": "Cocktails hitting. Sun going down. Horizon Beach Bar Phu Quoc earns its 4.6 stars.",
+          "hashtags": "#PhuQuocNightlife #PhuQuocBeachBar #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "Beach bar energy on Đường Trần Hưng Đạo. 4.6 stars. One drink turns into three. #PhuQuoc #PhuQuocNightlife #BeachBar"
+        },
+        "video_script": {
+          "hook": "This fixes a bad travel day.",
+          "scenes": [
+            "Wide shot: bar facing the sea at golden hour",
+            "Close-up: cocktail glass condensation dripping",
+            "Pan across crowd, low-key, relaxed energy",
+            "Bartender shaking drink, focus pull to ocean",
+            "Screen text: 4.6 stars, 51 reviews"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJTd2mCvyNpzERdeSpl6CVO3A",
+      "placeName": "Passion Pub & Sports Bar",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-12-RdeSpl6CVO3A-0.jpg",
+        "out/media/2026-12-12-RdeSpl6CVO3A-1.jpg",
+        "out/media/2026-12-12-RdeSpl6CVO3A-2.jpg",
+        "out/media/2026-12-12-RdeSpl6CVO3A-3.jpg",
+        "out/media/2026-12-12-RdeSpl6CVO3A-4.jpg",
+        "out/media/2026-12-12-RdeSpl6CVO3A-5.jpg",
+        "out/media/2026-12-12-RdeSpl6CVO3A-6.jpg",
+        "out/media/2026-12-12-RdeSpl6CVO3A-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists don't find Passion Pub & Sports Bar. It's in Cửa Lấp, away from the main strip, and that's exactly why it works. 4.8 stars. 363 reviews. Cold drinks, live sport on the screens, and a crowd that actually knows Phu Quoc. $15-30 a head and you're set for the night. Save this for your Phu Quoc trip.",
+          "video_caption": "Cold beer, big screens, real crowd. Passion Pub & Sports Bar in Cửa Lấp is where the night actually starts. 4.8 stars and 363 people agree. Tag your travel buddy.",
+          "first_comment": "#PhuQuoc #PhuQuocNightlife #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Tourists keep walking past Passion Pub & Sports Bar. 4.8 stars. 363 reviews. Cửa Lấp knows. Save this for your Phu Quoc trip.",
+          "video_caption": "Big screens. Cold drinks. 4.8 stars. Passion Pub & Sports Bar in Cửa Lấp hits different at night.",
+          "hashtags": "#PhuQuocNightlife #PhuQuocBars #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "The bar locals actually go to in Phu Quoc. 4.8 stars. No tourist trap pricing. #PhuQuoc #PhuQuocNightlife #PhuQuocTips"
+        },
+        "video_script": {
+          "hook": "Locals don't post about this bar.",
+          "scenes": [
+            "Exterior shot: Passion Pub & Sports Bar sign at night",
+            "Pan across packed crowd inside",
+            "Close-up: cold beer poured, condensation dripping",
+            "Wide shot: multiple sports screens live",
+            "Quick cut: bar menu, $$ price range visible"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJcxX3RgCNpzERDr_3FzLo3EI",
+      "placeName": "Hookah Vibes | Phu Quoc",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-12-RDr_3FzLo3EI-0.jpg",
+        "out/media/2026-12-12-RDr_3FzLo3EI-1.jpg",
+        "out/media/2026-12-12-RDr_3FzLo3EI-2.jpg",
+        "out/media/2026-12-12-RDr_3FzLo3EI-3.jpg",
+        "out/media/2026-12-12-RDr_3FzLo3EI-4.jpg",
+        "out/media/2026-12-12-RDr_3FzLo3EI-5.jpg",
+        "out/media/2026-12-12-RDr_3FzLo3EI-6.jpg",
+        "out/media/2026-12-12-RDr_3FzLo3EI-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-12-RDr_3FzLo3EI.mp4",
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists walk straight past this bar. 4.9 stars, 232 reviews, and somehow still not on most itineraries. Hookah Vibes | Phu Quoc on 1 Đường Trần Hưng Đạo is what a Phu Quoc night actually looks like when you stop following the crowd. Good hookah, good drinks, good energy. Save this for your Phu Quoc trip.",
+          "video_caption": "232 people rated this bar 4.9 stars and tourists still walk past it. Hookah Vibes | Phu Quoc on 1 Đường Trần Hưng Đạo. Find out why the locals keep coming back.",
+          "first_comment": "#PhuQuoc #PhuQuocNightlife #PhuQuocBars #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Locals don't post about this bar. 4.9 stars. 232 reviews. Still off most tourist lists. Tag your travel buddy.",
+          "video_caption": "232 reviews. 4.9 stars. Tourists keep walking past Hookah Vibes | Phu Quoc. Their loss.",
+          "hashtags": "#PhuQuocNightlife #PhuQuocBars #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "4.9 stars and tourists still skip it. Hookah Vibes | Phu Quoc hits different at night. #PhuQuoc #PhuQuocNightlife #PhuQuocTips"
+        },
+        "video_script": {
+          "hook": "Locals don't post about this bar.",
+          "scenes": [
+            "Exterior shot: 1 Đường Trần Hưng Đạo at night",
+            "Pan across glowing hookah coals",
+            "Bartender pouring drinks, busy counter",
+            "Crowd of locals laughing, clinking glasses",
+            "Close-up: 4.9 stars on screen"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJG0ygU8-NpzERXtcRcF0Av7k",
+      "placeName": "Ngoc Hien Pearl Farm",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-12-RXtcRcF0Av7k-0.jpg",
+        "out/media/2026-12-12-RXtcRcF0Av7k-1.jpg",
+        "out/media/2026-12-12-RXtcRcF0Av7k-2.jpg",
+        "out/media/2026-12-12-RXtcRcF0Av7k-3.jpg",
+        "out/media/2026-12-12-RXtcRcF0Av7k-4.jpg",
+        "out/media/2026-12-12-RXtcRcF0Av7k-5.jpg",
+        "out/media/2026-12-12-RXtcRcF0Av7k-6.jpg",
+        "out/media/2026-12-12-RXtcRcF0Av7k-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "3,854 reviews. 4.2 stars. For a pearl farm on Đường Trần Hưng Đạo.\n\nPhu Quoc is one of the few places in the world where you can watch pearls get harvested, graded, and set into jewelry on the same visit. Ngọc Hiền Pearl Farm walks you through the whole process. No script. No pressure.\n\nIf you're buying pearls anywhere in Vietnam, do it here first. Save this for your Phu Quoc trip.",
+          "video_caption": "Watch a pearl come out of an oyster live at Ngọc Hiền Pearl Farm. 3,854 people reviewed this. Most of them did not come just for the jewelry. Tag your travel buddy.",
+          "first_comment": "#PhuQuoc #PhuQuocPearls #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "3,854 reviews for a pearl farm. Phu Quoc is built different.\n\nNgọc Hiền Pearl Farm, Đường Trần Hưng Đạo. Save this.",
+          "video_caption": "Live pearl harvest. Right in front of you. Ngọc Hiền Pearl Farm delivers every time.",
+          "hashtags": "#PhuQuocPearls #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "3,854 reviews for a pearl farm in Phu Quoc. Watch the harvest live at Ngọc Hiền Pearl Farm. #PhuQuoc #PhuQuocPearls #TravelTips"
+        },
+        "video_script": {
+          "hook": "3,854 reviews. Pearl farm.",
+          "scenes": [
+            "Exterior sign: Ngọc Hiền Pearl Farm",
+            "Staff pries open live oyster",
+            "Pearl pulled out in close-up",
+            "Rows of finished pearl jewelry",
+            "Visitor holding necklace to camera"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJD6wtS1eMpzER4kblLDZp36s",
+      "placeName": "Long Beach Pearl",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-12-R4kblLDZp36s-0.jpg",
+        "out/media/2026-12-12-R4kblLDZp36s-1.jpg",
+        "out/media/2026-12-12-R4kblLDZp36s-2.jpg",
+        "out/media/2026-12-12-R4kblLDZp36s-3.jpg",
+        "out/media/2026-12-12-R4kblLDZp36s-4.jpg",
+        "out/media/2026-12-12-R4kblLDZp36s-5.jpg",
+        "out/media/2026-12-12-R4kblLDZp36s-6.jpg",
+        "out/media/2026-12-12-R4kblLDZp36s-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-12-R4kblLDZp36s.mp4",
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists walk straight past this shop on Đường Trần Hưng Đạo. Big mistake.\n\nLong Beach Pearl deals in real Phu Quoc pearl jewelry. 4.5 stars across 525 reviews. That's not luck.\n\nPhu Quoc pearl farms are some of the best in Southeast Asia, and this is where you buy without the resort markup. Rings, necklaces, earrings, all in one spot.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "525 people rated this pearl shop 4.5 stars and most tourists still walk past it. Long Beach Pearl on Đường Trần Hưng Đạo. Skip the resort gift shop. Come here instead.",
+          "first_comment": "#PhuQuoc #PhuQuocShopping #PhuQuocPearls #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Tourists skip Long Beach Pearl. Locals don't.\n\n4.5★ from 525 reviews on Đường Trần Hưng Đạo. Real Phu Quoc pearls, no resort markup.\n\nTag your travel buddy.",
+          "video_caption": "525 reviews. 4.5 stars. And still empty when tourists walk by. Long Beach Pearl is the move.",
+          "hashtags": "#PhuQuocPearls #PhuQuocShopping #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "Tourists keep walking past this. 4.5★ pearl shop on Đường Trần Hưng Đạo. Don't skip it. #PhuQuoc #PhuQuocPearls #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "Tourists keep walking past this.",
+          "scenes": [
+            "Exterior shot of Long Beach Pearl storefront",
+            "Close-up: pearl necklaces laid on velvet",
+            "Hands picking up and inspecting a pearl ring",
+            "Wide shot: full display cases, earrings and bracelets",
+            "Show Google rating: 4.5★, 525 reviews on screen"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJVVVVVXQgCDER_KXFZ6RZQ8Q",
+      "placeName": "Phu Quoc Bee Farm",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-12-R_KXFZ6RZQ8Q-0.jpg",
+        "out/media/2026-12-12-R_KXFZ6RZQ8Q-1.jpg",
+        "out/media/2026-12-12-R_KXFZ6RZQ8Q-2.jpg",
+        "out/media/2026-12-12-R_KXFZ6RZQ8Q-3.jpg",
+        "out/media/2026-12-12-R_KXFZ6RZQ8Q-4.jpg",
+        "out/media/2026-12-12-R_KXFZ6RZQ8Q-5.jpg",
+        "out/media/2026-12-12-R_KXFZ6RZQ8Q-6.jpg",
+        "out/media/2026-12-12-R_KXFZ6RZQ8Q-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.8 stars. 841 reviews. And most tourists drive straight past it.\n\nPhu Quoc Bee Farm is one of those stops that earns every single star. Watch bees work up close, taste honey straight from the comb, and slow down in a way the beach bars won't let you.\n\nKids love it. Adults need it. Add it to your Phu Quoc itinerary now.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Honey tasting, live hives, 841 five-star fans, Phu Quoc Bee Farm delivers something the beach crowd keeps missing. Worth every minute of the detour.",
+          "first_comment": "#PhuQuoc #PhuQuocFarm #ThingsToDoPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+        },
+        "instagram": {
+          "caption": "4.8 stars. 841 reviews. Most tourists skip it anyway.\n\nPhu Quoc Bee Farm. Go. Save this for your Phu Quoc trip.",
+          "video_caption": "Live hives. Honey off the comb. 841 people rated this 4.8. Don't be the one who skips it.",
+          "hashtags": "#PhuQuocFarm #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocIsland"
+        },
+        "tiktok": {
+          "caption": "841 reviews, 4.8 stars, and the tourists keep walking past. Phu Quoc Bee Farm is the real deal. #PhuQuoc #PhuQuocTips #VietnamTravel #TravelReels"
+        },
+        "video_script": {
+          "hook": "4.8★. 841 reviews. Overlooked.",
+          "scenes": [
+            "Aerial shot: farm entrance, lush greenery",
+            "Close-up: bees moving across honeycomb",
+            "Hand lifts frame dripping fresh honey",
+            "Visitor tastes honey, genuine reaction",
+            "Wide shot: calm farm, no crowds"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ0cqxY2ySpzERo9J49pxmTgY",
+      "placeName": "Pullman Phu Quoc Beach Resort",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-12-Ro9J49pxmTgY-0.jpg",
+        "out/media/2026-12-12-Ro9J49pxmTgY-1.jpg",
+        "out/media/2026-12-12-Ro9J49pxmTgY-2.jpg",
+        "out/media/2026-12-12-Ro9J49pxmTgY-3.jpg",
+        "out/media/2026-12-12-Ro9J49pxmTgY-4.jpg",
+        "out/media/2026-12-12-Ro9J49pxmTgY-5.jpg",
+        "out/media/2026-12-12-Ro9J49pxmTgY-6.jpg",
+        "out/media/2026-12-12-Ro9J49pxmTgY-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-12-Ro9J49pxmTgY.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "7,130 reviews. 4.8 stars. Pullman Phu Quoc Beach Resort keeps earning both.\n\nPrivate beach. Outdoor pool. A spa. Three bars. Dining that doesn't make you leave the property all day.\n\nThis is the resort you book when you want zero decisions after check-in.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "4.8 stars across 7,130 reviews at Pullman Phu Quoc Beach Resort. Watch what that actually looks like: private beach access, three bars, a full spa, and a pool that earns its own camera roll folder.",
+          "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips #VietnamTravel #LuxuryTravel"
+        },
+        "instagram": {
+          "caption": "7,130 reviews. 4.8 stars. Pullman Phu Quoc Beach Resort just makes sense.\n\nPrivate beach. Spa. 3 bars. Save this.",
+          "video_caption": "Private beach, spa, 3 bars. 7,130 people rated this 4.8 stars. Pullman Phu Quoc Beach Resort. Watch why.",
+          "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocBeaches #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+        },
+        "tiktok": {
+          "caption": "7,130 reviews. 4.8 stars. Private beach + 3 bars. Pullman Phu Quoc delivers. #PhuQuoc #PhuQuocResort #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "7,130 reviews. 4.8 stars.",
+          "scenes": [
+            "Aerial pull back over private beach",
+            "Pool water surface, sun reflection",
+            "Bartender pours drink at beach bar",
+            "Spa room door opens, candles lit",
+            "Guest walks shoreline at golden hour"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    }
+  ]
+}
