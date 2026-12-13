@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you needed a break from beach food and walked into Sugar Fusion Bakery on Đường Trần Hưng Đạo.\n\n4.7 stars. 292 reviews. Pastries that have zero right to exist this good in Phu Quoc.\n\nSit down, order something, and suddenly the whole afternoon slows down. That's the move.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Fresh pastries coming out of the case at Sugar Fusion Bakery. 4.7 stars and 292 reviews later, this is the mid-trip reset you didn't plan for. Đường Trần Hưng Đạo, Phu Quoc.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #PhuQuocFood #ThingsToDoPhuQuoc #VisitVietnam #VietnamTravel #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: stumbled into Sugar Fusion Bakery and forgot about the beach for an hour.\n\n4.7★, 292 reviews. Worth the detour.\n\nTag your travel buddy.",
+    "video_caption": "Pastry counter. 4.7 stars. The afternoon break Phu Quoc didn't warn you about. Sugar Fusion Bakery on Đường Trần Hưng Đạo.",
+    "hashtags": "#PhuQuocFood #PhuQuocCafe #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocBakery"
+  },
+  "tiktok": {
+    "caption": "Walked in for one pastry. Stayed an hour. Sugar Fusion Bakery hits different. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "Walked in for coffee. Stayed an hour.",
+    "scenes": [
+      "Pan across full pastry display case",
+      "Hand picks up flaky pastry, close-up",
+      "Coffee poured, steam rising on table",
+      "Wide shot: calm interior, soft light",
+      "Screen text: 4.7★ 292 reviews, Đường Trần Hưng Đạo"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

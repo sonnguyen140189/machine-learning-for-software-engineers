@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "Sometimes you just need a proper croissant and real coffee. Maison Kayser Phu Quoc delivers both. French bakery quality on a tropical island. 4.5 stars, 299 reviews, and a seat that makes you forget your itinerary. Budget around $15-30 per person. Worth every dong. Save this for your Phu Quoc trip.",
+    "video_caption": "Flaky croissant. Strong coffee. Zero tourists rushing you. Maison Kayser Phu Quoc is the slow morning reset you didn't book but absolutely needed. 4.5 stars. 299 reviews. Go early.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #PhuQuocFood #ThingsToDoPhuQuoc #VisitVietnam #VietnamTravel #TravelTips"
+  },
+  "instagram": {
+    "caption": "Phu Quoc that doesn't feel touristy. Maison Kayser: real French bakery, 4.5 stars, actual good coffee. Save this for slow mornings.",
+    "video_caption": "Fresh croissant, strong coffee, no rush. Maison Kayser Phu Quoc hits different on a slow morning.",
+    "hashtags": "#PhuQuocFood #PhuQuocCafe #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocBakery #VisitVietnam"
+  },
+  "tiktok": {
+    "caption": "French bakery in Phu Quoc and it actually slaps. 4.5 stars, real croissants. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "Phu Quoc that fixes burnout.",
+    "scenes": [
+      "Close-up: golden croissant flakes falling",
+      "Barista pulls espresso shot slow",
+      "Wide shot: airy bakery interior, few guests",
+      "Hands wrap around warm coffee cup",
+      "Pan across pastry display case"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

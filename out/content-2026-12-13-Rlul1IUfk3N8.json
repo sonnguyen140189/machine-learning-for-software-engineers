@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes the 3pm slump.\n\nBapaki Tea, Bakery on 28 Hùng Vương is where you slow down. Fresh bakes, proper tea, and a vibe that makes you forget your itinerary exists. 4.6 stars across 159 reviews. The locals clearly know.\n\nBudget around $15-30 per person. Worth every dong.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Fresh bread out of the oven, tea poured slow, zero rush. Bapaki Tea, Bakery on Hùng Vương hits different when you need a break from beach-hopping. 4.6 stars. 159 people agree. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #PhuQuocFood #ThingsToDoPhuQuoc #VisitVietnam #VietnamTravel #TravelTips"
+  },
+  "instagram": {
+    "caption": "Phu Quoc that doesn't feel touristy. Bapaki Tea, Bakery. 4.6 stars. Fresh bakes. Zero rush.\n\nSave this for your trip.",
+    "video_caption": "Slow morning. Hot tea. Pastries still warm. Bapaki Tea, Bakery is the reset your trip needs.",
+    "hashtags": "#PhuQuocFood #PhuQuocCafe #PhuQuocTips #PhuQuocBakery #VietnamTravel #TravelTips #TravelReels #FoodInVietnam"
+  },
+  "tiktok": {
+    "caption": "The bakery on Hùng Vương that actually slows you down. 4.6 stars, 159 reviews. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "Phu Quoc that fixes burnout.",
+    "scenes": [
+      "Exterior shot: 28 Hùng Vương storefront",
+      "Pastries pulled fresh from oven",
+      "Tea poured into ceramic cup, steam rising",
+      "Close-up: flaky layers, golden crust",
+      "Guest sitting back, no phone, just eating"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
