@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJj3KLVmuNpzERRcxS6PIioiI",
+    "ChIJh-NscYeMpzER9zBF1Ddrbo0",
+    "ChIJlehMyBUfCDERDSqZ_aeChQA",
+    "ChIJY6klvwiLpzERbXSkUvWfTOs",
+    "ChIJbUZGsQEfCDERXgX4I2SUCsI",
+    "ChIJn_OoioaMpzER6LmKuuTHasY",
+    "ChIJtUtPLACTpzERCt9IhppxL9Y",
+    "ChIJTdwiKNmVpzER1knXm_zr2zA",
+    "ChIJZczOcTKNpzERDrdWOGSuTvA",
+    "ChIJH7qQ4niLpzERauDuEKEMXVk",
+    "ChIJpW9hndiNpzERaocRFppy0S4",
+    "ChIJBWE7axyNpzER5e0d8AjEDJA",
     "ChIJjVDpHgiHCjERTaQVRRrVJ9Y",
     "ChIJTZ1zwWGTpzERcwjyUgDVOt0",
     "ChIJaZw-NgCXpzERKfWFL1KzRvE",
@@ -187,21 +199,189 @@
     "ChIJjXUjGRmNpzERbpTPg0YpR3g",
     "ChIJY5fODACNpzER4vgSD0OdNQA",
     "ChIJx3f8BWaNpzER6bgZfY6yD40",
-    "ChIJ32GFdwCTpzERteT1MI_syso",
-    "ChIJM17n40yNpzERMNx__IDN-GE",
-    "ChIJtZzCV-CNpzERLAx0sVMFldE",
-    "ChIJcQI2WEyNpzERiZfbiTwGiHU",
-    "ChIJq1-ngBCNpzERhxOf6mQ83Pc",
-    "ChIJW-GcxKSNpzERmzxVnocLcZ4",
-    "ChIJKZFCSpiLpzERK3qFs9JUOEw",
-    "ChIJ__LhlleNpzERUNpLa21UYA0",
-    "ChIJT872cgCNpzERCPd_FUugc_E",
-    "ChIJsY399WOMpzER7lV4UDy_2w0",
-    "ChIJ4S3p-tSNpzERDYsRxEN2Jmo",
-    "ChIJx4kkhiiNpzERH47LIVsqJps",
-    "ChIJ0d82exqLpzERoNkx8uHzmAM"
+    "ChIJ32GFdwCTpzERteT1MI_syso"
   ],
   "history": [
+    {
+      "date": "2026-12-14",
+      "placeId": "ChIJj3KLVmuNpzERRcxS6PIioiI",
+      "placeName": "RASOI INDIAN PURE VEGETARIAN RESTAURANT",
+      "results": {
+        "facebookVideo": {
+          "id": "2721915568278231"
+        },
+        "instagramReel": {
+          "id": "18204617674388998"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "placeId": "ChIJh-NscYeMpzER9zBF1Ddrbo0",
+      "placeName": "Khánh Ly Vegetarian Restaurant",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137642707313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17991198876095433"
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "placeId": "ChIJlehMyBUfCDERDSqZ_aeChQA",
+      "placeName": "Lam Vegan - Tiệm Chay Lam",
+      "results": {
+        "facebookVideo": {
+          "id": "1207812615093177"
+        },
+        "instagramReel": {
+          "id": "18087943172715147"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "placeId": "ChIJY6klvwiLpzERbXSkUvWfTOs",
+      "placeName": "Bếp Chay Nhà An | VEGETARIAN BISTRO",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137641741313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18013040252785762"
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "placeId": "ChIJbUZGsQEfCDERXgX4I2SUCsI",
+      "placeName": "Grand World Phu Quoc",
+      "results": {
+        "facebookVideo": {
+          "id": "1689286722633132"
+        },
+        "instagramReel": {
+          "id": "17961613179339712"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "placeId": "ChIJn_OoioaMpzER6LmKuuTHasY",
+      "placeName": "Dinh Cậu",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137640577313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18121822877010709"
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "placeId": "ChIJtUtPLACTpzERCt9IhppxL9Y",
+      "placeName": "Kaira Cake Home",
+      "results": {
+        "facebookVideo": {
+          "id": "1167567959189471"
+        },
+        "instagramReel": {
+          "id": "18132849856879975"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "placeId": "ChIJTdwiKNmVpzER1knXm_zr2zA",
+      "placeName": "Cafe Juliet & Pastries",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137639275313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17983968456130740"
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "placeId": "ChIJZczOcTKNpzERDrdWOGSuTvA",
+      "placeName": "Bơ restaurant & coffee",
+      "results": {
+        "facebookVideo": {
+          "id": "2131283810838475"
+        },
+        "instagramReel": {
+          "id": "18064639415578374"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "placeId": "ChIJH7qQ4niLpzERauDuEKEMXVk",
+      "placeName": "HD cafe",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137638123313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18184560064442878"
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "placeId": "ChIJpW9hndiNpzERaocRFppy0S4",
+      "placeName": "MR. VIET COFFEE OUTLET IN PHU QUOC",
+      "results": {
+        "facebookVideo": {
+          "id": "1903707477570528"
+        },
+        "instagramReel": {
+          "id": "18119964734026269"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "placeId": "ChIJBWE7axyNpzER5e0d8AjEDJA",
+      "placeName": "AROMA Cafe Bistro Bar Phu Quoc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137636851313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18222765358362577"
+        }
+      }
+    },
     {
       "date": "2026-12-13",
       "placeId": "ChIJjVDpHgiHCjERTaQVRRrVJ9Y",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "id": "17919438960497681"
-        }
-      }
-    },
-    {
-      "date": "2026-11-27",
-      "placeId": "ChIJM17n40yNpzERMNx__IDN-GE",
-      "placeName": "Spa Massage Salon Quỳnh Anh (전신 마사지, 풋 마사지)",
-      "results": {
-        "facebookVideo": {
-          "id": "2269461490656452"
-        },
-        "instagramReel": {
-          "id": "18155769622545383"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-27",
-      "placeId": "ChIJtZzCV-CNpzERLAx0sVMFldE",
-      "placeName": "제니스스파 & 네일 ZENITH SPA & NAIL",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122135345283313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18140937337631450"
-        }
-      }
-    },
-    {
-      "date": "2026-11-27",
-      "placeId": "ChIJcQI2WEyNpzERiZfbiTwGiHU",
-      "placeName": "Hello Spa - Massage & Nail",
-      "results": {
-        "facebookVideo": {
-          "id": "1158507380021745"
-        },
-        "instagramReel": {
-          "id": "17916795108590396"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-27",
-      "placeId": "ChIJq1-ngBCNpzERhxOf6mQ83Pc",
-      "placeName": "오션스파 Ocean spa",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122135343405313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18192124477373511"
-        }
-      }
-    },
-    {
-      "date": "2026-11-26",
-      "placeId": "ChIJW-GcxKSNpzERmzxVnocLcZ4",
-      "placeName": "Buddy Ice Cream & Cafe",
-      "results": {
-        "facebookVideo": {
-          "id": "2306021833644808"
-        },
-        "instagramReel": {
-          "id": "18109658594287591"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-26",
-      "placeId": "ChIJKZFCSpiLpzERK3qFs9JUOEw",
-      "placeName": "Cà Phê Bàng",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122135202081313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18059831495805724"
-        }
-      }
-    },
-    {
-      "date": "2026-11-26",
-      "placeId": "ChIJ__LhlleNpzERUNpLa21UYA0",
-      "placeName": "Island Phu Quoc",
-      "results": {
-        "facebookVideo": {
-          "id": "1749439136545739"
-        },
-        "instagramReel": {
-          "id": "18118522019024417"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-26",
-      "placeId": "ChIJT872cgCNpzERCPd_FUugc_E",
-      "placeName": "June Coffee (Phú Quốc)",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122135200971313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18129281729513597"
-        }
-      }
-    },
-    {
-      "date": "2026-11-26",
-      "placeId": "ChIJsY399WOMpzER7lV4UDy_2w0",
-      "placeName": "Chuồn Chuồn Bistro & Bar",
-      "results": {
-        "facebookVideo": {
-          "id": "1187348107135765"
-        },
-        "instagramReel": {
-          "id": "18082999463595210"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-26",
-      "placeId": "ChIJ4S3p-tSNpzERDYsRxEN2Jmo",
-      "placeName": "58 CAFÉ",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122135199783313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18039351287856360"
-        }
-      }
-    },
-    {
-      "date": "2026-11-26",
-      "placeId": "ChIJx4kkhiiNpzERH47LIVsqJps",
-      "placeName": "Zyzu Kafé",
-      "results": {
-        "facebookVideo": {
-          "id": "1466219491537357"
-        },
-        "instagramReel": {
-          "id": "18102773825539382"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-26",
-      "placeId": "ChIJ0d82exqLpzERoNkx8uHzmAM",
-      "placeName": "Ola coffee shop",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122135198757313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18101384213663571"
         }
       }
     }
