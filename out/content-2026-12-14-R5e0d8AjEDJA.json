@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists keep walking past this café. 4.9 stars. 579 reviews. Sitting inside a hostel on 30/4 Street that most visitors never turn down. AROMA Cafe Bistro Bar Phú Quốc does coffee, food, and cocktails without the beach-club markup. This is where you actually sit down and exhale. Save this for your Phu Quoc trip.",
+    "video_caption": "Coffee poured. Seat grabbed. No crowds. AROMA Cafe Bistro Bar Phú Quốc is rated 4.9 by 579 people and most tourists walk straight past it. Your move.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #ThingsToDoPhuQuoc #VisitVietnam #VietnamTravel #PhuQuocTips #CafeVietnam"
+  },
+  "instagram": {
+    "caption": "Tourists keep walking past this. 4.9 stars. 579 reviews. AROMA Cafe Bistro Bar Phú Quốc. Tag your travel buddy.",
+    "video_caption": "4.9 stars inside a hostel. AROMA Cafe Bistro Bar Phú Quốc hits different when no one told you about it.",
+    "hashtags": "#PhuQuocCafe #PhuQuocTips #PhuQuocFood #VietnamTravel #TravelTips #TravelReels #CafeVietnam #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "4.9 stars and tourists walk straight past it. AROMA Cafe Bistro Bar Phú Quốc. #PhuQuoc #PhuQuocTips #VietnamTravel #CafeVietnam"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this café.",
+    "scenes": [
+      "Street-level shot: 30/4 Street, busy foot traffic passing",
+      "Pan into hostel entrance, café revealed inside",
+      "Close-up: coffee being poured, steam rising",
+      "Wide shot: cozy seating, almost empty mid-morning",
+      "Screen text: 4.9★ 579 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

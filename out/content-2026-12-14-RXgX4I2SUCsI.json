@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "15,333 reviews. 4.5 stars. Grand World Phu Quoc delivers every single time.\n\nThis isn't just a resort strip. It's a full entertainment city inside Bãi Dài, Phú Quốc. Night markets, gondola canals, light shows, food streets. You could spend two full evenings here and still miss things.\n\nFirst-timers: show up after 6pm. The whole place transforms.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Gondola canals, light shows, and a food street that runs until midnight. Grand World Phu Quoc hits different after dark. 4.5 stars across 15,333 reviews. See why.",
+    "first_comment": "#PhuQuoc #GrandWorldPhuQuoc #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocNightlife #VietnamTravel #TravelTips"
+  },
+  "instagram": {
+    "caption": "15,333 reviews. 4.5 stars. Grand World Phu Quoc is not a fluke.\n\nShow up after 6pm. Tag your travel buddy.",
+    "video_caption": "Canals lit up. Night market packed. This is Grand World Phu Quoc after dark.",
+    "hashtags": "#PhuQuoc #GrandWorldPhuQuoc #PhuQuocNightlife #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #ThingsToDoPhuQuoc #VisitVietnam"
+  },
+  "tiktok": {
+    "caption": "15,333 people rated this 4.5 stars. Grand World Phu Quoc after dark is unreal. #PhuQuoc #GrandWorldPhuQuoc #VietnamTravel #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "15,333 reviews. 4.5 stars.",
+    "scenes": [
+      "Aerial shot of Grand World at night",
+      "Gondola gliding through lit canals",
+      "Crowd moving through food street",
+      "Close-up of light show reflection on water",
+      "Vendor handing over street food"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes burnout.\n\nDinh Cậu sits at the edge of Phu Quoc's harbor. A small shrine to the sea goddess, a blue-and-white striped lighthouse, fishing boats drifting past at golden hour.\n\nNo entrance fee. No crowds at sunrise. 4.5 stars from 3,999 people who felt something here.\n\nSome spots just slow you down.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Sunrise at Dinh Cậu. Incense smoke, harbor light, fishing boats heading out. This is 6am Phu Quoc and it costs nothing.",
+    "first_comment": "#PhuQuoc #PhuQuocTemple #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "This place fixes burnout.\n\nDinh Cậu. Sea goddess shrine. Lighthouse. Harbor views at golden hour. Free entry. 4.5★, 3,999 reviews.\n\nTag your travel buddy.",
+    "video_caption": "Incense, harbor light, fishing boats at dawn. Dinh Cậu costs nothing and hits differently at sunrise.",
+    "hashtags": "#PhuQuocTemple #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Free entry. 4.5 stars. Fishing boats at golden hour. Dinh Cậu just hits different. #PhuQuoc #PhuQuocTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "This place fixes burnout.",
+    "scenes": [
+      "Wide shot: lighthouse at sunrise",
+      "Close-up: incense smoke curling upward",
+      "Pan across fishing boats leaving harbor",
+      "Slow zoom: shrine shrine altar details",
+      "Pull back: lone visitor, harbor behind"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

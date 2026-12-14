@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.5 stars. 331 reviews. HD cafe is not flying under the radar anymore.\n\nLocated at 163 8, Khu 1, Phú Quốc, this café keeps pulling locals and visitors back. The ratings don't lie, and 331 people took the time to leave a review. That's not luck.\n\nPrice range sits at $15-30 per person. Worth every dong.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Walk into HD cafe and you'll see exactly why 331 people rated it 4.5 stars. Order up, find a seat, and let the place do the rest. Khu 1, Phú Quốc.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #PhuQuocTips #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "331 reviews. 4.5 stars. HD cafe earns it every day.\n\nKhu 1, Phú Quốc. $15-30/person.\n\nTag your travel buddy.",
+    "video_caption": "331 people rated this café 4.5 stars. Walk in and find out why. HD cafe, Khu 1, Phú Quốc.",
+    "hashtags": "#PhuQuocCafe #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #CafeVibes"
+  },
+  "tiktok": {
+    "caption": "331 reviews and 4.5 stars at HD cafe in Phú Quốc. This one's legit. #PhuQuoc #PhuQuocCafe #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "331 reviews. 4.5 stars.",
+    "scenes": [
+      "Exterior shot of HD cafe sign",
+      "Pan across drinks being prepared",
+      "Close-up of coffee cup on table",
+      "Wide shot of café interior, customers seated",
+      "Screen shows 4.5-star rating on phone"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

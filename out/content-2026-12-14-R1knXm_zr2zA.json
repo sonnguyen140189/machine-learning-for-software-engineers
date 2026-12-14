@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 288 reviews. At a pastry café inside Sunset Town. Cafe Juliet & Pastries is doing something right. Fresh pastries, proper coffee, and a Venice-inspired setting at Phú Quốc's most photogenic district. All in at $15-30 per person. Save this for your Phu Quoc trip.",
+    "video_caption": "Pastries coming out of the case at Cafe Juliet & Pastries, Sunset Town. 4.9 stars from 288 people. Watch why the line forms before the chairs fill up.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #SunsetTownPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 288 reviews. Inside Sunset Town, Phú Quốc. Cafe Juliet & Pastries hits different. Tag your travel buddy.",
+    "video_caption": "Croissants, coffee, cobblestones. Cafe Juliet & Pastries in Sunset Town earns that 4.9 every single day.",
+    "hashtags": "#PhuQuocCafe #SunsetTownPhuQuoc #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocFood"
+  },
+  "tiktok": {
+    "caption": "4.9 stars at this pastry café in Sunset Town, Phú Quốc. Worth every minute of the walk. #PhuQuoc #PhuQuocCafe #SunsetTown #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4.9 STARS. 288 REVIEWS.",
+    "scenes": [
+      "Exterior shot: Venice canal, Sunset Town",
+      "Pastry case: croissants, tarts, close-up",
+      "Barista pulls espresso shot",
+      "Coffee and pastry on marble table",
+      "Guest reacts to first bite"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

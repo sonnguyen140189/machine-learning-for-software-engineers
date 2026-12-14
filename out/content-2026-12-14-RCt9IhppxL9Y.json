@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 104 reviews. At a cake shop in Phu Quoc.\n\nKaira Cake Home is not what you expect when you're wandering Mango Village. Fresh cakes, real portions, the kind of place locals keep going back to. Price sits at $15-30 a person. Reasonable for the quality coming out of this kitchen.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the cake selection at Kaira Cake Home before you decide what to order. 104 reviews at 4.8 stars. This spot in Mango Village earns every one of them.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocCafe #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.8 stars. 104 reviews. A cake shop in Phu Quoc.\n\nKaira Cake Home hits different. $15-30 a person. Save this.",
+    "video_caption": "Cake this good at $15-30 a head? Kaira Cake Home in Mango Village. 4.8 stars. No debate.",
+    "hashtags": "#PhuQuocFood #PhuQuocCafe #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "4.8 stars at a cake shop in Phu Quoc. Kaira Cake Home is real. #PhuQuoc #PhuQuocFood #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "4.8 stars. 104 reviews.",
+    "scenes": [
+      "Pan across full cake display case",
+      "Close-up: fork cuts into layered cake",
+      "Shot of cozy seating inside Mango Village",
+      "Price tag or menu price on screen",
+      "Satisfied reaction, first bite"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
