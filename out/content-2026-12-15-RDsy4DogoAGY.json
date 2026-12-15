@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you wandered down Đường Nguyễn Du and smelled smoke before you saw the sign.\n\nSong Gia Food Phu Quoc. BBQ, 4.8 stars, $15-30 a head. Coals at the table, meat off the grill, cold beer.\n\nNot the seafront strip. Not the tourist drag. Just locals who know what good barbecue costs.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Charcoal hits first. Then the smell. Then you see the grill at every table at Song Gia Food Phu Quoc. $15-30 a person. 4.8 stars. This one earns it.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Walked past the tourist strip. Found Song Gia Food Phu Quoc instead.\n\n4.8 stars. BBQ at the table. $15-30 a head. Tag your travel buddy.",
+    "video_caption": "Smoke, coals, cold beer. Song Gia Food Phu Quoc doing BBQ right for under $30.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #BBQNight"
+  },
+  "tiktok": {
+    "caption": "Took a wrong turn. Ended up at the best BBQ in Phu Quoc. #PhuQuoc #PhuQuocFood #VietnamTravel #BBQ"
+  },
+  "video_script": {
+    "hook": "Took a wrong turn. Found this.",
+    "scenes": [
+      "Exterior sign: Song Gia Food Phu Quoc",
+      "Charcoal grill lit at table",
+      "Raw meat platter lands on table",
+      "Close-up: meat sizzling on grill",
+      "Cold beer poured, steam rising",
+      "Bill arrives, under $30"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

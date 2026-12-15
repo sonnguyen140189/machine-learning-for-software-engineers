@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "SHOCK_PRICE",
+  "facebook": {
+    "caption": "Under $30 for two people. At a 5.0-star restaurant in Phu Quoc.\n\nFood Garden Phú Quốc on Đường Trần Hưng Đạo is pulling a perfect rating across 116 reviews, and your bill still lands in the $15-30 range per person. That combo does not happen often.\n\nFresh plates, real food, zero resort markup. Save this for your Phu Quoc trip.",
+    "video_caption": "116 reviews. Every single one a 5-star. Watch what lands on the table at Food Garden Phú Quốc, and then check the price tag at the end. Worth every đồng.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "$15-30 a head. 5.0 stars. 116 reviews. Food Garden Phú Quốc is the move.\n\nTag your travel buddy.",
+    "video_caption": "Perfect 5.0 rating, $15-30 a person. Food Garden Phú Quốc delivers every single time.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "5.0 stars. 116 reviews. Under $30/person 👀 Food Garden Phú Quốc hits different. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "$30 for two. 5.0 stars. Phu Quoc.",
+    "scenes": [
+      "Exterior shot: 126 Đường Trần Hưng Đạo sign",
+      "Dishes arriving on the table, steam rising",
+      "Close-up: fork hits the plate, full portion",
+      "Phone screen: 5.0 rating, 116 reviews",
+      "Bill arrives, camera lingers on total"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

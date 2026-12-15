@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.4 stars. 283 reviews. And Tahiti Resort Phú Quốc keeps showing up on the list.\n\nRight on Đường Trần Hưng Đạo, one of Phu Quoc's main strips. Easy access to beaches, night markets, and the rest of the island.\n\n283 people left a review. That's not luck. That's consistency.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Pulling up to Tahiti Resort Phú Quốc. 4.4 stars across 283 reviews. See why it keeps making the cut on Đường Trần Hưng Đạo. Full walkthrough in the video.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.4★ across 283 reviews. Tahiti Resort Phú Quốc earns it.\n\nĐường Trần Hưng Đạo. Central. Consistent. Save this.",
+    "video_caption": "283 reviews don't lie. Walk through Tahiti Resort Phú Quốc and see what keeps pulling people back.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocVietnam"
+  },
+  "tiktok": {
+    "caption": "4.4★ and 283 reviews. Tahiti Resort Phú Quốc is on the list for a reason. #PhuQuoc #PhuQuocHotel #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4.4★. 283 reviews.",
+    "scenes": [
+      "Exterior shot, resort entrance sign",
+      "Pan across lobby or main walkway",
+      "Show room interior, clean wide angle",
+      "Cut to pool or outdoor area",
+      "Close on street location, Đường Trần Hưng Đạo"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
