@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 506 reviews. On the main strip in Phu Quoc.\n\nPATTHU SPA PHÚ QUỐC on Đường Trần Hưng Đạo offers body massage, foot massage, and a traditional Gội Đầu Dưỡng Sinh scalp treatment that regulars keep coming back for.\n\nThis rating doesn't lie. Book it before your beach day, not after.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Feet wrecked from walking Phú Quốc all day? Watch this. PATTHU SPA PHÚ QUỐC, 4.9 stars from 506 people. Foot massage, body massage, scalp treatment. Đường Trần Hưng Đạo. Go.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 506 reviews. PATTHU SPA PHÚ QUỐC.\n\nFoot massage, body massage, Gội Đầu Dưỡng Sinh. Đường Trần Hưng Đạo.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "506 people rated this spa 4.9 stars. PATTHU SPA PHÚ QUỐC delivers. Tag your travel buddy.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SpaDay"
+  },
+  "tiktok": {
+    "caption": "4.9 stars. 506 reviews. PATTHU SPA PHÚ QUỐC is not a fluke. Book it. #PhuQuoc #PhuQuocSpa #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.9 stars. 506 reviews.",
+    "scenes": [
+      "Exterior shot: 114 Đường Trần Hưng Đạo sign",
+      "Close-up: Google review screen, 4.9 stars",
+      "Hands receiving foot massage on lit table",
+      "Scalp treatment: Gội Đầu Dưỡng Sinh in progress",
+      "Wide shot: calm, clean interior"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

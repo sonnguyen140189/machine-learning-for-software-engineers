@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you're sore from a full day at the beach and someone sends you to HaVi Spa & Massage Therapy Phu Quoc.\n\n4.8 stars across 676 reviews. That's not luck, that's consistency.\n\nLocated in Cửa Lấp, away from the main tourist drag. Which means no crowds, no rush, just actual recovery.\n\nBook ahead. Word is getting out.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Hands working out every knot from your beach day. This is HaVi Spa & Massage Therapy Phu Quoc, 4.8 stars, 676 reviews, and zero attitude. Cửa Lấp locals already know. Now you do too.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #PhuQuocTips #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: post-beach muscles, 4.8-star fix.\n\nHaVi Spa & Massage Therapy Phu Quoc. 676 reviews don't lie.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "676 reviews at 4.8 stars. HaVi Spa & Massage Therapy Phu Quoc earns every one. Watch.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SpaDay"
+  },
+  "tiktok": {
+    "caption": "POV: found the 4.8-star spa tourists walk past in Cửa Lấp. 676 reviews later. #PhuQuoc #PhuQuocSpa #PhuQuocTips #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "POV: best massage in Phu Quoc",
+    "scenes": [
+      "Exterior shot: HaVi Spa sign, Cửa Lấp street",
+      "Therapist hands pressing warm oil into back",
+      "Close-up: relaxed face, eyes closed",
+      "Phone screen showing 4.8★, 676 reviews",
+      "Guest walking out, visibly lighter"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

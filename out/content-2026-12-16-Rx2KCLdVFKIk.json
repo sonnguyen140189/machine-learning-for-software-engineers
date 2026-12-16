@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "5,907 reviews. 4.7 stars. And it sits right on the beach at Ong Lang, away from the main resort strip.\n\nMövenpick Resort Waverly Phú Quốc delivers: beachfront rooms, two restaurants, a full spa, and an outdoor pool that actually has space in it.\n\nOng Lang is quieter than Long Beach. That's the whole point.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Pool to beach in 30 seconds flat. Mövenpick Resort Waverly Phú Quốc sits on Ong Lang, the quieter side of the island. 4.7 stars across 5,907 reviews. The water really is that calm.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #OngLang #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "5,907 reviews. 4.7 stars. Beachfront at Ong Lang.\n\nMövenpick Resort Waverly Phú Quốc, quieter side of the island. Tag your travel buddy.",
+    "video_caption": "Pool. Beach. Spa. Repeat. Mövenpick Resort Waverly Phú Quốc on Ong Lang hits 4.7 stars for a reason.",
+    "hashtags": "#PhuQuocResort #PhuQuocBeach #OngLangBeach #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "4.7 stars. 5,907 reviews. Beachfront Ong Lang. Mövenpick Resort Waverly Phú Quốc hits different. #PhuQuoc #PhuQuocResort #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "5,907 reviews. 4.7 stars.",
+    "scenes": [
+      "Aerial pull back from pool to beach",
+      "Walk-through of chic beachfront room",
+      "Outdoor pool, wide shot, low crowd",
+      "Spa entrance, dim lighting, calm",
+      "Restaurant table set with sea view",
+      "Guest walking from pool to shoreline"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

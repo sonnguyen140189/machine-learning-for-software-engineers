@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 584 reviews. On the main strip of Trần Hưng Đạo.\n\nSpa Massage Salon Quỳnh Anh delivers full-body and foot massage on Phu Quoc's busiest road, and the rating hasn't dropped. That's the data.\n\nAfter a beach day your legs will thank you. Book ahead or walk in and check the wait.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Feet wrecked from the beach. This fixed it. Spa Massage Salon Quỳnh Anh on Trần Hưng Đạo, 4.8 stars from 584 people. Full-body or foot massage, right on the main road. No detour needed.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #PhuQuocTips #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.8 stars. 584 reviews. Spa Massage Salon Quỳnh Anh on Trần Hưng Đạo.\n\nFull-body or foot massage after a beach day. The rating holds.\n\nSave this.",
+    "video_caption": "584 people rated this 4.8. Foot massage on the main strip. Spa Massage Salon Quỳnh Anh, Phu Quoc.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "4.8 stars, 584 reviews, right on the main road. Spa Massage Salon Quỳnh Anh, Phu Quoc. #PhuQuoc #PhuQuocSpa #TravelTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4.8 stars. 584 reviews.",
+    "scenes": [
+      "Exterior shot: Trần Hưng Đạo street sign visible",
+      "Pan across spa entrance, calm lighting",
+      "Foot massage table setup, close-up",
+      "Full-body massage room, therapist at work",
+      "Rating graphic: 4.8 stars, 584 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

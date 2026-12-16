@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "1,677 reviews. Every single one gives it 5 stars.\n\nTamarind Spa on 2 Nguyễn Thái Bình isn't cheap. Price sits at $100+ per person. But when a spa holds a perfect score across nearly 1,700 guests, you don't argue with the math.\n\nBook ahead. This place fills up fast.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Walking into Tamarind Spa at 2 Nguyễn Thái Bình. 1,677 people rated it 5 stars. Here's what that actually looks like inside.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "1,677 reviews. Perfect 5.0 stars. Tamarind Spa doesn't miss.\n\n$100+ per person but that score says it all. Tag your travel buddy.",
+    "video_caption": "5.0 stars from 1,677 guests. Inside Tamarind Spa, Phu Quoc. Worth every dollar.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "1,677 reviews and not one below 5 stars. Tamarind Spa in Phu Quoc hits different. #PhuQuoc #PhuQuocSpa #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "1,677 reviews. ALL 5 stars.",
+    "scenes": [
+      "Exterior shot of 2 Nguyễn Thái Bình entrance",
+      "Slow push through spa front doors",
+      "Treatment room reveal, candles lit",
+      "Close-up: Google review score on phone screen",
+      "Guest relaxing during treatment"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

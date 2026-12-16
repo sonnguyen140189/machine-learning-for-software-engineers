@@ -1,0 +1,524 @@
+{
+  "stamp": "2026-12-16",
+  "items": [
+    {
+      "placeId": "ChIJcQI2WEyNpzERiZfbiTwGiHU",
+      "placeName": "Hello Spa - Massage & Nail",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-16-RiZfbiTwGiHU-0.jpg",
+        "out/media/2026-12-16-RiZfbiTwGiHU-1.jpg",
+        "out/media/2026-12-16-RiZfbiTwGiHU-2.jpg",
+        "out/media/2026-12-16-RiZfbiTwGiHU-3.jpg",
+        "out/media/2026-12-16-RiZfbiTwGiHU-4.jpg",
+        "out/media/2026-12-16-RiZfbiTwGiHU-5.jpg",
+        "out/media/2026-12-16-RiZfbiTwGiHU-6.jpg",
+        "out/media/2026-12-16-RiZfbiTwGiHU-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.9 stars. 145 reviews. Right next to Chợ đêm Phú Quốc.\n\nHello Spa - Massage & Nail at 05 Lê Lợi is the spot locals keep returning to after a long day of beach-hopping. Massage, nails, the works. Location is unbeatable if you're already doing the night market circuit.\n\nBook it before your feet give up on you. Save this for your Phu Quoc trip.",
+          "video_caption": "Feet wrecked from the beach? Hello Spa - Massage & Nail is steps from Chợ đêm Phú Quốc. 4.9 stars across 145 reviews. Walk in, switch off.",
+          "first_comment": "#PhuQuoc #PhuQuocSpa #PhuQuocNightMarket #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "4.9 stars. 145 reviews. Steps from Chợ đêm Phú Quốc.\n\nHello Spa - Massage & Nail at 05 Lê Lợi. Night market, then this. Save this for your Phu Quoc trip.",
+          "video_caption": "Night market done. Feet destroyed. Hello Spa - Massage & Nail is right there at 05 Lê Lợi. 4.9 stars. Easy call.",
+          "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocNightMarket #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "4.9 stars next to Chợ đêm Phú Quốc. Hello Spa did not miss. #PhuQuoc #PhuQuocSpa #PhuQuocTips #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "4.9 stars. 145 reviews.",
+          "scenes": [
+            "Exterior shot: 05 Lê Lợi sign lit up at night",
+            "Pan to Chợ đêm Phú Quốc busy street nearby",
+            "Close-up: hands receiving nail treatment",
+            "Slow pan: massage beds, low lighting",
+            "Cut to Google review screen: 4.9 stars"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJx3f8BWaNpzER6bgZfY6yD40",
+      "placeName": "Tamarind Spa",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-16-R6bgZfY6yD40-0.jpg",
+        "out/media/2026-12-16-R6bgZfY6yD40-1.jpg",
+        "out/media/2026-12-16-R6bgZfY6yD40-2.jpg",
+        "out/media/2026-12-16-R6bgZfY6yD40-3.jpg",
+        "out/media/2026-12-16-R6bgZfY6yD40-4.jpg",
+        "out/media/2026-12-16-R6bgZfY6yD40-5.jpg",
+        "out/media/2026-12-16-R6bgZfY6yD40-6.jpg",
+        "out/media/2026-12-16-R6bgZfY6yD40-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-16-R6bgZfY6yD40.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "1,677 reviews. Every single one gives it 5 stars.\n\nTamarind Spa on 2 Nguyễn Thái Bình isn't cheap. Price sits at $100+ per person. But when a spa holds a perfect score across nearly 1,700 guests, you don't argue with the math.\n\nBook ahead. This place fills up fast.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Walking into Tamarind Spa at 2 Nguyễn Thái Bình. 1,677 people rated it 5 stars. Here's what that actually looks like inside.",
+          "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "1,677 reviews. Perfect 5.0 stars. Tamarind Spa doesn't miss.\n\n$100+ per person but that score says it all. Tag your travel buddy.",
+          "video_caption": "5.0 stars from 1,677 guests. Inside Tamarind Spa, Phu Quoc. Worth every dollar.",
+          "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "1,677 reviews and not one below 5 stars. Tamarind Spa in Phu Quoc hits different. #PhuQuoc #PhuQuocSpa #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "1,677 reviews. ALL 5 stars.",
+          "scenes": [
+            "Exterior shot of 2 Nguyễn Thái Bình entrance",
+            "Slow push through spa front doors",
+            "Treatment room reveal, candles lit",
+            "Close-up: Google review score on phone screen",
+            "Guest relaxing during treatment"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJjXUjGRmNpzERbpTPg0YpR3g",
+      "placeName": "Miss Tiên Spa 1 - Body & Foot Massage Phu Quoc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-16-RbpTPg0YpR3g-0.jpg",
+        "out/media/2026-12-16-RbpTPg0YpR3g-1.jpg",
+        "out/media/2026-12-16-RbpTPg0YpR3g-2.jpg",
+        "out/media/2026-12-16-RbpTPg0YpR3g-3.jpg",
+        "out/media/2026-12-16-RbpTPg0YpR3g-4.jpg",
+        "out/media/2026-12-16-RbpTPg0YpR3g-5.jpg",
+        "out/media/2026-12-16-RbpTPg0YpR3g-6.jpg",
+        "out/media/2026-12-16-RbpTPg0YpR3g-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "554 reviews. 4.5 stars. And somehow there are still tourists who walk past Miss Tiên Spa 1 without stopping.\n\nBody massage or foot massage on Đường Bạch Đằng, right in the middle of Phú Quốc. No resort price tag. Real results, backed by real numbers.\n\nLegs tired from beach-hopping? This is the fix. Save this for your Phu Quoc trip.",
+          "video_caption": "Feet destroyed after a full day in Phu Quoc. Miss Tiên Spa 1 on Đường Bạch Đằng. 554 reviews at 4.5 stars. Walk in and thank yourself later.",
+          "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+        },
+        "instagram": {
+          "caption": "554 reviews. 4.5 stars. Miss Tiên Spa 1 keeps showing up for a reason.\nTag your travel buddy who needs this after a beach day.",
+          "video_caption": "Body tired. Beach done. Miss Tiên Spa 1 on Đường Bạch Đằng. 554 people rated this 4.5 stars. Your move.",
+          "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SpaDay"
+        },
+        "tiktok": {
+          "caption": "554 reviews and 4.5 stars at Miss Tiên Spa 1. Phu Quoc's tired legs know something you don't. #PhuQuoc #PhuQuocSpa #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "554 reviews. 4.5 stars. Walk in.",
+          "scenes": [
+            "Exterior shot: 94 Đường Bạch Đằng sign visible",
+            "Receptionist greets guest at counter",
+            "Hands begin foot massage on tired traveler",
+            "Close-up: eyes closed, full relaxation",
+            "Screen text: 4.5★ from 554 guests"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJY5fODACNpzER4vgSD0OdNQA",
+      "placeName": "LUNA SPA- Body Massage, Foot Massage, Shampoo, Gội Đầu Dưỡng Sinh)(마사지, 발 마사지, 샴푸, 按摩, 洗頭,)",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-16-R4vgSD0OdNQA-0.jpg",
+        "out/media/2026-12-16-R4vgSD0OdNQA-1.jpg",
+        "out/media/2026-12-16-R4vgSD0OdNQA-2.jpg",
+        "out/media/2026-12-16-R4vgSD0OdNQA-3.jpg",
+        "out/media/2026-12-16-R4vgSD0OdNQA-4.jpg",
+        "out/media/2026-12-16-R4vgSD0OdNQA-5.jpg",
+        "out/media/2026-12-16-R4vgSD0OdNQA-6.jpg",
+        "out/media/2026-12-16-R4vgSD0OdNQA-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-16-R4vgSD0OdNQA.mp4",
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you walked down Đường Trần Hưng Đạo and found Luna Spa. Foot massage after a full beach day. Body massage before a night out. Shampoo and scalp treatment that actually resets your whole mood. 4.8 stars across 233 reviews. That rating doesn't lie. Book a session and you'll understand why people come back every trip. Save this for your Phu Quoc trip.",
+          "video_caption": "Sinking into a foot massage at Luna Spa after hours on the beach. Watch the tension leave in real time. 4.8 stars. 233 people already knew. Now you do too.",
+          "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "POV: you found Luna Spa on Đường Trần Hưng Đạo. 4.8 stars. 233 reviews. Foot massage, body massage, scalp treatment. Save this.",
+          "video_caption": "Beach legs. Sand everywhere. Then Luna Spa happened. 4.8 stars. This is the reset Phu Quoc owes you.",
+          "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "Walked into Luna Spa not expecting much. Left completely reset. 4.8 stars for a reason. #PhuQuoc #PhuQuocSpa #TravelTips #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "POV: you found the 4.8-star spa.",
+          "scenes": [
+            "Exterior shot: 37 Đường Trần Hưng Đạo sign visible",
+            "Hands pouring warm oil for body massage",
+            "Close-up: foot soak basin, steam rising",
+            "Scalp treatment applied, slow satisfying pour",
+            "Guest reaction: eyes closed, visibly relaxed",
+            "Google review screen: 4.8 stars, 233 reviews"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJiay3xP-NpzERoRJEhKTbIPY",
+      "placeName": "HaVi Spa & Massage Therapy Phu Quoc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-16-RoRJEhKTbIPY-0.jpg",
+        "out/media/2026-12-16-RoRJEhKTbIPY-1.jpg",
+        "out/media/2026-12-16-RoRJEhKTbIPY-2.jpg",
+        "out/media/2026-12-16-RoRJEhKTbIPY-3.jpg",
+        "out/media/2026-12-16-RoRJEhKTbIPY-4.jpg",
+        "out/media/2026-12-16-RoRJEhKTbIPY-5.jpg",
+        "out/media/2026-12-16-RoRJEhKTbIPY-6.jpg",
+        "out/media/2026-12-16-RoRJEhKTbIPY-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you're sore from a full day at the beach and someone sends you to HaVi Spa & Massage Therapy Phu Quoc.\n\n4.8 stars across 676 reviews. That's not luck, that's consistency.\n\nLocated in Cửa Lấp, away from the main tourist drag. Which means no crowds, no rush, just actual recovery.\n\nBook ahead. Word is getting out.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Hands working out every knot from your beach day. This is HaVi Spa & Massage Therapy Phu Quoc, 4.8 stars, 676 reviews, and zero attitude. Cửa Lấp locals already know. Now you do too.",
+          "first_comment": "#PhuQuoc #PhuQuocSpa #PhuQuocTips #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "POV: post-beach muscles, 4.8-star fix.\n\nHaVi Spa & Massage Therapy Phu Quoc. 676 reviews don't lie.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "676 reviews at 4.8 stars. HaVi Spa & Massage Therapy Phu Quoc earns every one. Watch.",
+          "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SpaDay"
+        },
+        "tiktok": {
+          "caption": "POV: found the 4.8-star spa tourists walk past in Cửa Lấp. 676 reviews later. #PhuQuoc #PhuQuocSpa #PhuQuocTips #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "POV: best massage in Phu Quoc",
+          "scenes": [
+            "Exterior shot: HaVi Spa sign, Cửa Lấp street",
+            "Therapist hands pressing warm oil into back",
+            "Close-up: relaxed face, eyes closed",
+            "Phone screen showing 4.8★, 676 reviews",
+            "Guest walking out, visibly lighter"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJqx54JIyNpzERfmx8wXohQ4U",
+      "placeName": "Little WIN SPA 2 - MASSAGE (전신 마사지, 풋 마사지)",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-16-Rfmx8wXohQ4U-0.jpg",
+        "out/media/2026-12-16-Rfmx8wXohQ4U-1.jpg",
+        "out/media/2026-12-16-Rfmx8wXohQ4U-2.jpg",
+        "out/media/2026-12-16-Rfmx8wXohQ4U-3.jpg",
+        "out/media/2026-12-16-Rfmx8wXohQ4U-4.jpg",
+        "out/media/2026-12-16-Rfmx8wXohQ4U-5.jpg",
+        "out/media/2026-12-16-Rfmx8wXohQ4U-6.jpg",
+        "out/media/2026-12-16-Rfmx8wXohQ4U-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-16-Rfmx8wXohQ4U.mp4",
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you're 3 days into Phu Quoc and your feet are done. You walk into Little WIN SPA 2 on Đường Trần Hưng Đạo. 4.9 stars. 415 reviews. You understand immediately. Full body or foot massage. Both hit differently after a beach day. Book ahead. This place fills fast. Save this for your Phu Quoc trip.",
+          "video_caption": "Walked in sore. Walked out a different person. Little WIN SPA 2 on Đường Trần Hưng Đạo is sitting at 4.9 stars for a reason. Full body massage, foot massage, real results. If you're in Phú Quốc, this is the stop you're missing.",
+          "first_comment": "#PhuQuoc #PhuQuocSpa #MassagePhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "POV: 3 beach days. Destroyed feet. Then Little WIN SPA 2. 4.9 stars, 415 reviews. All earned. Tag your travel buddy.",
+          "video_caption": "Feet wrecked from Phu Quoc beaches. Little WIN SPA 2 fixed that. 4.9 stars. See you there.",
+          "hashtags": "#PhuQuocSpa #PhuQuocTips #MassagePhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "POV: found the 4.9-star massage spot on Đường Trần Hưng Đạo. 415 reviews. Worth every minute. #PhuQuoc #PhuQuocSpa #TravelTips"
+        },
+        "video_script": {
+          "hook": "POV: best massage in Phu Quoc",
+          "scenes": [
+            "Exterior shot: 12 Đường Trần Hưng Đạo sign",
+            "Pan across reception, clean lighting",
+            "Hands shown before foot massage begins",
+            "Close-up: reviewer rating 4.9 on screen",
+            "Guest exhales, visibly relaxing on table",
+            "Walk-out shot: refreshed face, slow steps"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJCwiEQQSNpzER_YXtjinHkS0",
+      "placeName": "SELINA SPA Phú Quốc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-16-R_YXtjinHkS0-0.jpg",
+        "out/media/2026-12-16-R_YXtjinHkS0-1.jpg",
+        "out/media/2026-12-16-R_YXtjinHkS0-2.jpg",
+        "out/media/2026-12-16-R_YXtjinHkS0-3.jpg",
+        "out/media/2026-12-16-R_YXtjinHkS0-4.jpg",
+        "out/media/2026-12-16-R_YXtjinHkS0-5.jpg",
+        "out/media/2026-12-16-R_YXtjinHkS0-6.jpg",
+        "out/media/2026-12-16-R_YXtjinHkS0-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.8 stars. 211 reviews. On a street tourists walk past every day.\n\nSELINA SPA Phú Quốc on 97C Đường Trần Hưng Đạo is the kind of place locals keep quiet about. Ratings don't lie at this level. If 211 people agree, you book before you think about it.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "211 people rated this Phu Quoc spa 4.8 stars. Watch what they keep coming back for. SELINA SPA Phú Quốc, Đường Trần Hưng Đạo. Add it to your list now.",
+          "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "4.8 stars. 211 reviews. SELINA SPA Phú Quốc.\nThat rating on a spa street tourists walk straight past. Book it.\nSave this for your Phu Quoc trip.",
+          "video_caption": "211 reviews. 4.8 stars. This Phu Quoc spa earns it. SELINA SPA Phú Quốc. See why.",
+          "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SpaDay"
+        },
+        "tiktok": {
+          "caption": "4.8 stars from 211 people. SELINA SPA Phú Quốc. Don't walk past this one. #PhuQuoc #PhuQuocSpa #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "4.8 stars. 211 reviews.",
+          "scenes": [
+            "Exterior shot: 97C Đường Trần Hưng Đạo signage",
+            "Front desk, calm lighting, staff greeting",
+            "Treatment room reveal, clean minimal setup",
+            "Close-up: hands during massage in progress",
+            "Rating graphic: 4.8 stars, 211 reviews on screen"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJy3uLSwCNpzERFT5PFepWMbQ",
+      "placeName": "Queen spa",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-16-RFT5PFepWMbQ-0.jpg",
+        "out/media/2026-12-16-RFT5PFepWMbQ-1.jpg",
+        "out/media/2026-12-16-RFT5PFepWMbQ-2.jpg",
+        "out/media/2026-12-16-RFT5PFepWMbQ-3.jpg",
+        "out/media/2026-12-16-RFT5PFepWMbQ-4.jpg",
+        "out/media/2026-12-16-RFT5PFepWMbQ-5.jpg",
+        "out/media/2026-12-16-RFT5PFepWMbQ-6.jpg",
+        "out/media/2026-12-16-RFT5PFepWMbQ-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-16-RFT5PFepWMbQ.mp4",
+      "content": {
+        "hookArchetype": "EMOTIONAL_HIT",
+        "facebook": {
+          "caption": "This place fixes burnout faster than a beach day does.\n\nQueen Spa on 8A Đường Trần Hưng Đạo is what your body needs after three days of island hopping. 4.7 stars across 599 reviews. That's not luck, that's consistency.\n\nBook it early. Walk-ins fill up fast in peak season.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Walk in tense. Walk out fixed. Queen Spa on Đường Trần Hưng Đạo earns every one of its 599 reviews. 4.7 stars and your body will know why. Tag your travel buddy who needs this.",
+          "first_comment": "#PhuQuoc #PhuQuocSpa #VisitVietnam #PhuQuocTips #TravelTips"
+        },
+        "instagram": {
+          "caption": "This place fixes burnout. 4.7★ from 599 reviews at Queen Spa, Đường Trần Hưng Đạo.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Walk in wrecked. Walk out reset. Queen Spa, Đường Trần Hưng Đạo. 4.7★, 599 people agree.",
+          "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SpaDay"
+        },
+        "tiktok": {
+          "caption": "Your body needs this after island hopping. 4.7★ 599 reviews. Queen Spa, Phu Quoc. #PhuQuoc #PhuQuocSpa #VietnamTravel #TravelTips #PhuQuocTips"
+        },
+        "video_script": {
+          "hook": "This fixes burnout.",
+          "scenes": [
+            "Exterior shot of Queen Spa entrance",
+            "Hands pressing into tense shoulders",
+            "Steam rising from hot stone setup",
+            "Guest exhaling, eyes closing",
+            "Review count flashing on screen: 4.7★ 599"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJM17n40yNpzERMNx__IDN-GE",
+      "placeName": "Spa Massage Salon Quỳnh Anh (전신 마사지, 풋 마사지)",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-16-RMNx__IDN-GE-0.jpg",
+        "out/media/2026-12-16-RMNx__IDN-GE-1.jpg",
+        "out/media/2026-12-16-RMNx__IDN-GE-2.jpg",
+        "out/media/2026-12-16-RMNx__IDN-GE-3.jpg",
+        "out/media/2026-12-16-RMNx__IDN-GE-4.jpg",
+        "out/media/2026-12-16-RMNx__IDN-GE-5.jpg",
+        "out/media/2026-12-16-RMNx__IDN-GE-6.jpg",
+        "out/media/2026-12-16-RMNx__IDN-GE-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.8 stars. 584 reviews. On the main strip of Trần Hưng Đạo.\n\nSpa Massage Salon Quỳnh Anh delivers full-body and foot massage on Phu Quoc's busiest road, and the rating hasn't dropped. That's the data.\n\nAfter a beach day your legs will thank you. Book ahead or walk in and check the wait.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Feet wrecked from the beach. This fixed it. Spa Massage Salon Quỳnh Anh on Trần Hưng Đạo, 4.8 stars from 584 people. Full-body or foot massage, right on the main road. No detour needed.",
+          "first_comment": "#PhuQuoc #PhuQuocSpa #PhuQuocTips #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "4.8 stars. 584 reviews. Spa Massage Salon Quỳnh Anh on Trần Hưng Đạo.\n\nFull-body or foot massage after a beach day. The rating holds.\n\nSave this.",
+          "video_caption": "584 people rated this 4.8. Foot massage on the main strip. Spa Massage Salon Quỳnh Anh, Phu Quoc.",
+          "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "4.8 stars, 584 reviews, right on the main road. Spa Massage Salon Quỳnh Anh, Phu Quoc. #PhuQuoc #PhuQuocSpa #TravelTips #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "4.8 stars. 584 reviews.",
+          "scenes": [
+            "Exterior shot: Trần Hưng Đạo street sign visible",
+            "Pan across spa entrance, calm lighting",
+            "Foot massage table setup, close-up",
+            "Full-body massage room, therapist at work",
+            "Rating graphic: 4.8 stars, 584 reviews"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJu-TTHwCNpzERTEItwgVnUVU",
+      "placeName": "PATTHU SPA PHÚ QUỐC (마사지, 발 마사지, 샴푸, 按摩, 洗頭, Body Massage, Foot Massage, Shampoo, Gội Đầu Dưỡng Sinh)",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-16-RTEItwgVnUVU-0.jpg",
+        "out/media/2026-12-16-RTEItwgVnUVU-1.jpg",
+        "out/media/2026-12-16-RTEItwgVnUVU-2.jpg",
+        "out/media/2026-12-16-RTEItwgVnUVU-3.jpg",
+        "out/media/2026-12-16-RTEItwgVnUVU-4.jpg",
+        "out/media/2026-12-16-RTEItwgVnUVU-5.jpg",
+        "out/media/2026-12-16-RTEItwgVnUVU-6.jpg",
+        "out/media/2026-12-16-RTEItwgVnUVU-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-16-RTEItwgVnUVU.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.9 stars. 506 reviews. On the main strip in Phu Quoc.\n\nPATTHU SPA PHÚ QUỐC on Đường Trần Hưng Đạo offers body massage, foot massage, and a traditional Gội Đầu Dưỡng Sinh scalp treatment that regulars keep coming back for.\n\nThis rating doesn't lie. Book it before your beach day, not after.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Feet wrecked from walking Phú Quốc all day? Watch this. PATTHU SPA PHÚ QUỐC, 4.9 stars from 506 people. Foot massage, body massage, scalp treatment. Đường Trần Hưng Đạo. Go.",
+          "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "4.9 stars. 506 reviews. PATTHU SPA PHÚ QUỐC.\n\nFoot massage, body massage, Gội Đầu Dưỡng Sinh. Đường Trần Hưng Đạo.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "506 people rated this spa 4.9 stars. PATTHU SPA PHÚ QUỐC delivers. Tag your travel buddy.",
+          "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SpaDay"
+        },
+        "tiktok": {
+          "caption": "4.9 stars. 506 reviews. PATTHU SPA PHÚ QUỐC is not a fluke. Book it. #PhuQuoc #PhuQuocSpa #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "4.9 stars. 506 reviews.",
+          "scenes": [
+            "Exterior shot: 114 Đường Trần Hưng Đạo sign",
+            "Close-up: Google review screen, 4.9 stars",
+            "Hands receiving foot massage on lit table",
+            "Scalp treatment: Gội Đầu Dưỡng Sinh in progress",
+            "Wide shot: calm, clean interior"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ4TCVW2ceCDERj-MHdcQ8iIw",
+      "placeName": "Vinpearl Wonderworld Phu Quoc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-16-Rj-MHdcQ8iIw-0.jpg",
+        "out/media/2026-12-16-Rj-MHdcQ8iIw-1.jpg",
+        "out/media/2026-12-16-Rj-MHdcQ8iIw-2.jpg",
+        "out/media/2026-12-16-Rj-MHdcQ8iIw-3.jpg",
+        "out/media/2026-12-16-Rj-MHdcQ8iIw-4.jpg",
+        "out/media/2026-12-16-Rj-MHdcQ8iIw-5.jpg",
+        "out/media/2026-12-16-Rj-MHdcQ8iIw-6.jpg",
+        "out/media/2026-12-16-Rj-MHdcQ8iIw-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "39,558 reviews. 4.9 stars. Vinpearl Wonderworld Phu Quoc keeps winning and it's not hard to see why. Bãi Dài is already one of the longest, least crowded stretches of beach on the island. Drop a resort of this scale on it and you've got something that's hard to leave. Save this for your Phu Quoc trip.",
+          "video_caption": "4.9 stars across nearly 40,000 reviews. Watch what Vinpearl Wonderworld Phu Quoc actually looks like on the ground at Bãi Dài. This is the benchmark.",
+          "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "39,558 reviews. 4.9 stars. Vinpearl Wonderworld Phu Quoc on Bãi Dài just doesn't miss. Save this for your Phu Quoc trip.",
+          "video_caption": "Nearly 40K reviews and still 4.9 stars. Vinpearl Wonderworld Phu Quoc on Bãi Dài. The numbers say it all.",
+          "hashtags": "#PhuQuocResort #PhuQuocHotel #BaiDai #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "39,558 reviews. 4.9 stars. Vinpearl Wonderworld Phu Quoc on Bãi Dài just built different. #PhuQuoc #PhuQuocResort #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "39,558 reviews. 4.9 stars.",
+          "scenes": [
+            "Aerial pan over Bãi Dài coastline",
+            "Resort entrance, wide and grand",
+            "Pool deck facing open ocean",
+            "Beachfront at golden hour, nearly empty",
+            "Review counter scrolling to 39,558"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJSTGCnBuLpzERx2KCLdVFKIk",
+      "placeName": "Mövenpick Resort Waverly Phu Quoc",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-16-Rx2KCLdVFKIk-0.jpg",
+        "out/media/2026-12-16-Rx2KCLdVFKIk-1.jpg",
+        "out/media/2026-12-16-Rx2KCLdVFKIk-2.jpg",
+        "out/media/2026-12-16-Rx2KCLdVFKIk-3.jpg",
+        "out/media/2026-12-16-Rx2KCLdVFKIk-4.jpg",
+        "out/media/2026-12-16-Rx2KCLdVFKIk-5.jpg",
+        "out/media/2026-12-16-Rx2KCLdVFKIk-6.jpg",
+        "out/media/2026-12-16-Rx2KCLdVFKIk-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-16-Rx2KCLdVFKIk.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "5,907 reviews. 4.7 stars. And it sits right on the beach at Ong Lang, away from the main resort strip.\n\nMövenpick Resort Waverly Phú Quốc delivers: beachfront rooms, two restaurants, a full spa, and an outdoor pool that actually has space in it.\n\nOng Lang is quieter than Long Beach. That's the whole point.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Pool to beach in 30 seconds flat. Mövenpick Resort Waverly Phú Quốc sits on Ong Lang, the quieter side of the island. 4.7 stars across 5,907 reviews. The water really is that calm.",
+          "first_comment": "#PhuQuoc #PhuQuocResort #OngLang #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "5,907 reviews. 4.7 stars. Beachfront at Ong Lang.\n\nMövenpick Resort Waverly Phú Quốc, quieter side of the island. Tag your travel buddy.",
+          "video_caption": "Pool. Beach. Spa. Repeat. Mövenpick Resort Waverly Phú Quốc on Ong Lang hits 4.7 stars for a reason.",
+          "hashtags": "#PhuQuocResort #PhuQuocBeach #OngLangBeach #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+        },
+        "tiktok": {
+          "caption": "4.7 stars. 5,907 reviews. Beachfront Ong Lang. Mövenpick Resort Waverly Phú Quốc hits different. #PhuQuoc #PhuQuocResort #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "5,907 reviews. 4.7 stars.",
+          "scenes": [
+            "Aerial pull back from pool to beach",
+            "Walk-through of chic beachfront room",
+            "Outdoor pool, wide shot, low crowd",
+            "Spa entrance, dim lighting, calm",
+            "Restaurant table set with sea view",
+            "Guest walking from pool to shoreline"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    }
+  ]
+}

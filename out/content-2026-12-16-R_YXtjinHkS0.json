@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 211 reviews. On a street tourists walk past every day.\n\nSELINA SPA Phú Quốc on 97C Đường Trần Hưng Đạo is the kind of place locals keep quiet about. Ratings don't lie at this level. If 211 people agree, you book before you think about it.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "211 people rated this Phu Quoc spa 4.8 stars. Watch what they keep coming back for. SELINA SPA Phú Quốc, Đường Trần Hưng Đạo. Add it to your list now.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.8 stars. 211 reviews. SELINA SPA Phú Quốc.\nThat rating on a spa street tourists walk straight past. Book it.\nSave this for your Phu Quoc trip.",
+    "video_caption": "211 reviews. 4.8 stars. This Phu Quoc spa earns it. SELINA SPA Phú Quốc. See why.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SpaDay"
+  },
+  "tiktok": {
+    "caption": "4.8 stars from 211 people. SELINA SPA Phú Quốc. Don't walk past this one. #PhuQuoc #PhuQuocSpa #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.8 stars. 211 reviews.",
+    "scenes": [
+      "Exterior shot: 97C Đường Trần Hưng Đạo signage",
+      "Front desk, calm lighting, staff greeting",
+      "Treatment room reveal, clean minimal setup",
+      "Close-up: hands during massage in progress",
+      "Rating graphic: 4.8 stars, 211 reviews on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

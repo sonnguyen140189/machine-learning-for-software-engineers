@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes burnout faster than a beach day does.\n\nQueen Spa on 8A Đường Trần Hưng Đạo is what your body needs after three days of island hopping. 4.7 stars across 599 reviews. That's not luck, that's consistency.\n\nBook it early. Walk-ins fill up fast in peak season.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Walk in tense. Walk out fixed. Queen Spa on Đường Trần Hưng Đạo earns every one of its 599 reviews. 4.7 stars and your body will know why. Tag your travel buddy who needs this.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #VisitVietnam #PhuQuocTips #TravelTips"
+  },
+  "instagram": {
+    "caption": "This place fixes burnout. 4.7★ from 599 reviews at Queen Spa, Đường Trần Hưng Đạo.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Walk in wrecked. Walk out reset. Queen Spa, Đường Trần Hưng Đạo. 4.7★, 599 people agree.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SpaDay"
+  },
+  "tiktok": {
+    "caption": "Your body needs this after island hopping. 4.7★ 599 reviews. Queen Spa, Phu Quoc. #PhuQuoc #PhuQuocSpa #VietnamTravel #TravelTips #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "This fixes burnout.",
+    "scenes": [
+      "Exterior shot of Queen Spa entrance",
+      "Hands pressing into tense shoulders",
+      "Steam rising from hot stone setup",
+      "Guest exhaling, eyes closing",
+      "Review count flashing on screen: 4.7★ 599"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
