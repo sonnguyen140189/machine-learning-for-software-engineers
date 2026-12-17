@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJaV6sC_KLpzERlAdjMI0q54s",
+    "ChIJCcDXjO2NpzERpuULcuYBz_U",
+    "ChIJqfezlgAfCDERaYwzQEp_Rkc",
+    "ChIJhzuiMZSNpzERWNr-SaAOJgQ",
+    "ChIJYbElPPaLpzERTX725HPPGuM",
+    "ChIJQZoz472XpzERETLpPPs-P8Y",
+    "ChIJnZW6NACNpzERlGRy93NDcfs",
+    "ChIJg1ksqtqNpzER3W4HrVMz7hE",
+    "ChIJ652atFCNpzERuDwXbWc_sTQ",
+    "ChIJLS6KuYmLpzER6fHJ__iaMqw",
+    "ChIJ7fpDGamNpzERBaF8duO9WKY",
+    "ChIJ1ZhyOTuNpzERBPnWDk-EEcc",
     "ChIJSTGCnBuLpzERx2KCLdVFKIk",
     "ChIJ4TCVW2ceCDERj-MHdcQ8iIw",
     "ChIJu-TTHwCNpzERTEItwgVnUVU",
@@ -187,21 +199,189 @@
     "ChIJw9DS5DofCDERIiLSz3fmVKY",
     "ChIJ4QSQI2yJpzERRmh6eVFXHdU",
     "ChIJ-0XGzouOpzERbbOfSGDmmuU",
-    "ChIJqR3vbQCJpzERyD9DA0Mcihs",
-    "ChIJwaXLFgyJpzERsHSEodjscKQ",
-    "ChIJyUtXhYCPpzERS0pgKYm7hu4",
-    "ChIJCxSJFRGPpzERvq1ZTl4QO8c",
-    "ChIJd8N-u3CPpzERe2DX-mg_nWE",
-    "ChIJHalrczGMpzER22lEwxlew40",
-    "ChIJj0CLlcuTpzERosWOlPYPO2k",
-    "ChIJBZASQZ6NpzERfkHFOYJvawM",
-    "ChIJS_8A-C2XpzERXDMcG9FVR8w",
-    "ChIJbe2gNQCLpzERjsFqrNha-w8",
-    "ChIJS-IdAACVpzERrZzkY5r_-JQ",
-    "ChIJmz2D_FCMpzERKPewnmdlhGQ",
-    "ChIJUxx6SgCNpzER1Mc9ZcK7CMY"
+    "ChIJqR3vbQCJpzERyD9DA0Mcihs"
   ],
   "history": [
+    {
+      "date": "2026-12-17",
+      "placeId": "ChIJaV6sC_KLpzERlAdjMI0q54s",
+      "placeName": "Kayaking Dynasty",
+      "results": {
+        "facebookVideo": {
+          "id": "2469166430558854"
+        },
+        "instagramReel": {
+          "id": "18127369436291250"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "placeId": "ChIJCcDXjO2NpzERpuULcuYBz_U",
+      "placeName": "Thuê cano riêng -FISHING TOUR",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137946175313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18083514218436440"
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "placeId": "ChIJqfezlgAfCDERaYwzQEp_Rkc",
+      "placeName": "ALOHA88 - Kayak & Snorkeling club",
+      "results": {
+        "facebookVideo": {
+          "id": "1017567088087630"
+        },
+        "instagramReel": {
+          "id": "17999527710106994"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "placeId": "ChIJhzuiMZSNpzERWNr-SaAOJgQ",
+      "placeName": "Hải Sản 154",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137945173313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17883043479564751"
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "placeId": "ChIJYbElPPaLpzERTX725HPPGuM",
+      "placeName": "Ốc Nhi (옥니 사이공)-해산물 BBQ & 샤브샤브 및 각종 안주",
+      "results": {
+        "facebookVideo": {
+          "id": "1181922060953797"
+        },
+        "instagramReel": {
+          "id": "18289278943295167"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "placeId": "ChIJQZoz472XpzERETLpPPs-P8Y",
+      "placeName": "HẢI SẢN DƯƠNG ĐÔNG - QUÁN Di VIEW BIỂN CẦU CẢNG",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137943949313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18029194670923806"
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "placeId": "ChIJnZW6NACNpzERlGRy93NDcfs",
+      "placeName": "Simone's Deli & Co.",
+      "results": {
+        "facebookVideo": {
+          "id": "1449327683611029"
+        },
+        "instagramReel": {
+          "id": "18135637820479662"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "placeId": "ChIJg1ksqtqNpzER3W4HrVMz7hE",
+      "placeName": "Tram Tram’s Banh Mi",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137942803313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17918860575482099"
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "placeId": "ChIJ652atFCNpzERuDwXbWc_sTQ",
+      "placeName": "Quán Ăn 93",
+      "results": {
+        "facebookVideo": {
+          "id": "1573609714576348"
+        },
+        "instagramReel": {
+          "id": "18050535536828731"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "placeId": "ChIJLS6KuYmLpzER6fHJ__iaMqw",
+      "placeName": "Peace Corner Coffee & Homemade Food",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137941843313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18044073785842666"
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "placeId": "ChIJ7fpDGamNpzERBaF8duO9WKY",
+      "placeName": "Bánh Mì & You",
+      "results": {
+        "facebookVideo": {
+          "id": "1510973471162900"
+        },
+        "instagramReel": {
+          "id": "18140203474736908"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "placeId": "ChIJ1ZhyOTuNpzERBPnWDk-EEcc",
+      "placeName": "Phu Quoc Street Food Tour - Eat with Locals, Drink with Locals",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122137940847313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18654165592007356"
+        }
+      }
+    },
     {
       "date": "2026-12-16",
       "placeId": "ChIJSTGCnBuLpzERx2KCLdVFKIk",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "id": "18142274395727861"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "placeId": "ChIJwaXLFgyJpzERsHSEodjscKQ",
-      "placeName": "Khu du lịch sinh thái (Suối Đá Bàn)",
-      "results": {
-        "facebookVideo": {
-          "id": "2218067109060851"
-        },
-        "instagramReel": {
-          "id": "18110661392371561"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "placeId": "ChIJyUtXhYCPpzERS0pgKYm7hu4",
-      "placeName": "Khu du lịch Suối Tranh",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122135754441313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18120312260012557"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "placeId": "ChIJCxSJFRGPpzERvq1ZTl4QO8c",
-      "placeName": "Fairy Waterfall",
-      "results": {
-        "facebookVideo": {
-          "id": "1863547878167295"
-        },
-        "instagramReel": {
-          "id": "18098763443171936"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "placeId": "ChIJd8N-u3CPpzERe2DX-mg_nWE",
-      "placeName": "Suoi Tranh Waterfall",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122135753379313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18118698341625429"
-        }
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "placeId": "ChIJHalrczGMpzER22lEwxlew40",
-      "placeName": "Quoc An Pearl",
-      "results": {
-        "facebookVideo": {
-          "id": "2145614646065060"
-        },
-        "instagramReel": {
-          "id": "18222877150356549"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "placeId": "ChIJj0CLlcuTpzERosWOlPYPO2k",
-      "placeName": "Sora & Umi",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122135621031313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18111627665257816"
-        }
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "placeId": "ChIJBZASQZ6NpzERfkHFOYJvawM",
-      "placeName": "Tarapaca Cafe",
-      "results": {
-        "facebookVideo": {
-          "id": "1516662633744267"
-        },
-        "instagramReel": {
-          "id": "18077522843773591"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "placeId": "ChIJS_8A-C2XpzERXDMcG9FVR8w",
-      "placeName": "Hai Bột Eatery & Homestay Phu Quoc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122135620023313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18122834927324349"
-        }
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "placeId": "ChIJbe2gNQCLpzERjsFqrNha-w8",
-      "placeName": "Hanoi Coffee and Breakfast",
-      "results": {
-        "facebookVideo": {
-          "id": "1700890045157709"
-        },
-        "instagramReel": {
-          "id": "18100179869241102"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "placeId": "ChIJS-IdAACVpzERrZzkY5r_-JQ",
-      "placeName": "Venice Cafe",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122135618865313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18496517581108433"
-        }
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "placeId": "ChIJmz2D_FCMpzERKPewnmdlhGQ",
-      "placeName": "LEMONGRASS RESTAURANT",
-      "results": {
-        "facebookVideo": {
-          "id": "1452768837069049"
-        },
-        "instagramReel": {
-          "id": "18457718284125050"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "placeId": "ChIJUxx6SgCNpzER1Mc9ZcK7CMY",
-      "placeName": "Hân Coffee",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122135617647313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18224954602351642"
         }
       }
     }
