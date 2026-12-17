@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 827 reviews. Ốc Nhi is not a fluke.\n\nSeafood BBQ, hotpot, and bar snacks all under one roof on Nguyễn Trung Trực. Family-run, local crowd, the kind of place that earns those numbers by actually delivering.\n\nIf your Phu Quoc itinerary doesn't have a seafood BBQ night yet, fix that.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Grills firing, hotpot bubbling, 827 people rated this place 4.8 stars. Ốc Nhi on Nguyễn Trung Trực hits different at night. This is what a real Phu Quoc dinner looks like.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #SeafoodPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.8 stars. 827 reviews. Ốc Nhi earns every one.\n\nSeafood BBQ, hotpot, bar snacks. One address. Zero disappointments.\n\nTag your travel buddy.",
+    "video_caption": "Shells on the grill, hotpot on the table. 827 reviews don't lie. Ốc Nhi after dark hits.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurant #SeafoodPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "4.8 stars, 827 reviews. Seafood BBQ night at Ốc Nhi just became mandatory. #PhuQuoc #PhuQuocFood #SeafoodBBQ #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4.8★ 827 reviews. Not random.",
+    "scenes": [
+      "Exterior shot, busy tables at night",
+      "Seafood laid raw on hot grill",
+      "Hotpot boiling, steam rising close",
+      "Hands pulling shellfish off grill",
+      "Wide shot, full family table, local crowd"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

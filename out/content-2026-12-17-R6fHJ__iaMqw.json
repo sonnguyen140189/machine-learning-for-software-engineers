@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 209 reviews. On a quiet street in Ông Lang.\n\nPeace Corner Coffee & Homemade Food doesn't advertise. It doesn't need to. Locals and slow travelers keep coming back for the homemade dishes and the kind of atmosphere you stop rushing through.\n\nSit down. Eat something real. Đường Dinh Bà, Ông Lang, Phú Quốc.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the food land on the table at Peace Corner Coffee & Homemade Food. Homemade. $15-30 a person. 4.9 stars from 209 people who already know. Ông Lang side of the island. Go.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #OngLang #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 209 reviews. A side street in Ông Lang.\n\nPeace Corner Coffee & Homemade Food. $15-30. Completely worth it.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Homemade food. 4.9 stars. Ông Lang's best-kept table. Peace Corner Coffee & Homemade Food delivers.",
+    "hashtags": "#PhuQuocFood #PhuQuocCafe #OngLangPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "4.9 stars in Ông Lang and nobody's talking about it. Peace Corner hits. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4.9 STARS. ÔNG LANG.",
+    "scenes": [
+      "Exterior shot: quiet Đường Dinh Bà street",
+      "Door opens, warm interior revealed",
+      "Homemade dishes arrive at table",
+      "Close-up: food textures, steam rising",
+      "Review count on screen: 209 ratings"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

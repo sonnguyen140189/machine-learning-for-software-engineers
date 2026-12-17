@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars at a local seafood spot on Đường Nguyễn Văn Trỗi. Hải Sản 154 is sitting quietly in Khu 2 while tourists queue at the waterfront restaurants. Fresh catch, real Phu Quoc flavors, and a rating that almost never lies. Add this to your list before everyone finds it. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch what lands on the table at Hải Sản 154. Local seafood, Khu 2, Phu Quoc. 4.9 stars and barely anyone talks about it. This is why you skip the tourist strip.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #SeafoodVietnam #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.9 stars. Local street, zero tourist fuss. Hải Sản 154 is the seafood call in Phu Quoc. Save this for your trip.",
+    "video_caption": "Fresh seafood hitting the table at Hải Sản 154. Khu 2, Phu Quoc. 4.9 stars. Go.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #VietnamSeafood #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "4.9 stars at this local seafood spot in Phu Quoc. Hải Sản 154. Add it. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.9 stars. Locals only.",
+    "scenes": [
+      "Exterior shot: Hải Sản 154 street sign",
+      "Tables filling with local diners",
+      "Fresh seafood platter arriving",
+      "Close-up: grilled shells, steam rising",
+      "Rating displayed on phone screen: 4.9"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

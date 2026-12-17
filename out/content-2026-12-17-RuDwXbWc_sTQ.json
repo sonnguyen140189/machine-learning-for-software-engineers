@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "Walked down Đường Nguyễn Văn Trỗi and almost missed this. Quán Ăn 93 sits at number 93/185, local crowd, no English signage, 366 reviews nobody's talking about. $15-30 a head. That's a real meal, not a tourist trap plate. 4.2 stars earned the hard way. Save this for your Phu Quoc trip.",
+    "video_caption": "Turning off the main road. Finding Quán Ăn 93. Watching locals eat while tourists scroll Google Maps two streets over. This is the move.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Walked past twice. Third time I went in. Quán Ăn 93, 366 reviews, $15-30 a head. No regrets. Tag your travel buddy.",
+    "video_caption": "POV: you stop walking and actually go in. Quán Ăn 93 delivers. Every time.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "POV: you find Quán Ăn 93 on a Phu Quoc side street. 366 reviews. $15-30. Go. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Walked past 3 times. Don't be me.",
+    "scenes": [
+      "Pan down Đường Nguyễn Văn Trỗi, busy street",
+      "Zoom into 93/185 sign on the door",
+      "Wide shot: full tables, locals eating",
+      "Close-up: plates arriving, steam rising",
+      "Receipt reveal: under $30 per person"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

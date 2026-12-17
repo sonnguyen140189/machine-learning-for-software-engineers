@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: You wander down Đường Bạch Đằng and stumble into Simone's Deli & Co. A proper deli. In Phu Quoc. 5.0 stars across 40 reviews. That's a perfect score, zero exceptions. Budget around $15-30 per person and you're sorted. This is the kind of spot you tell your travel group about before they land. Save this for your Phu Quoc trip.",
+    "video_caption": "Walking into Simone's Deli & Co. and suddenly Phu Quoc feels like a completely different island. 5.0 stars. 40 reviews. $15-30 a head. Find it at 58 Đường Bạch Đằng before everyone else does.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: you found the deli nobody told you about. Simone's Deli & Co. 5.0 stars, 40 reviews, $15-30 a head. Tag your travel buddy.",
+    "video_caption": "Walked past, doubled back, ordered everything. Simone's Deli & Co. on Đường Bạch Đằng hits different.",
+    "hashtags": "#PhuQuocFood #PhuQuocTips #PhuQuocRestaurants #VietnamTravel #TravelTips #TravelReels #FoodieTravel"
+  },
+  "tiktok": {
+    "caption": "Accidentally found the best deli in Phu Quoc. 5.0 stars says it all. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "POV: perfect deli, Phu Quoc.",
+    "scenes": [
+      "Exterior shot: 58 Đường Bạch Đằng sign",
+      "Push through the door, slow reveal",
+      "Close-up: deli counter, fresh food displayed",
+      "5.0 stars graphic flashes on screen",
+      "First bite reaction, eyes wide"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

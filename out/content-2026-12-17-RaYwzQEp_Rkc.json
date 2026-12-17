@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "5.0 stars. 330 reviews. Zero complaints.\n\nALOHA88 - Kayak & Snorkeling club in Phu Quoc is running a perfect score, and that's not easy to hold when you're putting people in the water every single day.\n\nKayaking, snorkeling, real ocean time. No resort markup. Just show up and go.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "330 people gave this 5 stars and not one dropped it below. Watch what happens when you actually get in the water at ALOHA88 - Kayak & Snorkeling club. This is Phu Quoc the way it should feel.",
+    "first_comment": "#PhuQuoc #PhuQuocActivities #SnorkelingPhuQuoc #KayakingVietnam #VisitVietnam #TravelTips #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "5.0 stars. 330 reviews. ALOHA88 - Kayak & Snorkeling club is a perfect score in Phu Quoc.\n\nTag your travel buddy.",
+    "video_caption": "Paddling out at ALOHA88 - Kayak & Snorkeling club. 330 reviews, every single one a 5-star. Get in the water.",
+    "hashtags": "#PhuQuocActivities #SnorkelingPhuQuoc #KayakingPhuQuoc #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocIsland"
+  },
+  "tiktok": {
+    "caption": "5.0 stars, 330 reviews. ALOHA88 Phu Quoc is undefeated. Get in the water. #PhuQuoc #SnorkelingPhuQuoc #PhuQuocTips #VietnamTravel #TravelReels"
+  },
+  "video_script": {
+    "hook": "5.0 stars. 330 reviews.",
+    "scenes": [
+      "Kayaks lined up at water's edge",
+      "Snorkel mask pulled on, ready to drop",
+      "Underwater shot: coral and fish",
+      "Paddle slicing flat blue water",
+      "Guest surfacing, laughing, thumbs up"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

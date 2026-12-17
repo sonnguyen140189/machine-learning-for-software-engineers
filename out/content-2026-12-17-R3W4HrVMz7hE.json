@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists walk straight past this place on Đường Trần Hưng Đạo. Locals don't. Tram Tram's Banh Mi has 513 reviews and a 4.5-star rating for a reason. Crispy bread, loaded fillings, fast service. This is the banh mi spot that actually earns repeat visits. Save this for your Phu Quoc trip.",
+    "video_caption": "Bite into this and you'll get why locals keep coming back. Tram Tram's Banh Mi on Đường Trần Hưng Đạo. 4.5 stars. 513 reviews. The crunch alone is worth the detour.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #BanhMi #VisitVietnam #TravelTips #PhuQuocTips #VietnamFood"
+  },
+  "instagram": {
+    "caption": "Locals don't post about Tram Tram's Banh Mi. 4.5 stars, 513 reviews, zero hype. Find it at 83 Đường Trần Hưng Đạo. Tag your travel buddy.",
+    "video_caption": "That crunch. Tram Tram's Banh Mi. The locals already know. Now you do too.",
+    "hashtags": "#PhuQuocFood #PhuQuocTips #BanhMi #VietnamTravel #TravelTips #TravelReels #PhuQuocRestaurants"
+  },
+  "tiktok": {
+    "caption": "Tourists keep walking past this banh mi spot. Big mistake. 4.5 stars says everything. #PhuQuoc #PhuQuocFood #BanhMi #VietnamFood #TravelTips"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this.",
+    "scenes": [
+      "Exterior shot: 83 Đường Trần Hưng Đạo storefront",
+      "Hands wrap a fresh banh mi to order",
+      "Close-up: bread splits, fillings packed tight",
+      "First bite, audible crunch",
+      "Quick cut to 4.5-star rating on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
