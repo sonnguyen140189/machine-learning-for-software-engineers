@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you stop scrolling resort packages and rent a boat instead.\n\nAnh Duyên Boat Rental puts you on the water your way. No group tour schedule. No strangers. Just your crew, the coastline, and you calling the stops.\n\n4.8 stars from 30 reviews. Small operation. Big difference from the standard day-trip crowd.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Boat engine starts. Coast opens up. No tour guide counting heads, no fixed stops. This is what renting private on Phu Quoc actually looks like. Anh Duyên Boat Rental, 4.8 stars. Book before it fills.",
+    "first_comment": "#PhuQuoc #PhuQuocBoatTour #ThingsToDoPhuQuoc #VisitVietnam #TravelTips #PhuQuocTravel #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "POV: you skipped the group tour and rented your own boat.\n\nAnh Duyên Boat Rental. 4.8★. Your schedule, your stops. Tag your travel buddy.",
+    "video_caption": "Private boat. Zero strangers. 4.8 stars. Anh Duyên Boat Rental is the move.",
+    "hashtags": "#PhuQuocBoatTour #PhuQuocTravel #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #IslandLife"
+  },
+  "tiktok": {
+    "caption": "Skipped the group tour. Rented a private boat instead. Best call of the trip. #PhuQuoc #PhuQuocBoatTour #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "POV: private boat. No strangers.",
+    "scenes": [
+      "Hands untying rope at the dock",
+      "Boat pulls away, open water ahead",
+      "Crew laughing, no other tourists in sight",
+      "Anchor drops at empty shoreline",
+      "Close-up: 4.8 star review on phone screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

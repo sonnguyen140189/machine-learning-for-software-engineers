@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists don't make it this far north. That's the point.\n\nGanh Dau Market sits at the top tip of Phu Quoc, close to the Cambodian coast. Local fishermen. Fresh catch. Zero performance for cameras.\n\n4.0★ across 341 reviews and barely a resort guest in sight. If you want the real market energy on this island, this is it.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch what a Phu Quoc market looks like before tourism reaches it. Ganh Dau. Northern tip. As local as it gets on this island.",
+    "first_comment": "#PhuQuoc #PhuQuocMarket #GanhDau #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "Tourists don't make it this far north. Ganh Dau Market does. 4.0★, 341 reviews, zero resort crowds.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Northern tip of Phu Quoc. Local fishermen unloading. No tourists. This is Ganh Dau Market.",
+    "hashtags": "#PhuQuocMarket #GanhDau #PhuQuocTips #PhuQuocFood #VietnamTravel #TravelTips #TravelReels #ThingsToDoPhuQuoc"
+  },
+  "tiktok": {
+    "caption": "No tourists. No resort crowds. Just real market life at the top of Phu Quoc. #PhuQuoc #GanhDau #VietnamTravel #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this market.",
+    "scenes": [
+      "Drone pull-back: northern tip of Phu Quoc",
+      "Narrow road leading into Ganh Dau",
+      "Fishermen unloading fresh catch at stalls",
+      "Close-up: seafood laid out on market tables",
+      "Local shoppers, zero tourist faces",
+      "Wide shot: small market, big atmosphere"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

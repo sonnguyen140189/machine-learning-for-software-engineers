@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 4,958 reviews. Crowne Plaza Phu Quoc Starbay by IHG is not playing around.\n\nBeachfront rooms at Khu Du Lich Bãi Dài. Two restaurants on-site. A full spa. An outdoor pool with direct beach access. This is the kind of property that justifies flying further.\n\nIf you're doing Phu Quoc right, this is the base camp. Save this for your Phu Quoc trip.",
+    "video_caption": "Pool to beach in 30 seconds. That's the move at Crowne Plaza Phu Quoc Starbay by IHG. 4.9 stars across nearly 5,000 reviews. Bãi Dài beachfront. Two restaurants. A spa. Book accordingly.",
+    "first_comment": "#PhuQuoc #PhuQuocHotels #LuxuryTravel #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 4,958 reviews. Crowne Plaza Phu Quoc Starbay delivers.\n\nBeachfront. Spa. 2 restaurants. Bãi Dài.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Nearly 5,000 people rated this 4.9 stars. Crowne Plaza Phu Quoc Starbay. Bãi Dài beachfront. See why.",
+    "hashtags": "#PhuQuocHotels #PhuQuocResort #BaiDai #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "4.9 stars. 4,958 reviews. Crowne Plaza Phu Quoc Starbay hits different. #PhuQuoc #PhuQuocHotels #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.9★ across 4,958 reviews.",
+    "scenes": [
+      "Aerial pan over Bãi Dài beachfront",
+      "Slide into sleek room, ocean visible",
+      "Wide shot of outdoor pool at golden hour",
+      "Spa treatment room door opening slowly",
+      "Restaurant table set, food arriving",
+      "Guest steps from pool onto beach sand"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

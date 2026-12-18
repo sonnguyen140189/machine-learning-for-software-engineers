@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "8,399 reviews. 4.6 stars. Sol by Meliá Phu Quoc keeps showing up for a reason.\n\nBright rooms, beach views, 3 eateries, 2 bars, and a pool that makes checkout feel criminal. This is the kind of resort where you book 4 nights and rebook 7.\n\nOn ĐT 975, Đường Bào, away from the crowded strip. Quieter side of the island. Cleaner air.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Pool deck at Sol by Meliá Phu Quoc. Beach right there. Bar within reach. 8,399 people rated this 4.6 stars and honestly, watching this footage, zero surprise.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "8,399 reviews. 4.6 stars. Sol by Meliá Phu Quoc earns every one.\n\nPool, beach views, 3 eateries, 2 bars. Save this.",
+    "video_caption": "Pool to beach in 10 steps. Sol by Meliá Phu Quoc, 4.6★ across 8,399 reviews. This is why.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "8,399 reviews don't lie. Sol by Meliá Phu Quoc hits different. #PhuQuoc #PhuQuocResort #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "8,399 reviews. 4.6 stars.",
+    "scenes": [
+      "Aerial pull-back of pool to beachfront",
+      "Bright room, ocean light flooding in",
+      "Cocktail poured at poolside bar",
+      "Guest walking from pool deck to beach",
+      "Three eateries, plates arriving at table",
+      "Sunset over water from resort terrace"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

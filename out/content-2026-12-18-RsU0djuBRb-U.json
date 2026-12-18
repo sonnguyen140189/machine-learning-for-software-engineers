@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you booked Bãi Dài and had no idea it looked like this.\n\nSheraton Phu Quoc Long Beach Resort sits on one of the quietest stretches of the island. 4.5 stars. 2,659 reviews. The kind of property that makes you cancel your plans for the day.\n\nLong beach. Big pool. Far from the crowds.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Walking into Sheraton Phu Quoc Long Beach Resort for the first time. Bãi Dài in the background. 2,659 people rated this 4.5 stars and now I get it. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: you picked the quiet end of Phu Quoc. Sheraton Phu Quoc Long Beach Resort. 4.5★, 2,659 reviews. Bãi Dài delivers.\n\nSave this.",
+    "video_caption": "Dropped bags. Walked straight to the beach. Bãi Dài does not miss. 4.5★ for a reason.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #BaiDai #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "POV: you found the quiet side of Phu Quoc 🌊 Sheraton Long Beach hits different. #PhuQuoc #PhuQuocResort #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "POV: quiet side of Phu Quoc.",
+    "scenes": [
+      "Aerial pan over Bãi Dài coastline",
+      "Resort entrance, wide shot, no crowds",
+      "Infinity pool with ocean behind it",
+      "Close-up: waves hitting empty beach",
+      "Guest walking from pool to shoreline"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
