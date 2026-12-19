@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJoeqegKKWpzER3bN1bSxK1n4",
+    "ChIJL3-4s1GMpzER_eOIkH6lzQU",
+    "ChIJR0Eq5IeMpzER7hzZw3l9NSw",
+    "ChIJq2ddr5WRpzERGEYb5TieBgs",
+    "ChIJb94_UYaMpzERLROoXapH5lI",
+    "ChIJfVqVdoeMpzERX-ZG1WyAvMA",
+    "ChIJl1Ayn9aNpzERF5-boB6Ec3c",
+    "ChIJcUfuO36MpzER-YtnHO2vDD0",
+    "ChIJi0veCZmLpzER_TFGrkrELl8",
+    "ChIJgQRYpz-MpzER_PdUT7NFsIM",
+    "ChIJCzimRUaRpzER1jlvynsq6ko",
+    "ChIJ8zVqeOWLpzER48xaQ24ALmk",
     "ChIJa3HTAgCTpzERfCzlCBCtx_8",
     "ChIJz-FucgSNpzERjZlTcooFwcY",
     "ChIJF51T3SwlCDERZHJJPo-0tZQ",
@@ -187,21 +199,189 @@
     "ChIJk8Lp8MmNpzERTG_Ze_CHtp0",
     "ChIJcSDG-fqWpzERQkkxuLWDUyU",
     "ChIJ0R95YniTpzER8HfwfZ2aMZI",
-    "ChIJEXpOynGNpzER-yD5vqjo9-E",
-    "ChIJ3dQhoLaNpzERqM9Gs6xd4AM",
-    "ChIJYTrzAAAfCDERG_yE2rqONeU",
-    "ChIJXdMTUS2NpzERuJOSI2dW-zA",
-    "ChIJfQAdSg2NpzEREkgYHVPn5dE",
-    "ChIJtePCImGLpzER70_qwXv_noQ",
-    "ChIJlSRlw5KNpzER9K0k_h7wn_A",
-    "ChIJ17LlPYaNpzERY0rp_hDIF7E",
-    "ChIJh4tQxoeMpzERnVXCmClthfI",
-    "ChIJ-y3_pUSLpzERdA_J9w9GuiM",
-    "ChIJM7ZmjUmNpzERLAWS1d-uWFA",
-    "ChIJeaUPhUuNpzERsYgZr-tG9Hw",
-    "ChIJhwi1TFqTpzERiZQmfO7PxUY"
+    "ChIJEXpOynGNpzER-yD5vqjo9-E"
   ],
   "history": [
+    {
+      "date": "2026-12-19",
+      "placeId": "ChIJoeqegKKWpzER3bN1bSxK1n4",
+      "placeName": "Chùa Sùng Đức",
+      "results": {
+        "facebookVideo": {
+          "id": "1709988707248787"
+        },
+        "instagramReel": {
+          "id": "18142620814795352"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "placeId": "ChIJL3-4s1GMpzER_eOIkH6lzQU",
+      "placeName": "Guan Di Temple",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122138215047313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18030326885876321"
+        }
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "placeId": "ChIJR0Eq5IeMpzER7hzZw3l9NSw",
+      "placeName": "Sùng Hưng Cổ Tự",
+      "results": {
+        "facebookVideo": {
+          "id": "1030068549574271"
+        },
+        "instagramReel": {
+          "id": "18139719278509407"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "placeId": "ChIJq2ddr5WRpzERGEYb5TieBgs",
+      "placeName": "Quốc Mẫu Hall",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122138214159313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18134224037305116"
+        }
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "placeId": "ChIJb94_UYaMpzERLROoXapH5lI",
+      "placeName": "Dinh Bà Thủy Long Thánh Mẫu",
+      "results": {
+        "facebookVideo": {
+          "id": "1874781823567423"
+        },
+        "instagramReel": {
+          "id": "18120615929166670"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "placeId": "ChIJfVqVdoeMpzERX-ZG1WyAvMA",
+      "placeName": "Cao Dai Temple of Phu-Quoc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122138213061313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18169690942715726"
+        }
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "placeId": "ChIJl1Ayn9aNpzERF5-boB6Ec3c",
+      "placeName": "Chùa Hưng Sơn. Phú Quốc",
+      "results": {
+        "facebookVideo": {
+          "id": "41025371630411860"
+        },
+        "instagramReel": {
+          "id": "18134760385871903"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "placeId": "ChIJcUfuO36MpzER-YtnHO2vDD0",
+      "placeName": "Hung Quoc Tu Pagoda",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122138212155313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18213708766323750"
+        }
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "placeId": "ChIJi0veCZmLpzER_TFGrkrELl8",
+      "placeName": "Hung Nhi Son Pagoda",
+      "results": {
+        "facebookVideo": {
+          "id": "1737182681259505"
+        },
+        "instagramReel": {
+          "id": "17889337479626755"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "placeId": "ChIJgQRYpz-MpzER_PdUT7NFsIM",
+      "placeName": "Su Muon Pagoda",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122138210853313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18102944891392930"
+        }
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "placeId": "ChIJCzimRUaRpzER1jlvynsq6ko",
+      "placeName": "Hộ Quốc Temple",
+      "results": {
+        "facebookVideo": {
+          "id": "1224781833215635"
+        },
+        "instagramReel": {
+          "id": "18137708263783457"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "placeId": "ChIJ8zVqeOWLpzER48xaQ24ALmk",
+      "placeName": "MIEN TRUNG Beach House",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122138209581313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17921866329489542"
+        }
+      }
+    },
     {
       "date": "2026-12-18",
       "placeId": "ChIJa3HTAgCTpzERfCzlCBCtx_8",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "id": "18003731373044852"
-        }
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "placeId": "ChIJ3dQhoLaNpzERqM9Gs6xd4AM",
-      "placeName": "Highlands Coffee Nguyễn Trung Trực - Phú Quốc",
-      "results": {
-        "facebookVideo": {
-          "id": "1644900369916175"
-        },
-        "instagramReel": {
-          "id": "18136539361687163"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "placeId": "ChIJYTrzAAAfCDERG_yE2rqONeU",
-      "placeName": "Chill Bistro",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136090825313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18109205111367313"
-        }
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "placeId": "ChIJXdMTUS2NpzERuJOSI2dW-zA",
-      "placeName": "DEER CAFE",
-      "results": {
-        "facebookVideo": {
-          "id": "1158957866877727"
-        },
-        "instagramReel": {
-          "id": "18031235975699779"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "placeId": "ChIJfQAdSg2NpzEREkgYHVPn5dE",
-      "placeName": "Hi Coffee - 11 Trần Hưng Đạo - Phú Quốc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136089715313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17919955602542925"
-        }
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "placeId": "ChIJtePCImGLpzER70_qwXv_noQ",
-      "placeName": "Đảo Hải Sản | Seafood Restaurant · 해산물 · Рестораны Phú Quốc",
-      "results": {
-        "facebookVideo": {
-          "id": "1428052480402419"
-        },
-        "instagramReel": {
-          "id": "17969640753216060"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "placeId": "ChIJlSRlw5KNpzER9K0k_h7wn_A",
-      "placeName": "thì là",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122135934039313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18130108307316655"
-        }
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "placeId": "ChIJ17LlPYaNpzERY0rp_hDIF7E",
-      "placeName": "MYLA SEAFOOD",
-      "results": {
-        "facebookVideo": {
-          "id": "1616980993062669"
-        },
-        "instagramReel": {
-          "id": "18118285052145904"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "placeId": "ChIJh4tQxoeMpzERnVXCmClthfI",
-      "placeName": "Huong Bien Restaurant - Vietnamese Cuisine & Seafood",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122135932959313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18105444050633943"
-        }
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "placeId": "ChIJ-y3_pUSLpzERdA_J9w9GuiM",
-      "placeName": "FUSION Treats Restaurant",
-      "results": {
-        "facebookVideo": {
-          "id": "1782064239549242"
-        },
-        "instagramReel": {
-          "id": "18106076255175756"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "placeId": "ChIJM7ZmjUmNpzERLAWS1d-uWFA",
-      "placeName": "NINH KITCHEN - VIETNAMESE CUISINE",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122135931735313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18113822675579771"
-        }
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "placeId": "ChIJeaUPhUuNpzERsYgZr-tG9Hw",
-      "placeName": "Chợ đêm Phú Quốc",
-      "results": {
-        "facebookVideo": {
-          "id": "1340263404852969"
-        },
-        "instagramReel": {
-          "id": "18083247698403606"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "placeId": "ChIJhwi1TFqTpzERiZQmfO7PxUY",
-      "placeName": "Rooty Trip Phú Quốc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122135930673313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18124178953961557"
         }
       }
     }
