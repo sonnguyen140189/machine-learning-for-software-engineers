@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists keep walking past this. The Cao Dai Temple on Đường Nguyễn Trãi is one of the most visually striking buildings in Phu Quoc. Free to enter. Quiet on most mornings. The color work inside stops you mid-step. Most visitors never make it here because the beaches pull them away first. Add 20 minutes to your itinerary. You won't regret it. Save this for your Phu Quoc trip.",
+    "video_caption": "Walk through the gates of the Cao Dai Temple and the colors hit you immediately. Free entry, almost no crowds, and unlike anything else on the island. This is Phu Quoc beyond the beach.",
+    "first_comment": "#PhuQuoc #PhuQuocTemple #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Tourists keep walking past this temple. Free entry. Zero crowds. The Cao Dai Temple is 20 minutes well spent. Tag your travel buddy.",
+    "video_caption": "Free entry. Empty courtyard. Colors you didn't expect. The Cao Dai Temple on Phu Quoc hits different.",
+    "hashtags": "#PhuQuocTemple #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Phu Quoc spot tourists walk straight past. Free entry, no crowds. #PhuQuoc #PhuQuocTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this.",
+    "scenes": [
+      "Exterior gate, full temple facade revealed",
+      "Slow pan across vivid facade details",
+      "Wide shot of empty courtyard",
+      "Close-up of ornate altar interior",
+      "Visitor standing silently, taking it in"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists keep walking past this. Sùng Hưng Cổ Tự sits right on Đường Trần Hưng Đạo and most visitors never stop. One of the oldest Chinese Buddhist temples on the island. Red lanterns, incense smoke, hand-carved altars. Free to enter. Zero crowds at 8am. Phu Quoc has beaches everywhere. Places like this are rarer. Save this for your Phu Quoc trip.",
+    "video_caption": "Red lanterns. Incense rising. Zero tourists. Sùng Hưng Cổ Tự is steps from the main road and almost nobody stops. Free entry. Go early.",
+    "first_comment": "#PhuQuoc #PhuQuocTemple #VisitVietnam #TravelTips #ThingsToDoPhuQuoc #VietnamTemple #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "Tourists keep walking past Sùng Hưng Cổ Tự. Free entry. No crowds at 8am. One of Phu Quoc's oldest temples. Save this.",
+    "video_caption": "Incense, red lanterns, empty courtyards. Sùng Hưng Cổ Tự at 8am hits different. Free. Right off the main road.",
+    "hashtags": "#PhuQuocTemple #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #HiddenPhuQuoc #VisitVietnam #BuddhistTemple"
+  },
+  "tiktok": {
+    "caption": "Nobody stops here and that's wild. Sùng Hưng Cổ Tự, free entry, zero crowds. #PhuQuoc #VietnamTravel #PhuQuocTips #TempleOfTheDay"
+  },
+  "video_script": {
+    "hook": "Tourists walk right past this.",
+    "scenes": [
+      "Exterior gate, red lanterns swaying",
+      "Slow push through temple entrance",
+      "Incense smoke curling over altars",
+      "Close-up: hand-carved wooden shrine",
+      "Wide shot: empty courtyard, 8am light"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

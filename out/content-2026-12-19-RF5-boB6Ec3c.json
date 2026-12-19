@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place genuinely slows you down. Chùa Hưng Sơn sits quiet while the rest of Phu Quoc rushes past. No crowds. No vendors. Just incense, still air, and that specific kind of silence that resets something in you. Rated 4.8 stars and barely on the tourist radar. Go early morning. Stay longer than you plan to. Save this for your Phu Quoc trip.",
+    "video_caption": "Morning light hitting the temple roof at Chùa Hưng Sơn. Incense curling up. Zero crowds. This is Phu Quoc at its quietest. 4.8 stars and most tourists walk right past it.",
+    "first_comment": "#PhuQuoc #PhuQuocTemple #VisitVietnam #PhuQuocTips #TravelVietnam"
+  },
+  "instagram": {
+    "caption": "Phu Quoc that actually slows your brain down. Chùa Hưng Sơn. 4.8 stars. Almost no one here. Go early. Tag your travel buddy.",
+    "video_caption": "Silent temple. Incense smoke. No tour groups. Chùa Hưng Sơn is Phu Quoc's reset button.",
+    "hashtags": "#PhuQuocTemple #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #VisitVietnam #BuddhismTravel"
+  },
+  "tiktok": {
+    "caption": "Phu Quoc has a quiet side. Chùa Hưng Sơn hits different at 7am. #PhuQuoc #VietnamTravel #TravelTips #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "Phu Quoc that fixes burnout.",
+    "scenes": [
+      "Slow push into temple gate, dawn light",
+      "Incense sticks burning, smoke rising",
+      "Empty courtyard, no tourists in frame",
+      "Close-up of ornate roof detail",
+      "Visitor seated, eyes closed, still"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

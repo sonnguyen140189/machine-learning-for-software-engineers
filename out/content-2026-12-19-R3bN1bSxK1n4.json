@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.4 stars. 118 reviews. And most tourists walk right past Chùa Sùng Đức without a second glance.\n\nThis Buddhist temple sits in Khu 1, Phú Quốc, and delivers the kind of quiet that the beach bars can't. Incense, ornate rooftops, and almost zero crowds on a weekday morning.\n\nWear covered shoulders and knees. Go early. Leave your beach pace at the gate.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Walking into Chùa Sùng Đức at dawn. Incense smoke rising, gold details catching the light, and not another tourist in sight. This is the Phu Quoc the resort brochures skip.",
+    "first_comment": "#PhuQuoc #PhuQuocTemple #VisitVietnam #PhuQuocTips #ThingsToDoPhuQuoc"
+  },
+  "instagram": {
+    "caption": "4.4 stars, 118 reviews, zero crowds. Chùa Sùng Đức is Phu Quoc at its quietest.\n\nTag your travel buddy.",
+    "video_caption": "Incense, gold rooftops, no tour groups. Chùa Sùng Đức hits different at 7am.",
+    "hashtags": "#PhuQuocTemple #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #VisitVietnam #BuddhismTravel"
+  },
+  "tiktok": {
+    "caption": "4.4 stars and tourists keep skipping it. Chùa Sùng Đức, Phu Quoc. Go early. #PhuQuoc #PhuQuocTips #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.4★. 118 reviews. Zero tourists.",
+    "scenes": [
+      "Exterior gate: ornate roof details, morning light",
+      "Slow push through entrance, incense smoke rising",
+      "Wide shot: empty courtyard, golden shrines",
+      "Close-up: intricate carvings, vivid paint",
+      "Single worshipper, candles lit, total calm"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

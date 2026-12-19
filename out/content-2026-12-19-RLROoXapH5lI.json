@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you wandered off Võ Thị Sáu and found this.\n\nDinh Bà Thủy Long Thánh Mẫu sits at 44 Võ Thị Sáu, Khu 1, and most tourists walk straight past it. A working temple. Incense burning. Locals praying. 4.5 stars from 313 reviews and zero influencer crowds.\n\nPhu Quoc isn't just beaches. Save this for your trip.",
+    "video_caption": "Incense smoke, red lanterns, real local life. Dinh Bà Thủy Long Thánh Mẫu on Võ Thị Sáu is the side of Phu Quoc nobody puts on a postcard. 4.5 stars, 313 reviews, completely crowd-free. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocTemple #ThingsToDoPhuQuoc #VisitVietnam #VietnamTravel #PhuQuocTips #CultureTravel"
+  },
+  "instagram": {
+    "caption": "POV: wrong turn. Found this.\n\nDinh Bà Thủy Long Thánh Mẫu. 4.5★, 313 reviews, zero tourist crowds. Save this for Phu Quoc.",
+    "video_caption": "Incense. Red lanterns. No tour groups. Dinh Bà Thủy Long Thánh Mẫu hits different. Tag someone who needs this.",
+    "hashtags": "#PhuQuocTemple #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #CultureVietnam #VisitVietnam"
+  },
+  "tiktok": {
+    "caption": "Took a wrong turn in Phu Quoc. Found Dinh Bà Thủy Long Thánh Mẫu. 4.5★, no crowds. Don't skip this. #PhuQuoc #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "POV: you found this by accident.",
+    "scenes": [
+      "Street sign: 44 Võ Thị Sáu appears",
+      "Temple gate fills the frame",
+      "Incense smoke rises, slow pan up",
+      "Locals praying, unaware of camera",
+      "Close-up: red lanterns, gold lettering",
+      "Wide shot: empty courtyard, golden hour"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

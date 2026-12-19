@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists walk right past this. Quốc Mẫu Hall sits inside Thiền viện Trúc Lâm Hộ Quốc, one of Phu Quoc's most serene temple complexes. Zero crowds. Zero noise. Just incense, gilded detail, and a stillness you don't find at the main sites. Most visitors never leave the beach strip. This is what they miss. Save this for your Phu Quoc trip.",
+    "video_caption": "Stepping inside Quốc Mẫu Hall at Thiền viện Trúc Lâm Hộ Quốc. Incense smoke, golden shrines, complete silence. This is Phu Quoc most tourists never see. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocTemple #VisitVietnam #TravelTips #ThingsToDoPhuQuoc"
+  },
+  "instagram": {
+    "caption": "Locals don't post about Quốc Mẫu Hall. You won't find it on the resort maps. Find it anyway. Share with someone planning Vietnam.",
+    "video_caption": "Inside Thiền viện Trúc Lâm Hộ Quốc. Gilded shrines. Silence. Phu Quoc's other side.",
+    "hashtags": "#PhuQuocTemple #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #VisitVietnam"
+  },
+  "tiktok": {
+    "caption": "The Phu Quoc temple complex tourists skip entirely. Quốc Mẫu Hall is worth the detour. #PhuQuoc #PhuQuocTips #VietnamTravel #TravelReels"
+  },
+  "video_script": {
+    "hook": "Tourists keep walking past this.",
+    "scenes": [
+      "Approach temple gate through tree-lined path",
+      "Wide shot of Thiền viện Trúc Lâm Hộ Quốc grounds",
+      "Close-up of incense smoke curling upward",
+      "Pan across gilded details inside Quốc Mẫu Hall",
+      "Empty courtyard, no crowds in frame"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

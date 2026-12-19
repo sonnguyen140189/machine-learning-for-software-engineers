@@ -1,0 +1,522 @@
+{
+  "stamp": "2026-12-19",
+  "items": [
+    {
+      "placeId": "ChIJ8zVqeOWLpzER48xaQ24ALmk",
+      "placeName": "MIEN TRUNG Beach House",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-19-R48xaQ24ALmk-0.jpg",
+        "out/media/2026-12-19-R48xaQ24ALmk-1.jpg",
+        "out/media/2026-12-19-R48xaQ24ALmk-2.jpg",
+        "out/media/2026-12-19-R48xaQ24ALmk-3.jpg",
+        "out/media/2026-12-19-R48xaQ24ALmk-4.jpg",
+        "out/media/2026-12-19-R48xaQ24ALmk-5.jpg",
+        "out/media/2026-12-19-R48xaQ24ALmk-6.jpg",
+        "out/media/2026-12-19-R48xaQ24ALmk-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "EMOTIONAL_HIT",
+        "facebook": {
+          "caption": "This place fixes burnout.\n\nMIEN TRUNG Beach House on Trần Phú sits right where you stop rushing and start actually being on holiday. 4.7 stars from 86 guests who clearly didn't want to leave.\n\nBeach house energy. No pretense. Just the kind of stay you book for a weekend and extend.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Walking into MIEN TRUNG Beach House and suddenly the trip actually starts. 4.7 stars. Trần Phú. This is the vibe you flew here for. Save it.",
+          "first_comment": "#PhuQuoc #PhuQuocHotels #VisitVietnam #TravelTips #PhuQuocTips"
+        },
+        "instagram": {
+          "caption": "This place fixes burnout. MIEN TRUNG Beach House, Trần Phú. 4.7★, 86 guests who get it.\n\nTag your travel buddy.",
+          "video_caption": "Dropped bags. Heard the water. MIEN TRUNG Beach House just fixed everything. 4.7★ on Trần Phú.",
+          "hashtags": "#PhuQuocHotels #PhuQuocBeaches #PhuQuocTips #VisitVietnam #VietnamTravel #TravelReels #TravelTips"
+        },
+        "tiktok": {
+          "caption": "The stay that actually resets you. MIEN TRUNG Beach House, Phu Quoc. 4.7★ #PhuQuoc #PhuQuocHotels #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "This place fixes burnout.",
+          "scenes": [
+            "Exterior shot: beach house facade, Trần Phú",
+            "Push open wooden door, natural light floods in",
+            "Pan across room toward sea-facing window",
+            "Slow zoom on 4.7★ review screen",
+            "Feet up, water visible in background"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJCzimRUaRpzER1jlvynsq6ko",
+      "placeName": "Hộ Quốc Temple",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-19-R1jlvynsq6ko-0.jpg",
+        "out/media/2026-12-19-R1jlvynsq6ko-1.jpg",
+        "out/media/2026-12-19-R1jlvynsq6ko-2.jpg",
+        "out/media/2026-12-19-R1jlvynsq6ko-3.jpg",
+        "out/media/2026-12-19-R1jlvynsq6ko-4.jpg",
+        "out/media/2026-12-19-R1jlvynsq6ko-5.jpg",
+        "out/media/2026-12-19-R1jlvynsq6ko-6.jpg",
+        "out/media/2026-12-19-R1jlvynsq6ko-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-19-R1jlvynsq6ko.mp4",
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you turn a corner in Phu Quoc and suddenly you're standing in front of this. Hộ Quốc Temple sits on a hillside with nothing but jungle and sea behind it. 4.7 stars across 1,559 reviews. Zero crowds when you go early. Bring water, wear covered shoulders, and go slow. Save this for your Phu Quoc trip.",
+          "video_caption": "Walking up to Hộ Quốc Temple at golden hour hits different. Tiered pagodas, incense smoke, ocean in the background. 4.7 stars and most tourists still drive past it. Don't be that tourist.",
+          "first_comment": "#PhuQuoc #PhuQuocTemple #VisitVietnam #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips"
+        },
+        "instagram": {
+          "caption": "POV: wrong turn. Found Hộ Quốc Temple. 4.7 stars, 1,559 reviews, somehow still quiet.\n\nTag your travel buddy.",
+          "video_caption": "Jungle. Incense. Ocean view. Hộ Quốc Temple just changed the whole itinerary.",
+          "hashtags": "#PhuQuocTemple #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #BuddhismTravel"
+        },
+        "tiktok": {
+          "caption": "Took a wrong turn in Phu Quoc. Found Hộ Quốc Temple. 4.7 stars and nobody's here. #PhuQuoc #VietnamTravel #TravelTips #PhuQuocTips"
+        },
+        "video_script": {
+          "hook": "POV: wrong turn. Found this.",
+          "scenes": [
+            "Winding jungle road approaching temple gate",
+            "Wide shot: tiered pagodas against blue sky",
+            "Slow pan across incense urns, smoke rising",
+            "Tilt up to hilltop shrine, ocean visible behind",
+            "Close-up: 4.7 stars, 1,559 reviews on screen"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJgQRYpz-MpzER_PdUT7NFsIM",
+      "placeName": "Su Muon Pagoda",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-19-R_PdUT7NFsIM-0.jpg",
+        "out/media/2026-12-19-R_PdUT7NFsIM-1.jpg",
+        "out/media/2026-12-19-R_PdUT7NFsIM-2.jpg",
+        "out/media/2026-12-19-R_PdUT7NFsIM-3.jpg",
+        "out/media/2026-12-19-R_PdUT7NFsIM-4.jpg",
+        "out/media/2026-12-19-R_PdUT7NFsIM-5.jpg",
+        "out/media/2026-12-19-R_PdUT7NFsIM-6.jpg",
+        "out/media/2026-12-19-R_PdUT7NFsIM-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists keep walking past this. Su Muon Pagoda sits off the main drag and most visitors never find it. No tour buses. No selfie crowds. Just incense smoke, quiet courtyards, and 624 people who rated it 4.4 stars. That gap between the reviews and the foot traffic tells you everything. Add this to your Phu Quoc itinerary before the algorithm does it for you. Save this for your Phu Quoc trip.",
+          "video_caption": "Stepping inside Su Muon Pagoda while the rest of Phu Quoc queues at the cable car. Zero crowds. All atmosphere. This is the one locals don't post about.",
+          "first_comment": "#PhuQuoc #PhuQuocTemple #VisitVietnam #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips"
+        },
+        "instagram": {
+          "caption": "Locals don't post about Su Muon Pagoda. 4.4 stars, 624 reviews, zero tour buses. Go before that changes. Save this.",
+          "video_caption": "624 reviews. Still no crowds. Su Muon Pagoda is doing something right. Tag your travel buddy.",
+          "hashtags": "#PhuQuocTemple #PhuQuocTips #PhuQuocTravel #VietnamTravel #ThingsToDoPhuQuoc #TravelReels #TravelTips"
+        },
+        "tiktok": {
+          "caption": "The pagoda in Phu Quoc with 624 reviews and zero tourist crowds. How. #PhuQuoc #PhuQuocTips #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "Locals don't post this.",
+          "scenes": [
+            "Exterior gate of Su Muon Pagoda, no crowds",
+            "Slow push through incense smoke at entrance",
+            "Wide shot of empty courtyard, golden light",
+            "Close-up: offering bowls, flickering candles",
+            "Tourist hotspot visible in distance, contrast shot"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJi0veCZmLpzER_TFGrkrELl8",
+      "placeName": "Hung Nhi Son Pagoda",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-19-R_TFGrkrELl8-0.jpg",
+        "out/media/2026-12-19-R_TFGrkrELl8-1.jpg",
+        "out/media/2026-12-19-R_TFGrkrELl8-2.jpg",
+        "out/media/2026-12-19-R_TFGrkrELl8-3.jpg",
+        "out/media/2026-12-19-R_TFGrkrELl8-4.jpg",
+        "out/media/2026-12-19-R_TFGrkrELl8-5.jpg",
+        "out/media/2026-12-19-R_TFGrkrELl8-6.jpg",
+        "out/media/2026-12-19-R_TFGrkrELl8-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-19-R_TFGrkrELl8.mp4",
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists keep walking past this. Hung Nhi Son Pagoda sits quietly in Phu Quoc while the crowds head straight to the beaches. 4.6 stars. 61 reviews. Almost no foreigners. The incense, the silence, the dragon carvings, this is a side of the island most visitors never see. Add it to your itinerary before everyone else does. Save this for your Phu Quoc trip.",
+          "video_caption": "Dragon carvings, burning incense, zero tour groups. Hung Nhi Son Pagoda is the Phu Quoc stop nobody told you about. 4.6 stars and almost no foreign visitors. Go early.",
+          "first_comment": "#PhuQuoc #PhuQuocTemple #VisitVietnam #TravelTips #ThingsToDoPhuQuoc"
+        },
+        "instagram": {
+          "caption": "Locals don't post about Hung Nhi Son Pagoda. 4.6★, 61 reviews, zero tour buses. Save this for your Phu Quoc trip.",
+          "video_caption": "Incense smoke. Dragon carvings. No crowds. Hung Nhi Son Pagoda hits different when you're the only visitor there.",
+          "hashtags": "#PhuQuocTemple #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #VisitVietnam"
+        },
+        "tiktok": {
+          "caption": "The Phu Quoc temple tourists walk straight past. 4.6★ and nobody's here. #PhuQuoc #PhuQuocTips #VietnamTravel #TempleOfTheDay"
+        },
+        "video_script": {
+          "hook": "Tourists keep walking past this.",
+          "scenes": [
+            "Pan up ornate pagoda entrance gate",
+            "Close-up: incense sticks burning slowly",
+            "Wide shot: empty courtyard, no tourists",
+            "Track along painted dragon carvings",
+            "Handheld walk through inner prayer hall"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJcUfuO36MpzER-YtnHO2vDD0",
+      "placeName": "Hung Quoc Tu Pagoda",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-19-R-YtnHO2vDD0-0.jpg",
+        "out/media/2026-12-19-R-YtnHO2vDD0-1.jpg",
+        "out/media/2026-12-19-R-YtnHO2vDD0-2.jpg",
+        "out/media/2026-12-19-R-YtnHO2vDD0-3.jpg",
+        "out/media/2026-12-19-R-YtnHO2vDD0-4.jpg",
+        "out/media/2026-12-19-R-YtnHO2vDD0-5.jpg",
+        "out/media/2026-12-19-R-YtnHO2vDD0-6.jpg",
+        "out/media/2026-12-19-R-YtnHO2vDD0-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists keep walking past this. Hung Quoc Tu Pagoda sits on Nguyễn Trung Trực and most visitors never stop. Incense smoke, painted dragons, absolute quiet in the middle of Phu Quoc. No entry fee. No crowd. Just one of those places that reminds you why slow travel wins. Add it between beach days. Save this for your Phu Quoc trip.",
+          "video_caption": "Step inside Hung Quoc Tu Pagoda and the noise just stops. Dragons carved in red and gold. Incense curling toward the ceiling. This is the Phu Quoc most people fly home without seeing.",
+          "first_comment": "#PhuQuoc #PhuQuocTemple #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel #ThingsToDoPhuQuoc"
+        },
+        "instagram": {
+          "caption": "Tourists keep walking past this. Hung Quoc Tu Pagoda. No fee. No crowd. Just stillness. Save this for your Phu Quoc trip.",
+          "video_caption": "Red dragons. Incense smoke. Zero tourists. Hung Quoc Tu Pagoda is the Phu Quoc pause you didn't plan for.",
+          "hashtags": "#PhuQuocTemple #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocHidden"
+        },
+        "tiktok": {
+          "caption": "The pagoda tourists skip in Phu Quoc. Free entry. Zero crowds. Go. #PhuQuoc #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "Locals don't post about this.",
+          "scenes": [
+            "Exterior gate: red pillars, carved roof",
+            "Slow push through entrance doors",
+            "Close-up: incense sticks burning",
+            "Tilt up: gold dragon detail on altar",
+            "Wide shot: empty courtyard, no tourists"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJl1Ayn9aNpzERF5-boB6Ec3c",
+      "placeName": "Chùa Hưng Sơn. Phú Quốc",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-19-RF5-boB6Ec3c-0.jpg",
+        "out/media/2026-12-19-RF5-boB6Ec3c-1.jpg",
+        "out/media/2026-12-19-RF5-boB6Ec3c-2.jpg",
+        "out/media/2026-12-19-RF5-boB6Ec3c-3.jpg",
+        "out/media/2026-12-19-RF5-boB6Ec3c-4.jpg",
+        "out/media/2026-12-19-RF5-boB6Ec3c-5.jpg",
+        "out/media/2026-12-19-RF5-boB6Ec3c-6.jpg",
+        "out/media/2026-12-19-RF5-boB6Ec3c-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-19-RF5-boB6Ec3c.mp4",
+      "content": {
+        "hookArchetype": "EMOTIONAL_HIT",
+        "facebook": {
+          "caption": "This place genuinely slows you down. Chùa Hưng Sơn sits quiet while the rest of Phu Quoc rushes past. No crowds. No vendors. Just incense, still air, and that specific kind of silence that resets something in you. Rated 4.8 stars and barely on the tourist radar. Go early morning. Stay longer than you plan to. Save this for your Phu Quoc trip.",
+          "video_caption": "Morning light hitting the temple roof at Chùa Hưng Sơn. Incense curling up. Zero crowds. This is Phu Quoc at its quietest. 4.8 stars and most tourists walk right past it.",
+          "first_comment": "#PhuQuoc #PhuQuocTemple #VisitVietnam #PhuQuocTips #TravelVietnam"
+        },
+        "instagram": {
+          "caption": "Phu Quoc that actually slows your brain down. Chùa Hưng Sơn. 4.8 stars. Almost no one here. Go early. Tag your travel buddy.",
+          "video_caption": "Silent temple. Incense smoke. No tour groups. Chùa Hưng Sơn is Phu Quoc's reset button.",
+          "hashtags": "#PhuQuocTemple #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #VisitVietnam #BuddhismTravel"
+        },
+        "tiktok": {
+          "caption": "Phu Quoc has a quiet side. Chùa Hưng Sơn hits different at 7am. #PhuQuoc #VietnamTravel #TravelTips #PhuQuocTips"
+        },
+        "video_script": {
+          "hook": "Phu Quoc that fixes burnout.",
+          "scenes": [
+            "Slow push into temple gate, dawn light",
+            "Incense sticks burning, smoke rising",
+            "Empty courtyard, no tourists in frame",
+            "Close-up of ornate roof detail",
+            "Visitor seated, eyes closed, still"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJfVqVdoeMpzERX-ZG1WyAvMA",
+      "placeName": "Cao Dai Temple of Phu-Quoc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-19-RX-ZG1WyAvMA-0.jpg",
+        "out/media/2026-12-19-RX-ZG1WyAvMA-1.jpg",
+        "out/media/2026-12-19-RX-ZG1WyAvMA-2.jpg",
+        "out/media/2026-12-19-RX-ZG1WyAvMA-3.jpg",
+        "out/media/2026-12-19-RX-ZG1WyAvMA-4.jpg",
+        "out/media/2026-12-19-RX-ZG1WyAvMA-5.jpg",
+        "out/media/2026-12-19-RX-ZG1WyAvMA-6.jpg",
+        "out/media/2026-12-19-RX-ZG1WyAvMA-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists keep walking past this. The Cao Dai Temple on Đường Nguyễn Trãi is one of the most visually striking buildings in Phu Quoc. Free to enter. Quiet on most mornings. The color work inside stops you mid-step. Most visitors never make it here because the beaches pull them away first. Add 20 minutes to your itinerary. You won't regret it. Save this for your Phu Quoc trip.",
+          "video_caption": "Walk through the gates of the Cao Dai Temple and the colors hit you immediately. Free entry, almost no crowds, and unlike anything else on the island. This is Phu Quoc beyond the beach.",
+          "first_comment": "#PhuQuoc #PhuQuocTemple #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Tourists keep walking past this temple. Free entry. Zero crowds. The Cao Dai Temple is 20 minutes well spent. Tag your travel buddy.",
+          "video_caption": "Free entry. Empty courtyard. Colors you didn't expect. The Cao Dai Temple on Phu Quoc hits different.",
+          "hashtags": "#PhuQuocTemple #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "Phu Quoc spot tourists walk straight past. Free entry, no crowds. #PhuQuoc #PhuQuocTips #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "Locals don't post about this.",
+          "scenes": [
+            "Exterior gate, full temple facade revealed",
+            "Slow pan across vivid facade details",
+            "Wide shot of empty courtyard",
+            "Close-up of ornate altar interior",
+            "Visitor standing silently, taking it in"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJb94_UYaMpzERLROoXapH5lI",
+      "placeName": "Dinh Bà Thủy Long Thánh Mẫu",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-19-RLROoXapH5lI-0.jpg",
+        "out/media/2026-12-19-RLROoXapH5lI-1.jpg",
+        "out/media/2026-12-19-RLROoXapH5lI-2.jpg",
+        "out/media/2026-12-19-RLROoXapH5lI-3.jpg",
+        "out/media/2026-12-19-RLROoXapH5lI-4.jpg",
+        "out/media/2026-12-19-RLROoXapH5lI-5.jpg",
+        "out/media/2026-12-19-RLROoXapH5lI-6.jpg",
+        "out/media/2026-12-19-RLROoXapH5lI-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-19-RLROoXapH5lI.mp4",
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you wandered off Võ Thị Sáu and found this.\n\nDinh Bà Thủy Long Thánh Mẫu sits at 44 Võ Thị Sáu, Khu 1, and most tourists walk straight past it. A working temple. Incense burning. Locals praying. 4.5 stars from 313 reviews and zero influencer crowds.\n\nPhu Quoc isn't just beaches. Save this for your trip.",
+          "video_caption": "Incense smoke, red lanterns, real local life. Dinh Bà Thủy Long Thánh Mẫu on Võ Thị Sáu is the side of Phu Quoc nobody puts on a postcard. 4.5 stars, 313 reviews, completely crowd-free. Tag your travel buddy.",
+          "first_comment": "#PhuQuoc #PhuQuocTemple #ThingsToDoPhuQuoc #VisitVietnam #VietnamTravel #PhuQuocTips #CultureTravel"
+        },
+        "instagram": {
+          "caption": "POV: wrong turn. Found this.\n\nDinh Bà Thủy Long Thánh Mẫu. 4.5★, 313 reviews, zero tourist crowds. Save this for Phu Quoc.",
+          "video_caption": "Incense. Red lanterns. No tour groups. Dinh Bà Thủy Long Thánh Mẫu hits different. Tag someone who needs this.",
+          "hashtags": "#PhuQuocTemple #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #CultureVietnam #VisitVietnam"
+        },
+        "tiktok": {
+          "caption": "Took a wrong turn in Phu Quoc. Found Dinh Bà Thủy Long Thánh Mẫu. 4.5★, no crowds. Don't skip this. #PhuQuoc #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "POV: you found this by accident.",
+          "scenes": [
+            "Street sign: 44 Võ Thị Sáu appears",
+            "Temple gate fills the frame",
+            "Incense smoke rises, slow pan up",
+            "Locals praying, unaware of camera",
+            "Close-up: red lanterns, gold lettering",
+            "Wide shot: empty courtyard, golden hour"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJq2ddr5WRpzERGEYb5TieBgs",
+      "placeName": "Quốc Mẫu Hall",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-19-RGEYb5TieBgs-0.jpg",
+        "out/media/2026-12-19-RGEYb5TieBgs-1.jpg",
+        "out/media/2026-12-19-RGEYb5TieBgs-2.jpg",
+        "out/media/2026-12-19-RGEYb5TieBgs-3.jpg",
+        "out/media/2026-12-19-RGEYb5TieBgs-4.jpg",
+        "out/media/2026-12-19-RGEYb5TieBgs-5.jpg",
+        "out/media/2026-12-19-RGEYb5TieBgs-6.jpg",
+        "out/media/2026-12-19-RGEYb5TieBgs-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists walk right past this. Quốc Mẫu Hall sits inside Thiền viện Trúc Lâm Hộ Quốc, one of Phu Quoc's most serene temple complexes. Zero crowds. Zero noise. Just incense, gilded detail, and a stillness you don't find at the main sites. Most visitors never leave the beach strip. This is what they miss. Save this for your Phu Quoc trip.",
+          "video_caption": "Stepping inside Quốc Mẫu Hall at Thiền viện Trúc Lâm Hộ Quốc. Incense smoke, golden shrines, complete silence. This is Phu Quoc most tourists never see. Tag your travel buddy.",
+          "first_comment": "#PhuQuoc #PhuQuocTemple #VisitVietnam #TravelTips #ThingsToDoPhuQuoc"
+        },
+        "instagram": {
+          "caption": "Locals don't post about Quốc Mẫu Hall. You won't find it on the resort maps. Find it anyway. Share with someone planning Vietnam.",
+          "video_caption": "Inside Thiền viện Trúc Lâm Hộ Quốc. Gilded shrines. Silence. Phu Quoc's other side.",
+          "hashtags": "#PhuQuocTemple #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #VisitVietnam"
+        },
+        "tiktok": {
+          "caption": "The Phu Quoc temple complex tourists skip entirely. Quốc Mẫu Hall is worth the detour. #PhuQuoc #PhuQuocTips #VietnamTravel #TravelReels"
+        },
+        "video_script": {
+          "hook": "Tourists keep walking past this.",
+          "scenes": [
+            "Approach temple gate through tree-lined path",
+            "Wide shot of Thiền viện Trúc Lâm Hộ Quốc grounds",
+            "Close-up of incense smoke curling upward",
+            "Pan across gilded details inside Quốc Mẫu Hall",
+            "Empty courtyard, no crowds in frame"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJR0Eq5IeMpzER7hzZw3l9NSw",
+      "placeName": "Sùng Hưng Cổ Tự",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-19-R7hzZw3l9NSw-0.jpg",
+        "out/media/2026-12-19-R7hzZw3l9NSw-1.jpg",
+        "out/media/2026-12-19-R7hzZw3l9NSw-2.jpg",
+        "out/media/2026-12-19-R7hzZw3l9NSw-3.jpg",
+        "out/media/2026-12-19-R7hzZw3l9NSw-4.jpg",
+        "out/media/2026-12-19-R7hzZw3l9NSw-5.jpg",
+        "out/media/2026-12-19-R7hzZw3l9NSw-6.jpg",
+        "out/media/2026-12-19-R7hzZw3l9NSw-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-19-R7hzZw3l9NSw.mp4",
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists keep walking past this. Sùng Hưng Cổ Tự sits right on Đường Trần Hưng Đạo and most visitors never stop. One of the oldest Chinese Buddhist temples on the island. Red lanterns, incense smoke, hand-carved altars. Free to enter. Zero crowds at 8am. Phu Quoc has beaches everywhere. Places like this are rarer. Save this for your Phu Quoc trip.",
+          "video_caption": "Red lanterns. Incense rising. Zero tourists. Sùng Hưng Cổ Tự is steps from the main road and almost nobody stops. Free entry. Go early.",
+          "first_comment": "#PhuQuoc #PhuQuocTemple #VisitVietnam #TravelTips #ThingsToDoPhuQuoc #VietnamTemple #PhuQuocTips"
+        },
+        "instagram": {
+          "caption": "Tourists keep walking past Sùng Hưng Cổ Tự. Free entry. No crowds at 8am. One of Phu Quoc's oldest temples. Save this.",
+          "video_caption": "Incense, red lanterns, empty courtyards. Sùng Hưng Cổ Tự at 8am hits different. Free. Right off the main road.",
+          "hashtags": "#PhuQuocTemple #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #HiddenPhuQuoc #VisitVietnam #BuddhistTemple"
+        },
+        "tiktok": {
+          "caption": "Nobody stops here and that's wild. Sùng Hưng Cổ Tự, free entry, zero crowds. #PhuQuoc #VietnamTravel #PhuQuocTips #TempleOfTheDay"
+        },
+        "video_script": {
+          "hook": "Tourists walk right past this.",
+          "scenes": [
+            "Exterior gate, red lanterns swaying",
+            "Slow push through temple entrance",
+            "Incense smoke curling over altars",
+            "Close-up: hand-carved wooden shrine",
+            "Wide shot: empty courtyard, 8am light"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJL3-4s1GMpzER_eOIkH6lzQU",
+      "placeName": "Guan Di Temple",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-19-R_eOIkH6lzQU-0.jpg",
+        "out/media/2026-12-19-R_eOIkH6lzQU-1.jpg",
+        "out/media/2026-12-19-R_eOIkH6lzQU-2.jpg",
+        "out/media/2026-12-19-R_eOIkH6lzQU-3.jpg",
+        "out/media/2026-12-19-R_eOIkH6lzQU-4.jpg",
+        "out/media/2026-12-19-R_eOIkH6lzQU-5.jpg",
+        "out/media/2026-12-19-R_eOIkH6lzQU-6.jpg",
+        "out/media/2026-12-19-R_eOIkH6lzQU-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists keep walking past this. Guan Di Temple sits on Đường Trần Hưng Đạo and most visitors never stop. A working Chinese temple in the middle of Phu Quoc, incense burning, red lanterns overhead, completely free to enter. 61 reviews and almost zero foot traffic from foreigners. That ratio tells you everything. Save this for your Phu Quoc trip.",
+          "video_caption": "Incense smoke, red lanterns, the smell of cedar wood. Guan Di Temple is steps from the main road and almost every tourist walks straight past it. Don't.",
+          "first_comment": "#PhuQuoc #PhuQuocTemple #ThingsToDoPhuQuoc #VisitVietnam #VietnamTravel #PhuQuocTips #CultureTravel"
+        },
+        "instagram": {
+          "caption": "Locals don't post about Guan Di Temple. Incense, red lanterns, zero tourist crowds. Free to enter. Save this.",
+          "video_caption": "Red lanterns. Incense rising. No tour groups. Guan Di Temple is right off the main road. Walk in.",
+          "hashtags": "#PhuQuocTemple #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #CultureVietnam #HiddenPhuQuoc #ThingsToDoPhuQuoc"
+        },
+        "tiktok": {
+          "caption": "Walked past this 3x before finally stopping. Guan Di Temple, Phu Quoc. Free entry. No crowds. #PhuQuoc #PhuQuocTips #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "Tourists walk past this daily.",
+          "scenes": [
+            "Exterior shot: red gate, lanterns swaying",
+            "Push through entrance, incense smoke rises",
+            "Close-up: offerings on the altar",
+            "Wide shot: empty courtyard, no crowds",
+            "Slow pan across carved deity statues"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJoeqegKKWpzER3bN1bSxK1n4",
+      "placeName": "Chùa Sùng Đức",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-19-R3bN1bSxK1n4-0.jpg",
+        "out/media/2026-12-19-R3bN1bSxK1n4-1.jpg",
+        "out/media/2026-12-19-R3bN1bSxK1n4-2.jpg",
+        "out/media/2026-12-19-R3bN1bSxK1n4-3.jpg",
+        "out/media/2026-12-19-R3bN1bSxK1n4-4.jpg",
+        "out/media/2026-12-19-R3bN1bSxK1n4-5.jpg",
+        "out/media/2026-12-19-R3bN1bSxK1n4-6.jpg",
+        "out/media/2026-12-19-R3bN1bSxK1n4-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-19-R3bN1bSxK1n4.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.4 stars. 118 reviews. And most tourists walk right past Chùa Sùng Đức without a second glance.\n\nThis Buddhist temple sits in Khu 1, Phú Quốc, and delivers the kind of quiet that the beach bars can't. Incense, ornate rooftops, and almost zero crowds on a weekday morning.\n\nWear covered shoulders and knees. Go early. Leave your beach pace at the gate.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Walking into Chùa Sùng Đức at dawn. Incense smoke rising, gold details catching the light, and not another tourist in sight. This is the Phu Quoc the resort brochures skip.",
+          "first_comment": "#PhuQuoc #PhuQuocTemple #VisitVietnam #PhuQuocTips #ThingsToDoPhuQuoc"
+        },
+        "instagram": {
+          "caption": "4.4 stars, 118 reviews, zero crowds. Chùa Sùng Đức is Phu Quoc at its quietest.\n\nTag your travel buddy.",
+          "video_caption": "Incense, gold rooftops, no tour groups. Chùa Sùng Đức hits different at 7am.",
+          "hashtags": "#PhuQuocTemple #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #VisitVietnam #BuddhismTravel"
+        },
+        "tiktok": {
+          "caption": "4.4 stars and tourists keep skipping it. Chùa Sùng Đức, Phu Quoc. Go early. #PhuQuoc #PhuQuocTips #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "4.4★. 118 reviews. Zero tourists.",
+          "scenes": [
+            "Exterior gate: ornate roof details, morning light",
+            "Slow push through entrance, incense smoke rising",
+            "Wide shot: empty courtyard, golden shrines",
+            "Close-up: intricate carvings, vivid paint",
+            "Single worshipper, candles lit, total calm"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    }
+  ]
+}

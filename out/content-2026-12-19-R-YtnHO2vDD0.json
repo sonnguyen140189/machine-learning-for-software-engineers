@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists keep walking past this. Hung Quoc Tu Pagoda sits on Nguyễn Trung Trực and most visitors never stop. Incense smoke, painted dragons, absolute quiet in the middle of Phu Quoc. No entry fee. No crowd. Just one of those places that reminds you why slow travel wins. Add it between beach days. Save this for your Phu Quoc trip.",
+    "video_caption": "Step inside Hung Quoc Tu Pagoda and the noise just stops. Dragons carved in red and gold. Incense curling toward the ceiling. This is the Phu Quoc most people fly home without seeing.",
+    "first_comment": "#PhuQuoc #PhuQuocTemple #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel #ThingsToDoPhuQuoc"
+  },
+  "instagram": {
+    "caption": "Tourists keep walking past this. Hung Quoc Tu Pagoda. No fee. No crowd. Just stillness. Save this for your Phu Quoc trip.",
+    "video_caption": "Red dragons. Incense smoke. Zero tourists. Hung Quoc Tu Pagoda is the Phu Quoc pause you didn't plan for.",
+    "hashtags": "#PhuQuocTemple #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocHidden"
+  },
+  "tiktok": {
+    "caption": "The pagoda tourists skip in Phu Quoc. Free entry. Zero crowds. Go. #PhuQuoc #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this.",
+    "scenes": [
+      "Exterior gate: red pillars, carved roof",
+      "Slow push through entrance doors",
+      "Close-up: incense sticks burning",
+      "Tilt up: gold dragon detail on altar",
+      "Wide shot: empty courtyard, no tourists"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
