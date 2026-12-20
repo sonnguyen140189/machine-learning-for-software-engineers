@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJ63dtv_KNpzERT8Yrx7sqVqs",
+    "ChIJtePCImGLpzER70_qwXv_noQ",
+    "ChIJh4tQxoeMpzERnVXCmClthfI",
+    "ChIJ17LlPYaNpzERY0rp_hDIF7E",
+    "ChIJ3ZgwWLONpzERIM11I5sYgVs",
+    "ChIJw0auYQCNpzER8BCjNBsmIBs",
+    "ChIJBzbuPzwkCDER2xazM7W1GSc",
+    "ChIJq-YgJcuNpzER37aiRi5HfVo",
+    "ChIJBz09gZgfCDERzAyxFBp-iDM",
+    "ChIJQUSIY6yNpzERAxVW7b7Opt0",
+    "ChIJ07kLWwCTpzERMUTHN5TrzFY",
+    "ChIJXQcO2BeLpzERuYoEmJFjuuM",
     "ChIJoeqegKKWpzER3bN1bSxK1n4",
     "ChIJL3-4s1GMpzER_eOIkH6lzQU",
     "ChIJR0Eq5IeMpzER7hzZw3l9NSw",
@@ -187,21 +199,189 @@
     "ChIJCVbqKQCVpzERyNmZl5mrNcU",
     "ChIJfcl6s46NpzERvFpgYpkmGe0",
     "ChIJbYvoSyqNpzER-Damlo13tio",
-    "ChIJixiLeACNpzER0bDJkqmR1Ac",
-    "ChIJj9eeH0-XpzERR3O-7B0rxFo",
-    "ChIJR1rvyAmNpzERHEdIhXDMsII",
-    "ChIJTYin0oCMpzERKNvqd3rCAoQ",
-    "ChIJV-4XtMuNpzERGZ71Xi3iZJA",
-    "ChIJq31LD1-MpzERdIuwa2Bg2ok",
-    "ChIJAz1J0-mNpzERyQ40GMjmouI",
-    "ChIJ06-yPMWNpzERvRqJgvDuNe8",
-    "ChIJKQ4XQIeMpzERd9lt9e6zGUg",
-    "ChIJk8Lp8MmNpzERTG_Ze_CHtp0",
-    "ChIJcSDG-fqWpzERQkkxuLWDUyU",
-    "ChIJ0R95YniTpzER8HfwfZ2aMZI",
-    "ChIJEXpOynGNpzER-yD5vqjo9-E"
+    "ChIJixiLeACNpzER0bDJkqmR1Ac"
   ],
   "history": [
+    {
+      "date": "2026-12-20",
+      "placeId": "ChIJ63dtv_KNpzERT8Yrx7sqVqs",
+      "placeName": "Nage Eatery Phu Quoc",
+      "results": {
+        "facebookVideo": {
+          "id": "1587588023192617"
+        },
+        "instagramReel": {
+          "id": "17981401251138533"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "placeId": "ChIJtePCImGLpzER70_qwXv_noQ",
+      "placeName": "Đảo Hải Sản | Seafood Restaurant · 해산물 · Рестораны Phú Quốc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122138359143313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18127177145077157"
+        }
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "placeId": "ChIJh4tQxoeMpzERnVXCmClthfI",
+      "placeName": "Huong Bien Restaurant - Vietnamese Cuisine & Seafood",
+      "results": {
+        "facebookVideo": {
+          "id": "1698811675276656"
+        },
+        "instagramReel": {
+          "id": "18128323160073782"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "placeId": "ChIJ17LlPYaNpzERY0rp_hDIF7E",
+      "placeName": "MYLA SEAFOOD",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122138358063313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17922148767264728"
+        }
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "placeId": "ChIJ3ZgwWLONpzERIM11I5sYgVs",
+      "placeName": "Massage Phú Quốc - Nhiên Spa | 마사지 | 스파 | Spa Phu Quoc",
+      "results": {
+        "facebookVideo": {
+          "id": "1498314765662283"
+        },
+        "instagramReel": {
+          "id": "18032561912920170"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "placeId": "ChIJw0auYQCNpzER8BCjNBsmIBs",
+      "placeName": "LUA SPA",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122138357025313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18029235614934080"
+        }
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "placeId": "ChIJBzbuPzwkCDER2xazM7W1GSc",
+      "placeName": "Thom Beach Bar",
+      "results": {
+        "facebookVideo": {
+          "id": "2642316176260929"
+        },
+        "instagramReel": {
+          "id": "18657873169029271"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "placeId": "ChIJq-YgJcuNpzER37aiRi5HfVo",
+      "placeName": "Phu Quoc Beach",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122138356011313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17984146596177405"
+        }
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "placeId": "ChIJBz09gZgfCDERzAyxFBp-iDM",
+      "placeName": "Bai Dai beach",
+      "results": {
+        "facebookVideo": {
+          "id": "2788446588236790"
+        },
+        "instagramReel": {
+          "id": "17991701556088277"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "placeId": "ChIJQUSIY6yNpzERAxVW7b7Opt0",
+      "placeName": "Bãi Trường",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122138354931313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17902666332405694"
+        }
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "placeId": "ChIJ07kLWwCTpzERMUTHN5TrzFY",
+      "placeName": "Sonasea Public Beach Bai Truong",
+      "results": {
+        "facebookVideo": {
+          "id": "1136905159351507"
+        },
+        "instagramReel": {
+          "id": "18165079156503294"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "placeId": "ChIJXQcO2BeLpzERuYoEmJFjuuM",
+      "placeName": "Ong Lang beach",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122138353731313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "error": "IG Graph /17841415599286595/media_publish failed: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"error_user_title\":\"Cannot Publish\",\"fbtrace_id\":\"AvwFognLG4YA-5jAq8IrZ5G\"}}"
+        }
+      }
+    },
     {
       "date": "2026-12-19",
       "placeId": "ChIJoeqegKKWpzER3bN1bSxK1n4",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "id": "18114757628002499"
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "placeId": "ChIJj9eeH0-XpzERR3O-7B0rxFo",
-      "placeName": "CÁI MÂM BISTRO",
-      "results": {
-        "facebookVideo": {
-          "id": "1631469081501093"
-        },
-        "instagramReel": {
-          "id": "18185192254440799"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "placeId": "ChIJR1rvyAmNpzERHEdIhXDMsII",
-      "placeName": "Trần Hưng Đạo Bún Quậy Kiến-Xây",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136226989313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18084912299713770"
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "placeId": "ChIJTYin0oCMpzERKNvqd3rCAoQ",
-      "placeName": "Bánh Canh Phụng",
-      "results": {
-        "facebookVideo": {
-          "id": "2129609524333485"
-        },
-        "instagramReel": {
-          "id": "18081845459730300"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "placeId": "ChIJV-4XtMuNpzERGZ71Xi3iZJA",
-      "placeName": "Bánh Mì Sài Gòn - Phú Quốc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136225885313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18115578248092256"
-        }
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "placeId": "ChIJq31LD1-MpzERdIuwa2Bg2ok",
-      "placeName": "Sunset Beach Bar & Restaurant",
-      "results": {
-        "facebookVideo": {
-          "id": "1137972845664201"
-        },
-        "instagramReel": {
-          "id": "18124036667471738"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "placeId": "ChIJAz1J0-mNpzERyQ40GMjmouI",
-      "placeName": "The Cheeky Traveller English Pub & Bar",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136094641313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18124734118961523"
-        }
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "placeId": "ChIJ06-yPMWNpzERvRqJgvDuNe8",
-      "placeName": "Origin 1982 - Speakeasy bar in The last old house (1982)",
-      "results": {
-        "facebookVideo": {
-          "id": "1472374155061051"
-        },
-        "instagramReel": {
-          "id": "18091704605288890"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "placeId": "ChIJKQ4XQIeMpzERd9lt9e6zGUg",
-      "placeName": "House No. 1",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136093759313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18138525004673428"
-        }
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "placeId": "ChIJk8Lp8MmNpzERTG_Ze_CHtp0",
-      "placeName": "Aloha Beach Bar",
-      "results": {
-        "facebookVideo": {
-          "id": "1039189175890063"
-        },
-        "instagramReel": {
-          "id": "18133900225693787"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "placeId": "ChIJcSDG-fqWpzERQkkxuLWDUyU",
-      "placeName": "Premier Village Phu Quoc Resort",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136092829313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18110549270257843"
-        }
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "placeId": "ChIJ0R95YniTpzER8HfwfZ2aMZI",
-      "placeName": "Regent Phu Quoc",
-      "results": {
-        "facebookVideo": {
-          "id": "1192963623404217"
-        },
-        "instagramReel": {
-          "id": "18434936299149992"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "placeId": "ChIJEXpOynGNpzER-yD5vqjo9-E",
-      "placeName": "BUM Cafe & Food",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136091797313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18003731373044852"
         }
       }
     }
