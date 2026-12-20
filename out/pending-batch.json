@@ -1,0 +1,522 @@
+{
+  "stamp": "2026-12-20",
+  "items": [
+    {
+      "placeId": "ChIJXQcO2BeLpzERuYoEmJFjuuM",
+      "placeName": "Ong Lang beach",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-20-RuYoEmJFjuuM-0.jpg",
+        "out/media/2026-12-20-RuYoEmJFjuuM-1.jpg",
+        "out/media/2026-12-20-RuYoEmJFjuuM-2.jpg",
+        "out/media/2026-12-20-RuYoEmJFjuuM-3.jpg",
+        "out/media/2026-12-20-RuYoEmJFjuuM-4.jpg",
+        "out/media/2026-12-20-RuYoEmJFjuuM-5.jpg",
+        "out/media/2026-12-20-RuYoEmJFjuuM-6.jpg",
+        "out/media/2026-12-20-RuYoEmJFjuuM-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "Walked past the main beach signs and found Ong Lang beach instead. No vendors chasing you. No jet ski noise. Just soft sand, calm water, and actual breathing room. If you base yourself in the north of Phu Quoc, this is your beach. 4.1★ across 793 reviews and still nowhere near crowded. Save this for your Phu Quoc trip.",
+          "video_caption": "Walking away from the crowds and landing here. Ong Lang beach in Phu Quoc. Calm water, almost no one around, 793 reviews say it holds up. This is the north shore doing its thing.",
+          "first_comment": "#PhuQuoc #PhuQuocBeach #OngLangBeach #VisitVietnam #TravelTips #PhuQuocTips #VietnamBeach"
+        },
+        "instagram": {
+          "caption": "Took a wrong turn north. Found Ong Lang beach. No chaos, no vendors, 793 reviews and still quiet. Tag your travel buddy.",
+          "video_caption": "Ditched the busy beaches. Ong Lang beach delivered. 4.1★, calm water, real peace. This is Phu Quoc without the noise.",
+          "hashtags": "#PhuQuocBeach #OngLangBeach #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #BeachVibes"
+        },
+        "tiktok": {
+          "caption": "POV: you skip the busy south beaches and find Ong Lang instead. 793 reviews. Still quiet. #PhuQuoc #OngLangBeach #VietnamTravel #PhuQuocTips"
+        },
+        "video_script": {
+          "hook": "Walked past. Found this.",
+          "scenes": [
+            "Feet walking on empty shoreline",
+            "Wide shot: calm flat water, no boats",
+            "Pan across uncrowded sandy stretch",
+            "Close-up: waves barely breaking on shore",
+            "Pull back: tree line framing the beach"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ07kLWwCTpzERMUTHN5TrzFY",
+      "placeName": "Sonasea Public Beach Bai Truong",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-20-RMUTHN5TrzFY-0.jpg",
+        "out/media/2026-12-20-RMUTHN5TrzFY-1.jpg",
+        "out/media/2026-12-20-RMUTHN5TrzFY-2.jpg",
+        "out/media/2026-12-20-RMUTHN5TrzFY-3.jpg",
+        "out/media/2026-12-20-RMUTHN5TrzFY-4.jpg",
+        "out/media/2026-12-20-RMUTHN5TrzFY-5.jpg",
+        "out/media/2026-12-20-RMUTHN5TrzFY-6.jpg",
+        "out/media/2026-12-20-RMUTHN5TrzFY-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-20-RMUTHN5TrzFY.mp4",
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you skip the resort beach crowd and find this stretch of Bãi Trường almost to yourself.\n\nSonasea Public Beach sits right on one of Phu Quoc's longest coastlines. Free access. Long stretch of sand. Fewer umbrellas fighting for space.\n\nMost visitors drive straight past heading to the paid resort fronts. Don't be them.\n\n4.4★ from 157 reviews. Worth the detour.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Walking Bãi Trường and the crowds just... disappear. Sonasea Public Beach delivers open sand, calm water, and zero entry fee. 4.4★ and most tourists still miss it.",
+          "first_comment": "#PhuQuoc #PhuQuocBeach #BaiTruong #VisitVietnam #PhuQuocTips #VietnamBeach #TravelTips"
+        },
+        "instagram": {
+          "caption": "Walked past the resort barriers. Found Sonasea Public Beach on Bãi Trường. Free. Open. Almost empty.\n\nTag your travel buddy.",
+          "video_caption": "Free beach on Bãi Trường. Fewer people. Same coastline. This is Sonasea Public Beach.",
+          "hashtags": "#PhuQuocBeaches #BaiTruong #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocIsland #VietnamBeach #BeachVibes"
+        },
+        "tiktok": {
+          "caption": "POV: found the free beach on Bãi Trường 👣 Sonasea Public Beach hits different when it's this empty #PhuQuoc #BaiTruong #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "POV: you found the free beach",
+          "scenes": [
+            "Feet walking along Bãi Trường shoreline",
+            "Wide shot: open sand, no resort barriers",
+            "Pan across calm water, few swimmers",
+            "Close-up: waves hitting bare feet",
+            "Pull back revealing long empty coastline"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJQUSIY6yNpzERAxVW7b7Opt0",
+      "placeName": "Bãi Trường",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-20-RAxVW7b7Opt0-0.jpg",
+        "out/media/2026-12-20-RAxVW7b7Opt0-1.jpg",
+        "out/media/2026-12-20-RAxVW7b7Opt0-2.jpg",
+        "out/media/2026-12-20-RAxVW7b7Opt0-3.jpg",
+        "out/media/2026-12-20-RAxVW7b7Opt0-4.jpg",
+        "out/media/2026-12-20-RAxVW7b7Opt0-5.jpg",
+        "out/media/2026-12-20-RAxVW7b7Opt0-6.jpg",
+        "out/media/2026-12-20-RAxVW7b7Opt0-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "EMOTIONAL_HIT",
+        "facebook": {
+          "caption": "This beach fixes burnout. Bãi Trường stretches for miles along Đường Trần Hưng Đạo and somehow never feels crowded. 4.4 stars across 846 reviews. Sunset here hits different when you're not standing shoulder-to-shoulder with a tour group. Come early. Stay late. Phu Quoc at its most honest. Save this for your Phu Quoc trip.",
+          "video_caption": "Watch the sun drop behind Bãi Trường and try not to book an extra night. 846 people rated this 4.4 stars. The water does the rest. Tag your travel buddy.",
+          "first_comment": "#PhuQuoc #PhuQuocBeach #BaiTruong #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+        },
+        "instagram": {
+          "caption": "This beach fixes burnout. Bãi Trường, 4.4★, 846 reviews. Come for sunset. Stay longer than planned.",
+          "video_caption": "Miles of beach. No shoulder-to-shoulder crowds. Bãi Trường earns its 4.4 stars every single sunset.",
+          "hashtags": "#PhuQuocBeaches #PhuQuocTips #BaiTruong #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "Phu Quoc that doesn't feel touristy. Bãi Trường at sunset. 846 reviews, 4.4 stars. #PhuQuoc #BaiTruong #VietnamTravel #BeachVibes"
+        },
+        "video_script": {
+          "hook": "This beach fixes burnout.",
+          "scenes": [
+            "Wide drone pull back from shoreline",
+            "Feet in wet sand, waves rushing in",
+            "Long empty beach both directions",
+            "Sun touching the horizon, sky orange",
+            "Locals and tourists sitting quietly"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJBz09gZgfCDERzAyxFBp-iDM",
+      "placeName": "Bai Dai beach",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-20-RzAyxFBp-iDM-0.jpg",
+        "out/media/2026-12-20-RzAyxFBp-iDM-1.jpg",
+        "out/media/2026-12-20-RzAyxFBp-iDM-2.jpg",
+        "out/media/2026-12-20-RzAyxFBp-iDM-3.jpg",
+        "out/media/2026-12-20-RzAyxFBp-iDM-4.jpg",
+        "out/media/2026-12-20-RzAyxFBp-iDM-5.jpg",
+        "out/media/2026-12-20-RzAyxFBp-iDM-6.jpg",
+        "out/media/2026-12-20-RzAyxFBp-iDM-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-20-RzAyxFBp-iDM.mp4",
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Locals don't post about Bãi Dài. That's the point.\n\nWhile tourists stack up at the southern beaches, this stretch stays quiet. No beach clubs fighting for your attention. No hawkers every 10 steps. Just wide sand, clean water, and actual space to breathe.\n\n4.3★ from 151 reviews. Still not on most itineraries.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Walking Bãi Dài at low tide. No crowds. No music. Just wind, water, and a beach that most tourists drive straight past on the way north.",
+          "first_comment": "#PhuQuoc #PhuQuocBeaches #BaiDai #VisitVietnam #TravelTips #PhuQuocTips #VietnamBeaches"
+        },
+        "instagram": {
+          "caption": "Locals don't post about Bãi Dài. That's why it's still empty.\n\n4.3★, 151 reviews, zero crowds. Save this.",
+          "video_caption": "The beach tourists keep skipping. Bãi Dài just hits different when it's this quiet.",
+          "hashtags": "#PhuQuocBeaches #BaiDai #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "The beach locals actually go to. Bãi Dài stays empty while everyone else queues south. #PhuQuoc #PhuQuocBeaches #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "Locals keep this beach quiet.",
+          "scenes": [
+            "Aerial pan over empty shoreline",
+            "Barefoot walk on wet sand, low tide",
+            "Wide shot: zero umbrellas, zero vendors",
+            "Close-up: clear water over dark sand",
+            "Pull back to show full beach length"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJq-YgJcuNpzER37aiRi5HfVo",
+      "placeName": "Phu Quoc Beach",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-20-R37aiRi5HfVo-0.jpg",
+        "out/media/2026-12-20-R37aiRi5HfVo-1.jpg",
+        "out/media/2026-12-20-R37aiRi5HfVo-2.jpg",
+        "out/media/2026-12-20-R37aiRi5HfVo-3.jpg",
+        "out/media/2026-12-20-R37aiRi5HfVo-4.jpg",
+        "out/media/2026-12-20-R37aiRi5HfVo-5.jpg",
+        "out/media/2026-12-20-R37aiRi5HfVo-6.jpg",
+        "out/media/2026-12-20-R37aiRi5HfVo-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.2 stars. 239 reviews. And most tourists walk right past it.\n\nPhu Quoc Beach on Đường Trần Hưng Đạo sits in Khu 1, close enough to everything but without the resort crowds. Clear water, open sand, no cover charge to just exist here.\n\nSome of the best beaches in Phu Quoc are the ones nobody bothers to look up. This is one of them.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "239 people rated this beach and it still isn't crowded. Walk the sand at Phu Quoc Beach on Đường Trần Hưng Đạo. Khu 1. No resort wristband required. Just show up.",
+          "first_comment": "#PhuQuoc #PhuQuocBeaches #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocTips"
+        },
+        "instagram": {
+          "caption": "239 reviews. Still not crowded. Phu Quoc Beach, Đường Trần Hưng Đạo, Khu 1. Free. Open. No queue.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "4.2 stars and barely anyone here. Phu Quoc Beach hits different when the crowds go left and you go right.",
+          "hashtags": "#PhuQuocBeaches #PhuQuocTips #PhuQuocVietnam #VietnamTravel #TravelTips #TravelReels #BeachVibes"
+        },
+        "tiktok": {
+          "caption": "239 reviews and still no crowd. Phu Quoc Beach delivers. #PhuQuoc #PhuQuocBeach #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "239 reviews. Still empty.",
+          "scenes": [
+            "Aerial pan over open beach, few people",
+            "Feet hit water, calm clear surface",
+            "Street sign: Đường Trần Hưng Đạo zoomed in",
+            "Wide shot, horizon, no resort fencing",
+            "Slow walk along shoreline, golden light"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJBzbuPzwkCDER2xazM7W1GSc",
+      "placeName": "Thom Beach Bar",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-20-R2xazM7W1GSc-0.jpg",
+        "out/media/2026-12-20-R2xazM7W1GSc-1.jpg",
+        "out/media/2026-12-20-R2xazM7W1GSc-2.jpg",
+        "out/media/2026-12-20-R2xazM7W1GSc-3.jpg",
+        "out/media/2026-12-20-R2xazM7W1GSc-4.jpg",
+        "out/media/2026-12-20-R2xazM7W1GSc-5.jpg",
+        "out/media/2026-12-20-R2xazM7W1GSc-6.jpg",
+        "out/media/2026-12-20-R2xazM7W1GSc-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-20-R2xazM7W1GSc.mp4",
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists don't make it this far north. Thom Beach Bar sits in Bãi Thơm, the quiet end of Phu Quoc that most visitors never reach. 4.5 stars, 388 reviews, and still no crowds on the sand. Cold drinks, local seafood, and a beach that actually feels like yours. This is what Phu Quoc looked like before the resorts arrived. Save this for your Phu Quoc trip.",
+          "video_caption": "Walking into Thom Beach Bar and the sand goes in every direction with nobody on it. Bãi Thơm is the north of Phu Quoc that tour buses skip. 4.5 stars say the people who found it.",
+          "first_comment": "#PhuQuoc #PhuQuocBeaches #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Tourists don't make it this far north. Thom Beach Bar, Bãi Thơm. 4.5★, 388 reviews, zero crowds. Save this.",
+          "video_caption": "Empty sand. Cold drinks. Thom Beach Bar is the Phu Quoc north shore spot nobody tells you about.",
+          "hashtags": "#PhuQuocBeaches #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #BeachBar"
+        },
+        "tiktok": {
+          "caption": "The beach bar at the top of Phu Quoc nobody talks about. Bãi Thơm. 4.5★ 388 reviews. #PhuQuoc #PhuQuocBeaches #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "Tourists never get this far.",
+          "scenes": [
+            "Drone pulls back over empty white sand",
+            "Arrive at Thom Beach Bar entrance sign",
+            "Pan across quiet shoreline, no crowds",
+            "Close-up cold drink placed on beach table",
+            "Wide shot: just ocean and open sky"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJw0auYQCNpzER8BCjNBsmIBs",
+      "placeName": "LUA SPA",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-20-R8BCjNBsmIBs-0.jpg",
+        "out/media/2026-12-20-R8BCjNBsmIBs-1.jpg",
+        "out/media/2026-12-20-R8BCjNBsmIBs-2.jpg",
+        "out/media/2026-12-20-R8BCjNBsmIBs-3.jpg",
+        "out/media/2026-12-20-R8BCjNBsmIBs-4.jpg",
+        "out/media/2026-12-20-R8BCjNBsmIBs-5.jpg",
+        "out/media/2026-12-20-R8BCjNBsmIBs-6.jpg",
+        "out/media/2026-12-20-R8BCjNBsmIBs-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists walk straight past this spa. Locals on Trần Hưng Đạo know better. LUA SPA is sitting on 4.8 stars across 2,539 reviews and somehow still feels like a local secret. Book a session, switch your phone off, and let Phu Quoc do its thing. Save this for your Phu Quoc trip.",
+          "video_caption": "Watch what happens when you step inside LUA SPA on Trần Hưng Đạo. 4.8 stars. 2,539 reviews. Zero crowds. This is the Phu Quoc your resort brochure skipped.",
+          "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocTips #VietnamTravel #TravelTips"
+        },
+        "instagram": {
+          "caption": "Tourists walk past this every day. 4.8 stars. 2,539 reviews. LUA SPA earns every one. Tag your travel buddy.",
+          "video_caption": "4.8 stars and barely on the tourist radar. LUA SPA, Trần Hưng Đạo. Go.",
+          "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocVietnam #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels"
+        },
+        "tiktok": {
+          "caption": "The spa locals keep quiet about in Phu Quoc. 4.8 stars, 2,539 reviews. #PhuQuoc #PhuQuocSpa #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "Locals don't post about this spa.",
+          "scenes": [
+            "Exterior shot: 25 Trần Hưng Đạo sign",
+            "Push through front door, low lighting",
+            "Therapist prepares treatment table",
+            "Close-up: 4.8 stars on review screen",
+            "Guest exits, visibly relaxed"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ3ZgwWLONpzERIM11I5sYgVs",
+      "placeName": "Massage Phú Quốc - Nhiên Spa | 마사지 | 스파 | Spa Phu Quoc",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-20-RIM11I5sYgVs-0.jpg",
+        "out/media/2026-12-20-RIM11I5sYgVs-1.jpg",
+        "out/media/2026-12-20-RIM11I5sYgVs-2.jpg",
+        "out/media/2026-12-20-RIM11I5sYgVs-3.jpg",
+        "out/media/2026-12-20-RIM11I5sYgVs-4.jpg",
+        "out/media/2026-12-20-RIM11I5sYgVs-5.jpg",
+        "out/media/2026-12-20-RIM11I5sYgVs-6.jpg",
+        "out/media/2026-12-20-RIM11I5sYgVs-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-20-RIM11I5sYgVs.mp4",
+      "content": {
+        "hookArchetype": "EMOTIONAL_HIT",
+        "facebook": {
+          "caption": "This place fixes burnout faster than a beach day does.\n\nMassage Phú Quốc - Nhiên Spa on Mạc Thiên Tích street is pulling 4.8 stars across 308 reviews. That is not luck. That is consistency.\n\nBook a session, switch your phone off, let Phu Quoc do the rest.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Hands working, music low, 4.8 stars earned one session at a time. Massage Phú Quốc - Nhiên Spa is the reset your body has been waiting for since you landed. 308 reviews back this up.",
+          "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "This place fixes burnout faster than a beach day.\n\nMassage Phú Quốc - Nhiên Spa. 4.8★, 308 reviews. Book it.\n\nTag your travel buddy.",
+          "video_caption": "4.8 stars. 308 reviews. Nhiên Spa earns both every single session.",
+          "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SpaDay"
+        },
+        "tiktok": {
+          "caption": "Your body will thank you. Massage Phú Quốc - Nhiên Spa. 4.8★, 308 reviews. #PhuQuoc #PhuQuocSpa #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "This fixes burnout.",
+          "scenes": [
+            "Street sign: 43A Mạc Thiên Tích",
+            "Spa entrance, calm lighting",
+            "Therapist preparing massage oils",
+            "Close-up: hands on shoulders, slow strokes",
+            "Phone screen: 4.8★ 308 reviews"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ17LlPYaNpzERY0rp_hDIF7E",
+      "placeName": "MYLA SEAFOOD",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-20-RY0rp_hDIF7E-0.jpg",
+        "out/media/2026-12-20-RY0rp_hDIF7E-1.jpg",
+        "out/media/2026-12-20-RY0rp_hDIF7E-2.jpg",
+        "out/media/2026-12-20-RY0rp_hDIF7E-3.jpg",
+        "out/media/2026-12-20-RY0rp_hDIF7E-4.jpg",
+        "out/media/2026-12-20-RY0rp_hDIF7E-5.jpg",
+        "out/media/2026-12-20-RY0rp_hDIF7E-6.jpg",
+        "out/media/2026-12-20-RY0rp_hDIF7E-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.9 stars. 1,204 reviews. At a seafood restaurant on Đường Trần Hưng Đạo.\n\nThat rating doesn't happen by accident. MYLA SEAFOOD has built something real, one plate at a time. Fresh catch, honest cooking, the kind of place locals and tourists both keep coming back to.\n\nIf you're eating seafood in Phu Quoc, this address belongs on your list.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Watch the seafood arrive at MYLA SEAFOOD. 4.9 stars across 1,204 reviews, 98 Đường Trần Hưng Đạo. This is what the rating looks like on a plate.",
+          "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocFood #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "4.9 stars. 1,204 reviews. MYLA SEAFOOD is not a fluke.\n\nFresh catch, real flavors, 98 Đường Trần Hưng Đạo. Save this for your Phu Quoc trip.",
+          "video_caption": "1,204 people rated this 4.9 stars. MYLA SEAFOOD. See why.",
+          "hashtags": "#PhuQuocSeafood #PhuQuocFood #PhuQuocRestaurants #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+        },
+        "tiktok": {
+          "caption": "4.9 stars. 1,204 reviews. MYLA SEAFOOD hits different. #PhuQuoc #PhuQuocFood #PhuQuocSeafood #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "4.9★ · 1,204 reviews.",
+          "scenes": [
+            "Exterior shot: 98 Đường Trần Hưng Đạo sign",
+            "Packed tables, busy service floor",
+            "Fresh seafood displayed on ice",
+            "Plates landing on the table",
+            "Close-up: fork hits the fish"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJh4tQxoeMpzERnVXCmClthfI",
+      "placeName": "Huong Bien Restaurant - Vietnamese Cuisine & Seafood",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-20-RnVXCmClthfI-0.jpg",
+        "out/media/2026-12-20-RnVXCmClthfI-1.jpg",
+        "out/media/2026-12-20-RnVXCmClthfI-2.jpg",
+        "out/media/2026-12-20-RnVXCmClthfI-3.jpg",
+        "out/media/2026-12-20-RnVXCmClthfI-4.jpg",
+        "out/media/2026-12-20-RnVXCmClthfI-5.jpg",
+        "out/media/2026-12-20-RnVXCmClthfI-6.jpg",
+        "out/media/2026-12-20-RnVXCmClthfI-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-20-RnVXCmClthfI.mp4",
+      "content": {
+        "hookArchetype": "SHOCK_PRICE",
+        "facebook": {
+          "caption": "Under $30 for a full seafood feast in Phu Quoc? Huong Bien Restaurant delivers exactly that. 815 reviews and a 4.7-star rating back it up. Fresh catches, Vietnamese classics, and portions that actually fill you up. Address: 1 Võ Thị Sáu, Khu Phố 2, Phú Quốc. Save this for your Phu Quoc trip.",
+          "video_caption": "Watch the seafood land on this table at Huong Bien Restaurant. 4.7 stars. 815 reviews. Under $30 a head. This is what a proper Phu Quoc dinner looks like.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "$30 max. 4.7 stars. 815 people agree Huong Bien Restaurant is the real deal. Tag your travel buddy.",
+          "video_caption": "Seafood hitting the table at Huong Bien Restaurant. Under $30. 4.7 stars. No debate.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #SeafoodVietnam"
+        },
+        "tiktok": {
+          "caption": "Full seafood dinner under $30 in Phu Quoc. 4.7★ 815 reviews. No skip. #PhuQuoc #PhuQuocFood #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "$30 seafood feast. Phu Quoc.",
+          "scenes": [
+            "Exterior shot of Huong Bien Restaurant",
+            "Waiter carries overloaded seafood platter",
+            "Close-up: grilled fish, fresh prawns, clams",
+            "Pan across packed local crowd dining",
+            "Phone screen showing 4.7 stars, 815 reviews"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJtePCImGLpzER70_qwXv_noQ",
+      "placeName": "Đảo Hải Sản | Seafood Restaurant · 해산물 · Рестораны Phú Quốc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-20-R70_qwXv_noQ-0.jpg",
+        "out/media/2026-12-20-R70_qwXv_noQ-1.jpg",
+        "out/media/2026-12-20-R70_qwXv_noQ-2.jpg",
+        "out/media/2026-12-20-R70_qwXv_noQ-3.jpg",
+        "out/media/2026-12-20-R70_qwXv_noQ-4.jpg",
+        "out/media/2026-12-20-R70_qwXv_noQ-5.jpg",
+        "out/media/2026-12-20-R70_qwXv_noQ-6.jpg",
+        "out/media/2026-12-20-R70_qwXv_noQ-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you duck into a side alley off Trần Phú and find a 4.7-star seafood spot nobody at your hotel mentioned.\n\nĐảo Hải Sản sits in Hẻm 111, away from the main strip. 1,408 reviews back it up. Fresh crab, grilled shellfish, cold beer. All in the $15-30 range per person.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Grilled prawns land on the table still sizzling. That alley off Trần Phú? Worth every wrong turn. Đảo Hải Sản. 4.7 stars. Go hungry.",
+          "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocFood #VisitVietnam #TravelTips #PhuQuocRestaurants #VietnamFood"
+        },
+        "instagram": {
+          "caption": "Walked down Hẻm 111 not knowing what I'd find. Đảo Hải Sản. 4.7★, 1,408 reviews, $15-30 a head.\n\nTag your travel buddy.",
+          "video_caption": "Shell cracks. Juice flies. Đảo Hải Sản in a Phu Quoc side alley just changed the trip.",
+          "hashtags": "#PhuQuocFood #PhuQuocSeafood #PhuQuocRestaurants #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+        },
+        "tiktok": {
+          "caption": "POV: random alley. Best seafood of the trip. Đảo Hải Sản does not miss. #PhuQuoc #PhuQuocFood #VietnamTravel #SeafoodLovers"
+        },
+        "video_script": {
+          "hook": "POV: you found the alley.",
+          "scenes": [
+            "Rider turns into Hẻm 111 off Trần Phú",
+            "Rustic tables fill with locals and tourists",
+            "Whole crab dropped onto newspaper-lined tray",
+            "Close-up: grilled scallops bubbling with butter",
+            "Bill arrives, finger taps $20 on screen",
+            "4.7★ Google rating zooms in"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ63dtv_KNpzERT8Yrx7sqVqs",
+      "placeName": "Nage Eatery Phu Quoc",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-20-RT8Yrx7sqVqs-0.jpg",
+        "out/media/2026-12-20-RT8Yrx7sqVqs-1.jpg",
+        "out/media/2026-12-20-RT8Yrx7sqVqs-2.jpg",
+        "out/media/2026-12-20-RT8Yrx7sqVqs-3.jpg",
+        "out/media/2026-12-20-RT8Yrx7sqVqs-4.jpg",
+        "out/media/2026-12-20-RT8Yrx7sqVqs-5.jpg",
+        "out/media/2026-12-20-RT8Yrx7sqVqs-6.jpg",
+        "out/media/2026-12-20-RT8Yrx7sqVqs-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-20-RT8Yrx7sqVqs.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "461 reviews. 4.5 stars. And somehow Nage Eatery Phu Quoc still flies under most tourists' radar.\n\nSit down at 16 Đường Trần Hưng Đạo, order whatever the table next to you ordered, and trust the process. The locals clearly do.\n\n4.5 stars doesn't happen by accident on this island. Save this for your Phu Quoc trip.",
+          "video_caption": "Walk into Nage Eatery Phu Quoc, check the table next to you, order exactly that. 461 reviews and a 4.5-star average say you won't regret it. This one earns its rating.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "461 reviews. 4.5 stars. Nage Eatery Phu Quoc still isn't on every tourist list.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "4.5 stars, 461 reviews. Walk in, sit down, order what the locals order. Nage Eatery delivers.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodieVietnam"
+        },
+        "tiktok": {
+          "caption": "4.5 stars, 461 reviews, still off the tourist trail. Nage Eatery Phu Quoc 👀 #PhuQuoc #PhuQuocFood #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "461 reviews. 4.5 stars.",
+          "scenes": [
+            "Exterior shot: 16 Đường Trần Hưng Đạo sign",
+            "Pan across packed local tables",
+            "Close-up: steaming dishes landing on table",
+            "Reaction shot: first bite, eyes widen",
+            "Slow zoom on 4.5-star Google rating"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    }
+  ]
+}

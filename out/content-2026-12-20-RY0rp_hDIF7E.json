@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 1,204 reviews. At a seafood restaurant on Đường Trần Hưng Đạo.\n\nThat rating doesn't happen by accident. MYLA SEAFOOD has built something real, one plate at a time. Fresh catch, honest cooking, the kind of place locals and tourists both keep coming back to.\n\nIf you're eating seafood in Phu Quoc, this address belongs on your list.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the seafood arrive at MYLA SEAFOOD. 4.9 stars across 1,204 reviews, 98 Đường Trần Hưng Đạo. This is what the rating looks like on a plate.",
+    "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocFood #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 1,204 reviews. MYLA SEAFOOD is not a fluke.\n\nFresh catch, real flavors, 98 Đường Trần Hưng Đạo. Save this for your Phu Quoc trip.",
+    "video_caption": "1,204 people rated this 4.9 stars. MYLA SEAFOOD. See why.",
+    "hashtags": "#PhuQuocSeafood #PhuQuocFood #PhuQuocRestaurants #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "4.9 stars. 1,204 reviews. MYLA SEAFOOD hits different. #PhuQuoc #PhuQuocFood #PhuQuocSeafood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4.9★ · 1,204 reviews.",
+    "scenes": [
+      "Exterior shot: 98 Đường Trần Hưng Đạo sign",
+      "Packed tables, busy service floor",
+      "Fresh seafood displayed on ice",
+      "Plates landing on the table",
+      "Close-up: fork hits the fish"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

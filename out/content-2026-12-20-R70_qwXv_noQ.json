@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you duck into a side alley off Trần Phú and find a 4.7-star seafood spot nobody at your hotel mentioned.\n\nĐảo Hải Sản sits in Hẻm 111, away from the main strip. 1,408 reviews back it up. Fresh crab, grilled shellfish, cold beer. All in the $15-30 range per person.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Grilled prawns land on the table still sizzling. That alley off Trần Phú? Worth every wrong turn. Đảo Hải Sản. 4.7 stars. Go hungry.",
+    "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocFood #VisitVietnam #TravelTips #PhuQuocRestaurants #VietnamFood"
+  },
+  "instagram": {
+    "caption": "Walked down Hẻm 111 not knowing what I'd find. Đảo Hải Sản. 4.7★, 1,408 reviews, $15-30 a head.\n\nTag your travel buddy.",
+    "video_caption": "Shell cracks. Juice flies. Đảo Hải Sản in a Phu Quoc side alley just changed the trip.",
+    "hashtags": "#PhuQuocFood #PhuQuocSeafood #PhuQuocRestaurants #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "POV: random alley. Best seafood of the trip. Đảo Hải Sản does not miss. #PhuQuoc #PhuQuocFood #VietnamTravel #SeafoodLovers"
+  },
+  "video_script": {
+    "hook": "POV: you found the alley.",
+    "scenes": [
+      "Rider turns into Hẻm 111 off Trần Phú",
+      "Rustic tables fill with locals and tourists",
+      "Whole crab dropped onto newspaper-lined tray",
+      "Close-up: grilled scallops bubbling with butter",
+      "Bill arrives, finger taps $20 on screen",
+      "4.7★ Google rating zooms in"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

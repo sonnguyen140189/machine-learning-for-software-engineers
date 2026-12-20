@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists walk straight past this spa. Locals on Trần Hưng Đạo know better. LUA SPA is sitting on 4.8 stars across 2,539 reviews and somehow still feels like a local secret. Book a session, switch your phone off, and let Phu Quoc do its thing. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch what happens when you step inside LUA SPA on Trần Hưng Đạo. 4.8 stars. 2,539 reviews. Zero crowds. This is the Phu Quoc your resort brochure skipped.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocTips #VietnamTravel #TravelTips"
+  },
+  "instagram": {
+    "caption": "Tourists walk past this every day. 4.8 stars. 2,539 reviews. LUA SPA earns every one. Tag your travel buddy.",
+    "video_caption": "4.8 stars and barely on the tourist radar. LUA SPA, Trần Hưng Đạo. Go.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocVietnam #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels"
+  },
+  "tiktok": {
+    "caption": "The spa locals keep quiet about in Phu Quoc. 4.8 stars, 2,539 reviews. #PhuQuoc #PhuQuocSpa #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this spa.",
+    "scenes": [
+      "Exterior shot: 25 Trần Hưng Đạo sign",
+      "Push through front door, low lighting",
+      "Therapist prepares treatment table",
+      "Close-up: 4.8 stars on review screen",
+      "Guest exits, visibly relaxed"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

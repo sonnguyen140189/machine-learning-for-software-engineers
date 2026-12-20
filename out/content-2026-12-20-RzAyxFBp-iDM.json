@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Locals don't post about Bãi Dài. That's the point.\n\nWhile tourists stack up at the southern beaches, this stretch stays quiet. No beach clubs fighting for your attention. No hawkers every 10 steps. Just wide sand, clean water, and actual space to breathe.\n\n4.3★ from 151 reviews. Still not on most itineraries.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Walking Bãi Dài at low tide. No crowds. No music. Just wind, water, and a beach that most tourists drive straight past on the way north.",
+    "first_comment": "#PhuQuoc #PhuQuocBeaches #BaiDai #VisitVietnam #TravelTips #PhuQuocTips #VietnamBeaches"
+  },
+  "instagram": {
+    "caption": "Locals don't post about Bãi Dài. That's why it's still empty.\n\n4.3★, 151 reviews, zero crowds. Save this.",
+    "video_caption": "The beach tourists keep skipping. Bãi Dài just hits different when it's this quiet.",
+    "hashtags": "#PhuQuocBeaches #BaiDai #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "The beach locals actually go to. Bãi Dài stays empty while everyone else queues south. #PhuQuoc #PhuQuocBeaches #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Locals keep this beach quiet.",
+    "scenes": [
+      "Aerial pan over empty shoreline",
+      "Barefoot walk on wet sand, low tide",
+      "Wide shot: zero umbrellas, zero vendors",
+      "Close-up: clear water over dark sand",
+      "Pull back to show full beach length"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

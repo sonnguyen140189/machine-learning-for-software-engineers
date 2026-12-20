@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "Walked past the main beach signs and found Ong Lang beach instead. No vendors chasing you. No jet ski noise. Just soft sand, calm water, and actual breathing room. If you base yourself in the north of Phu Quoc, this is your beach. 4.1★ across 793 reviews and still nowhere near crowded. Save this for your Phu Quoc trip.",
+    "video_caption": "Walking away from the crowds and landing here. Ong Lang beach in Phu Quoc. Calm water, almost no one around, 793 reviews say it holds up. This is the north shore doing its thing.",
+    "first_comment": "#PhuQuoc #PhuQuocBeach #OngLangBeach #VisitVietnam #TravelTips #PhuQuocTips #VietnamBeach"
+  },
+  "instagram": {
+    "caption": "Took a wrong turn north. Found Ong Lang beach. No chaos, no vendors, 793 reviews and still quiet. Tag your travel buddy.",
+    "video_caption": "Ditched the busy beaches. Ong Lang beach delivered. 4.1★, calm water, real peace. This is Phu Quoc without the noise.",
+    "hashtags": "#PhuQuocBeach #OngLangBeach #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #BeachVibes"
+  },
+  "tiktok": {
+    "caption": "POV: you skip the busy south beaches and find Ong Lang instead. 793 reviews. Still quiet. #PhuQuoc #OngLangBeach #VietnamTravel #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "Walked past. Found this.",
+    "scenes": [
+      "Feet walking on empty shoreline",
+      "Wide shot: calm flat water, no boats",
+      "Pan across uncrowded sandy stretch",
+      "Close-up: waves barely breaking on shore",
+      "Pull back: tree line framing the beach"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

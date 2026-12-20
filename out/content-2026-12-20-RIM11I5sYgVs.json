@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes burnout faster than a beach day does.\n\nMassage Phú Quốc - Nhiên Spa on Mạc Thiên Tích street is pulling 4.8 stars across 308 reviews. That is not luck. That is consistency.\n\nBook a session, switch your phone off, let Phu Quoc do the rest.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Hands working, music low, 4.8 stars earned one session at a time. Massage Phú Quốc - Nhiên Spa is the reset your body has been waiting for since you landed. 308 reviews back this up.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "This place fixes burnout faster than a beach day.\n\nMassage Phú Quốc - Nhiên Spa. 4.8★, 308 reviews. Book it.\n\nTag your travel buddy.",
+    "video_caption": "4.8 stars. 308 reviews. Nhiên Spa earns both every single session.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SpaDay"
+  },
+  "tiktok": {
+    "caption": "Your body will thank you. Massage Phú Quốc - Nhiên Spa. 4.8★, 308 reviews. #PhuQuoc #PhuQuocSpa #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "This fixes burnout.",
+    "scenes": [
+      "Street sign: 43A Mạc Thiên Tích",
+      "Spa entrance, calm lighting",
+      "Therapist preparing massage oils",
+      "Close-up: hands on shoulders, slow strokes",
+      "Phone screen: 4.8★ 308 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
