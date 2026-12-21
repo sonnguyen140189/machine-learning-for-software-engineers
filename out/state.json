@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJx4kkhiiNpzERH47LIVsqJps",
+    "ChIJBZASQZ6NpzERfkHFOYJvawM",
+    "ChIJfQAdSg2NpzEREkgYHVPn5dE",
+    "ChIJqd0nQ8SNpzERSxVeIRn2Aes",
+    "ChIJoXjKmgSNpzERianh5FZP7WE",
+    "ChIJB4_swjiNpzER0vsGaMBGTxg",
+    "ChIJq6qqEz8eCDER7vOnb6Q6Ol8",
+    "ChIJ44qAJhSLpzERXmrw41RYzJA",
+    "ChIJy5uCwXCXpzERQSR2-hAgnuo",
+    "ChIJAQAAAECKpzERzt6bVEvLa-M",
+    "ChIJcSDG-fqWpzERQkkxuLWDUyU",
+    "ChIJ0R95YniTpzER8HfwfZ2aMZI",
     "ChIJ63dtv_KNpzERT8Yrx7sqVqs",
     "ChIJtePCImGLpzER70_qwXv_noQ",
     "ChIJh4tQxoeMpzERnVXCmClthfI",
@@ -187,21 +199,189 @@
     "ChIJMemrMgSNpzERRHKLDaKlO9k",
     "ChIJvXeYrq6NpzER68wVOXl4Edg",
     "ChIJ-_0E4DSNpzERdh1-L4xrPi4",
-    "ChIJh_DUIYeNpzERDqbaRMxPgTY",
-    "ChIJA4C4QwaNpzERJ7MA3oUHL5E",
-    "ChIJ04EPezKNpzERUCu48VTEXnw",
-    "ChIJF33R8xCLpzERFtTAVV7G-14",
-    "ChIJz8pb8YmNpzERI6yCJJsKwFE",
-    "ChIJRQVFmFqNpzERu5Sg8_W6Zoo",
-    "ChIJjRr6GAKNpzERbsvxEBPABTc",
-    "ChIJ63dMC3OSpzERKnRGHebGU5E",
-    "ChIJE0W_Mu-NpzER4e-2jmhYJYI",
-    "ChIJCVbqKQCVpzERyNmZl5mrNcU",
-    "ChIJfcl6s46NpzERvFpgYpkmGe0",
-    "ChIJbYvoSyqNpzER-Damlo13tio",
-    "ChIJixiLeACNpzER0bDJkqmR1Ac"
+    "ChIJh_DUIYeNpzERDqbaRMxPgTY"
   ],
   "history": [
+    {
+      "date": "2026-12-21",
+      "placeId": "ChIJx4kkhiiNpzERH47LIVsqJps",
+      "placeName": "Zyzu Kafé",
+      "results": {
+        "facebookVideo": {
+          "id": "1834787334398299"
+        },
+        "instagramReel": {
+          "id": "18124744780994975"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "placeId": "ChIJBZASQZ6NpzERfkHFOYJvawM",
+      "placeName": "Tarapaca Cafe",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122138500095313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18161189734521580"
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "placeId": "ChIJfQAdSg2NpzEREkgYHVPn5dE",
+      "placeName": "Hi Coffee - 11 Trần Hưng Đạo - Phú Quốc",
+      "results": {
+        "facebookVideo": {
+          "id": "1542557431023881"
+        },
+        "instagramReel": {
+          "id": "18113051624566562"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "placeId": "ChIJqd0nQ8SNpzERSxVeIRn2Aes",
+      "placeName": "Phu Quoc Local Guide - Snorkeling and Scuba Diving",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122138498697313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18135742603692604"
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "placeId": "ChIJoXjKmgSNpzERianh5FZP7WE",
+      "placeName": "Kimie's Tours - Phu Quoc snorkeling",
+      "results": {
+        "facebookVideo": {
+          "id": "1717232189991146"
+        },
+        "instagramReel": {
+          "id": "18204950557378737"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "placeId": "ChIJB4_swjiNpzER0vsGaMBGTxg",
+      "placeName": "Onbird Phu Quoc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122138497521313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18200291665364359"
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "placeId": "ChIJq6qqEz8eCDER7vOnb6Q6Ol8",
+      "placeName": "Radisson Blu Resort, Phu Quoc",
+      "results": {
+        "facebookVideo": {
+          "id": "1204865748929268"
+        },
+        "instagramReel": {
+          "id": "18421435720088263"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "placeId": "ChIJ44qAJhSLpzERXmrw41RYzJA",
+      "placeName": "Camia Resort & Spa",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122138496543313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18103211867664532"
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "placeId": "ChIJy5uCwXCXpzERQSR2-hAgnuo",
+      "placeName": "New World Phu Quoc Resort",
+      "results": {
+        "facebookVideo": {
+          "id": "1191270760105255"
+        },
+        "instagramReel": {
+          "id": "18291821860291363"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "placeId": "ChIJAQAAAECKpzERzt6bVEvLa-M",
+      "placeName": "Chen Sea Resort & Spa Phu Quoc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122138495505313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18458312116134213"
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "placeId": "ChIJcSDG-fqWpzERQkkxuLWDUyU",
+      "placeName": "Premier Village Phu Quoc Resort",
+      "results": {
+        "facebookVideo": {
+          "id": "1159994276746515"
+        },
+        "instagramReel": {
+          "id": "18131285860677225"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "placeId": "ChIJ0R95YniTpzER8HfwfZ2aMZI",
+      "placeName": "Regent Phu Quoc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122138494455313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17987382171137891"
+        }
+      }
+    },
     {
       "date": "2026-12-20",
       "placeId": "ChIJ63dtv_KNpzERT8Yrx7sqVqs",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "id": "18141798556650900"
-        }
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "placeId": "ChIJA4C4QwaNpzERJ7MA3oUHL5E",
-      "placeName": "The Spice House Restaurant at Cassia Cottage Phu Quoc",
-      "results": {
-        "facebookVideo": {
-          "id": "1192677826518326"
-        },
-        "instagramReel": {
-          "id": "18652736920004981"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "placeId": "ChIJ04EPezKNpzERUCu48VTEXnw",
-      "placeName": "The Waterfront Restaurant",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136393399313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17930935137429678"
-        }
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "placeId": "ChIJF33R8xCLpzERFtTAVV7G-14",
-      "placeName": "Camia Restaurant",
-      "results": {
-        "facebookVideo": {
-          "id": "29032907609725772"
-        },
-        "instagramReel": {
-          "id": "18120976694328178"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "placeId": "ChIJz8pb8YmNpzERI6yCJJsKwFE",
-      "placeName": "Bánh canh chả cá chợ đêm",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136392163313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18098772986162021"
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "placeId": "ChIJRQVFmFqNpzERu5Sg8_W6Zoo",
-      "placeName": "Kingkong Mart",
-      "results": {
-        "facebookVideo": {
-          "id": "1177498127990378"
-        },
-        "instagramReel": {
-          "id": "17982733554138669"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "placeId": "ChIJjRr6GAKNpzERbsvxEBPABTc",
-      "placeName": "EXMoney Phu Quoc Night Market | Currency Exchange",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136230901313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17882300100562582"
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "placeId": "ChIJ63dMC3OSpzERKnRGHebGU5E",
-      "placeName": "Sonasea Shopping Center",
-      "results": {
-        "facebookVideo": {
-          "id": "1867889381052150"
-        },
-        "instagramReel": {
-          "id": "18070831085795734"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "placeId": "ChIJE0W_Mu-NpzER4e-2jmhYJYI",
-      "placeName": "Day market",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136230013313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18112039889523576"
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "placeId": "ChIJCVbqKQCVpzERyNmZl5mrNcU",
-      "placeName": "Chợ đêm Vui Fest",
-      "results": {
-        "facebookVideo": {
-          "id": "1132793089587225"
-        },
-        "instagramReel": {
-          "id": "18168657658468950"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "placeId": "ChIJfcl6s46NpzERvFpgYpkmGe0",
-      "placeName": "Chợ Dương Đông Phú Quốc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136229065313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18136769245748346"
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "placeId": "ChIJbYvoSyqNpzER-Damlo13tio",
-      "placeName": "PHU QUOC CENTRE",
-      "results": {
-        "facebookVideo": {
-          "id": "1827919891792250"
-        },
-        "instagramReel": {
-          "id": "18085861943711773"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "placeId": "ChIJixiLeACNpzER0bDJkqmR1Ac",
-      "placeName": "LOCA - Night Market",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136227919313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18114757628002499"
         }
       }
     }
