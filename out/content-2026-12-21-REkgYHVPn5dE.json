@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "Some coffee shops reset your whole mood. Hi Coffee on 11 Đường Trần Hưng Đạo does exactly that. 4.8 stars across 279 reviews and it still feels like a local find. Order slow. Stay longer than you planned. This is the kind of place that makes Phu Quoc feel less like a trip and more like a pause. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch what happens when you stop rushing and just sit. Hi Coffee, 11 Đường Trần Hưng Đạo, Phú Quốc. 4.8 stars for a reason. Your next two hours, sorted.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #CoffeePhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "This coffee shop fixes whatever the travel day broke. Hi Coffee, Phú Quốc. 4.8★, 279 reviews. Tag your travel buddy.",
+    "video_caption": "Sit down. Breathe. Hi Coffee at 11 Đường Trần Hưng Đạo earns its 4.8★ in the first sip.",
+    "hashtags": "#PhuQuocCafe #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #CoffeeVibes"
+  },
+  "tiktok": {
+    "caption": "The café that slows Phu Quoc down. 4.8★, 279 reviews. Go slow. #PhuQuoc #PhuQuocCafe #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "This place fixes burnout.",
+    "scenes": [
+      "Exterior shot: 11 Đường Trần Hưng Đạo sign",
+      "Hands wrap around a coffee cup",
+      "Camera pans the calm interior",
+      "Close-up: 4.8★ rating on screen",
+      "Guest exhales, leans back, smiles"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

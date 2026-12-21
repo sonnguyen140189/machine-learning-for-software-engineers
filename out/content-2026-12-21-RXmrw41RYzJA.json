@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 2,608 reviews. And it still looks this good.\n\nCamia Resort & Spa sits on the quieter Ông Lang coast, away from the crowds. Airy rooms, free breakfast every morning, an infinity pool that actually delivers, and a restaurant on-site.\n\nThis is the Phu Quoc trip you planned but weren't sure you'd find.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Infinity pool at Camia Resort & Spa, Ông Lang side of Phu Quoc. Free breakfast included. 4.8 stars across 2,608 reviews. The quiet end of the island hits different.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #OngLang #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.8 stars. 2,608 reviews. Camia Resort & Spa delivers.\n\nFree breakfast, infinity pool, quieter Ông Lang coast. Save this.",
+    "video_caption": "Quiet side of Phu Quoc. Infinity pool. Free breakfast. 2,608 people rated this 4.8. Camia Resort & Spa, Ông Lang.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #OngLang #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "4.8 stars and 2,608 reviews at Camia Resort & Spa. Free breakfast. Infinity pool. Quiet side of Phu Quoc. #PhuQuoc #PhuQuocResort #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4.8★ 2,608 reviews. Worth it?",
+    "scenes": [
+      "Drone glide over palm-lined resort grounds",
+      "Infinity pool edge, ocean horizon behind",
+      "Breakfast spread on open-air terrace",
+      "Airy room interior, natural light flooding in",
+      "Guest walking quiet Ông Lang beach path"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

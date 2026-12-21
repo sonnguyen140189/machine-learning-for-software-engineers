@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 6,797 reviews. And a private beach on Bãi Dài.\n\nRadisson Blu Resort Phú Quốc sits on one of the quietest stretches of coastline on the island. Outdoor pool, 3 bars, a beachfront restaurant, and the kind of service that earns nearly 7,000 five-star opinions.\n\nIf you're staying in Phu Quoc and want the full resort experience without the crowds, this is the shortlist.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Private beach. 3 bars. 6,797 people rated this 4.8 stars at Radisson Blu Resort Phú Quốc. Watch the pool-to-ocean walk and tell us it's not worth it.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "6,797 reviews. 4.8 stars. Private beach at Radisson Blu Resort Phú Quốc.\n\nBãi Dài coastline, 3 bars, outdoor pool. Save this for your Phu Quoc trip.",
+    "video_caption": "Pool to private beach in 30 seconds flat. Radisson Blu Resort Phú Quốc, Bãi Dài. 4.8 stars for a reason.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #BaiDai #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "6,797 people rated this 4.8 stars. Private beach on Bãi Dài. Radisson Blu Resort Phú Quốc just built different. #PhuQuoc #PhuQuocResort #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "6,797 reviews. 4.8 stars.",
+    "scenes": [
+      "Aerial pan over Bãi Dài coastline",
+      "Resort entrance, wide shot",
+      "Walk from pool deck toward beach",
+      "Feet in sand, ocean in frame",
+      "Bar pour, golden hour light",
+      "Guest floating in outdoor pool"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

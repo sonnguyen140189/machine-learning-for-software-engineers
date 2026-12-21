@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you booked a resort on Khem Beach and had no idea what you were walking into.\n\nNew World Phu Quoc Resort. 4.7 stars across 6,683 reviews. That number means something.\n\nKhem Beach is one of the cleaner, quieter stretches on the island. This property sits right on it. Full resort scale, without the chaos of the main tourist drag.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Walking into New World Phu Quoc Resort for the first time. Khem Beach, 4.7 stars, 6,683 reviews. The scale of this place hits different when you arrive in person. Worth every second of the trip planning.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #KhemBeach #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: you arrive at New World Phu Quoc Resort and Khem Beach is right there.\n\n4.7★ across 6,683 reviews. Tag your travel buddy.",
+    "video_caption": "First steps inside New World Phu Quoc Resort. Khem Beach. 6,683 people rated this 4.7 stars. Now you see why.",
+    "hashtags": "#PhuQuocResort #KhemBeach #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocBeaches"
+  },
+  "tiktok": {
+    "caption": "POV: Khem Beach resort life just hit different. New World Phu Quoc. 4.7★ 6,683 reviews. #PhuQuoc #PhuQuocResort #KhemBeach #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "POV: you had no idea.",
+    "scenes": [
+      "Arrive at resort entrance, luggage in frame",
+      "Wide shot of Khem Beach from property",
+      "Walk through open-air lobby toward ocean",
+      "Close-up of calm water, clean sand",
+      "Overhead drone pull-back of full resort scale"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

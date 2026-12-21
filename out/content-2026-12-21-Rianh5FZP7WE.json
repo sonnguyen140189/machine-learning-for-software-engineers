@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists book the big boat tours. Locals book Kimie's Tours.\n\n4.9 stars across 320 reviews on a snorkeling tour in Phu Quoc. That number doesn't lie.\n\nSmaller groups. Reefs that the crowded day-boats skip. Guides who actually know the water.\n\nFind them at 91 Đường Trần Hưng Đạo if you want the real version of Phu Quoc underwater.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch what happens when you skip the tourist boat and book Kimie's Tours instead. Clearer water. Smaller crowd. 4.9 stars from 320 people who made the right call.",
+    "first_comment": "#PhuQuoc #PhuQuocSnorkeling #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Locals don't book the big group boats. They book Kimie's Tours.\n\n4.9★ / 320 reviews. 91 Đường Trần Hưng Đạo.\n\nTag your travel buddy.",
+    "video_caption": "Snorkeling in Phu Quoc done right. Kimie's Tours. 4.9 stars. Small groups. Skip the tourist boats.",
+    "hashtags": "#PhuQuocSnorkeling #PhuQuocTips #PhuQuocTour #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Skip the tourist boats. Phu Quoc snorkeling hits different with Kimie's Tours. 4.9★ 320 reviews. #PhuQuoc #PhuQuocSnorkeling #TravelTips"
+  },
+  "video_script": {
+    "hook": "Locals don't take the big boats.",
+    "scenes": [
+      "Aerial: packed tourist boats leaving dock",
+      "Cut to: small group gearing up at Kimie's",
+      "Underwater: colorful reef, almost no crowd",
+      "Close-up: 4.9★ review screen on phone",
+      "Wide shot: guide pointing out marine life"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
