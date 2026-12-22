@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "48,385 reviews. One small island temple in Hanoi. Tran Quoc Pagoda keeps earning them for a reason.\n\nBuilt on a tiny island on West Lake, this is one of Vietnam's oldest Buddhist temples. Multiple shrines, lotus-covered water, monks going about their day. It hits different from the usual Hanoi itinerary.\n\nFree to enter. Go early. The light before 8am is unreal.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Walking the path around Tran Quoc Pagoda at sunrise. Water on both sides. Incense in the air. 48,385 people rated this place, and you can see why in the first 30 seconds.",
+    "first_comment": "#PhuQuoc #VisitVietnam #TravelTips #VietnamTemple #HanoiTemple"
+  },
+  "instagram": {
+    "caption": "48,385 reviews. One island temple. Tran Quoc Pagoda, Hanoi.\n\nFree entry. Go before 8am. Share with someone planning Vietnam.",
+    "video_caption": "Sunrise at Tran Quoc Pagoda. Shrines, still water, zero crowds. 4.4 stars from 48k people. Go early.",
+    "hashtags": "#PhuQuocTips #VietnamTravel #TravelTips #HanoiTemple #VietnamTemple #TravelReels #ThingsToDoPhuQuoc"
+  },
+  "tiktok": {
+    "caption": "48,385 reviews on a tiny island temple in Hanoi. Tran Quoc Pagoda before 8am hits different. #VietnamTravel #HanoiTemple #TravelTips"
+  },
+  "video_script": {
+    "hook": "48,385 reviews. One island.",
+    "scenes": [
+      "Aerial: pagoda surrounded by West Lake",
+      "Walk the stone path, water both sides",
+      "Close-up: incense smoke rising at shrine",
+      "Monks passing through courtyard",
+      "Wide shot: full temple at golden hour"
+    ],
+    "cta": "Save this for your Vietnam trip."
+  }
+}

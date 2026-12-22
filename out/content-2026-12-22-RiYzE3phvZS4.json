@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists keep walking past this. Phu Dung Pagoda sits quietly in Hà Tiên, 4.5 stars across 1,475 reviews, and most visitors never make it here. Buddhist temple, real incense smoke, zero tour groups. This is what Phu Quoc's surrounding region actually looks like when you go one step further. Save this for your Phu Quoc trip.",
+    "video_caption": "Incense rising, monks passing, no tour buses in sight. Phù Dung Pagoda in Hà Tiên earns 4.5 stars for a reason. Add this to the itinerary.",
+    "first_comment": "#PhuQuoc #HaTien #VietnamTemples #ThingsToDoPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "Tourists skip this every single day. Phù Dung Pagoda, Hà Tiên. 4.5★, 1,475 reviews, zero crowds. Tag your travel buddy.",
+    "video_caption": "Real incense. Real quiet. Phù Dung Pagoda hits different when you're the only one there.",
+    "hashtags": "#PhuQuocTips #HaTienVietnam #VietnamTemples #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #BuddhistTemple"
+  },
+  "tiktok": {
+    "caption": "Nobody talks about this temple near Phu Quoc. Phù Dung Pagoda, Hà Tiên. 4.5★ and always empty. #PhuQuoc #VietnamTravel #HaTien #TempleOfTikTok"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this.",
+    "scenes": [
+      "Slow push into temple gate, smoke rising",
+      "Close-up: incense sticks burning",
+      "Wide shot: empty courtyard, golden roof",
+      "Monk walks through frame, natural light",
+      "Text overlay: 4.5★ 1,475 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

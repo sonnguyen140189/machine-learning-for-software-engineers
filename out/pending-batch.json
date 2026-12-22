@@ -1,0 +1,523 @@
+{
+  "stamp": "2026-12-22",
+  "items": [
+    {
+      "placeId": "ChIJk8Lp8MmNpzERTG_Ze_CHtp0",
+      "placeName": "Aloha Beach Bar",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-22-RTG_Ze_CHtp0-0.jpg",
+        "out/media/2026-12-22-RTG_Ze_CHtp0-1.jpg",
+        "out/media/2026-12-22-RTG_Ze_CHtp0-2.jpg",
+        "out/media/2026-12-22-RTG_Ze_CHtp0-3.jpg",
+        "out/media/2026-12-22-RTG_Ze_CHtp0-4.jpg",
+        "out/media/2026-12-22-RTG_Ze_CHtp0-5.jpg",
+        "out/media/2026-12-22-RTG_Ze_CHtp0-6.jpg",
+        "out/media/2026-12-22-RTG_Ze_CHtp0-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "SHOCK_PRICE",
+        "facebook": {
+          "caption": "Fresh seafood on Đường Trần Hưng Đạo for $15-30 a head. That's it. That's the post.\n\nAloha Beach Bar sits right on the strip with 4.7 stars across 2,242 reviews. The kind of number that doesn't lie. Grilled, steamed, stir-fried, cold beer. Phu Quoc doing what Phu Quoc does best.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "4.7 stars. 2,242 people. $15-30 for a full seafood spread at Aloha Beach Bar. Watch the plates hit the table and tell me this island isn't elite.",
+          "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "$15-30 for seafood this good. 4.7 stars. 2,242 reviews. Aloha Beach Bar delivers every time.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Plates of fresh seafood. Cold drinks. $15-30 a person. Aloha Beach Bar on Đường Trần Hưng Đạo, go hungry.",
+          "hashtags": "#PhuQuocSeafood #PhuQuocRestaurants #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodieTravel"
+        },
+        "tiktok": {
+          "caption": "Fresh seafood for $15-30 a head in Phu Quoc. 4.7 stars. This place is packed for a reason. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "$15-30. Seafood. PHU QUOC.",
+          "scenes": [
+            "Exterior shot: Aloha Beach Bar sign, busy tables",
+            "Hands cracking open grilled shellfish",
+            "Cold beer poured, condensation dripping",
+            "Wide spread of seafood dishes on table",
+            "Receipt or menu price close-up"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJv6Lq7g_aCTERiYzE3phvZS4",
+      "placeName": "Phu Dung Pagoda",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-22-RiYzE3phvZS4-0.jpg",
+        "out/media/2026-12-22-RiYzE3phvZS4-1.jpg",
+        "out/media/2026-12-22-RiYzE3phvZS4-2.jpg",
+        "out/media/2026-12-22-RiYzE3phvZS4-3.jpg",
+        "out/media/2026-12-22-RiYzE3phvZS4-4.jpg",
+        "out/media/2026-12-22-RiYzE3phvZS4-5.jpg",
+        "out/media/2026-12-22-RiYzE3phvZS4-6.jpg",
+        "out/media/2026-12-22-RiYzE3phvZS4-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-22-RiYzE3phvZS4.mp4",
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists keep walking past this. Phu Dung Pagoda sits quietly in Hà Tiên, 4.5 stars across 1,475 reviews, and most visitors never make it here. Buddhist temple, real incense smoke, zero tour groups. This is what Phu Quoc's surrounding region actually looks like when you go one step further. Save this for your Phu Quoc trip.",
+          "video_caption": "Incense rising, monks passing, no tour buses in sight. Phù Dung Pagoda in Hà Tiên earns 4.5 stars for a reason. Add this to the itinerary.",
+          "first_comment": "#PhuQuoc #HaTien #VietnamTemples #ThingsToDoPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips"
+        },
+        "instagram": {
+          "caption": "Tourists skip this every single day. Phù Dung Pagoda, Hà Tiên. 4.5★, 1,475 reviews, zero crowds. Tag your travel buddy.",
+          "video_caption": "Real incense. Real quiet. Phù Dung Pagoda hits different when you're the only one there.",
+          "hashtags": "#PhuQuocTips #HaTienVietnam #VietnamTemples #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #BuddhistTemple"
+        },
+        "tiktok": {
+          "caption": "Nobody talks about this temple near Phu Quoc. Phù Dung Pagoda, Hà Tiên. 4.5★ and always empty. #PhuQuoc #VietnamTravel #HaTien #TempleOfTikTok"
+        },
+        "video_script": {
+          "hook": "Locals don't post about this.",
+          "scenes": [
+            "Slow push into temple gate, smoke rising",
+            "Close-up: incense sticks burning",
+            "Wide shot: empty courtyard, golden roof",
+            "Monk walks through frame, natural light",
+            "Text overlay: 4.5★ 1,475 reviews"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ_fS2ExSLpzERfs3RvFN0_ts",
+      "placeName": "Dinh Bà Lớn Tướng Lê Kim Định",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-22-Rfs3RvFN0_ts-0.jpg",
+        "out/media/2026-12-22-Rfs3RvFN0_ts-1.jpg",
+        "out/media/2026-12-22-Rfs3RvFN0_ts-2.jpg",
+        "out/media/2026-12-22-Rfs3RvFN0_ts-3.jpg",
+        "out/media/2026-12-22-Rfs3RvFN0_ts-4.jpg",
+        "out/media/2026-12-22-Rfs3RvFN0_ts-5.jpg",
+        "out/media/2026-12-22-Rfs3RvFN0_ts-6.jpg",
+        "out/media/2026-12-22-Rfs3RvFN0_ts-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists keep walking past this. Dinh Bà Lớn Tướng Lê Kim Định sits on a quiet stretch of Đường Dinh Bà and most visitors never stop. A working shrine dedicated to a revered female general, it draws local families, not tour buses. The incense, the offerings, the stillness mid-morning. Phu Quoc has a whole spiritual side most itineraries skip completely. 4.6 stars from 280 reviews. Save this for your Phu Quoc trip.",
+          "video_caption": "Incense smoke rising. Locals kneeling. Zero tour groups. Dinh Bà Lớn Tướng Lê Kim Định is the Phu Quoc stop that never makes the highlight reels, and that's exactly why it should be on yours.",
+          "first_comment": "#PhuQuoc #PhuQuocTemple #VisitVietnam #TravelTips #ThingsToDoPhuQuoc #VietnamTravel #PhuQuocTips"
+        },
+        "instagram": {
+          "caption": "Locals don't post about Dinh Bà Lớn Tướng Lê Kim Định. 4.6 stars, 280 reviews, zero crowds. Save this for your Phu Quoc trip.",
+          "video_caption": "Incense, silence, no tourists. Dinh Bà Lớn Tướng Lê Kim Định hits different at 8am.",
+          "hashtags": "#PhuQuocTemple #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #VisitVietnam #HiddenPhuQuoc"
+        },
+        "tiktok": {
+          "caption": "The shrine locals visit but tourists skip. Dinh Bà Lớn Tướng Lê Kim Định, Phu Quoc. 4.6★ #PhuQuoc #VietnamTravel #TravelTips #PhuQuocTips"
+        },
+        "video_script": {
+          "hook": "Locals don't show you this.",
+          "scenes": [
+            "Wide shot: ornate gate, empty street",
+            "Slow pan across incense coils smoking",
+            "Close-up: offerings on the altar",
+            "Local family bowing in prayer",
+            "Exterior name plaque, full temple facade"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJr7enHa-rNTERbivpCTqoenY",
+      "placeName": "Tran Quoc Pagoda",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-22-RbivpCTqoenY-0.jpg",
+        "out/media/2026-12-22-RbivpCTqoenY-1.jpg",
+        "out/media/2026-12-22-RbivpCTqoenY-2.jpg",
+        "out/media/2026-12-22-RbivpCTqoenY-3.jpg",
+        "out/media/2026-12-22-RbivpCTqoenY-4.jpg",
+        "out/media/2026-12-22-RbivpCTqoenY-5.jpg",
+        "out/media/2026-12-22-RbivpCTqoenY-6.jpg",
+        "out/media/2026-12-22-RbivpCTqoenY-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-22-RbivpCTqoenY.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "48,385 reviews. One small island temple in Hanoi. Tran Quoc Pagoda keeps earning them for a reason.\n\nBuilt on a tiny island on West Lake, this is one of Vietnam's oldest Buddhist temples. Multiple shrines, lotus-covered water, monks going about their day. It hits different from the usual Hanoi itinerary.\n\nFree to enter. Go early. The light before 8am is unreal.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Walking the path around Tran Quoc Pagoda at sunrise. Water on both sides. Incense in the air. 48,385 people rated this place, and you can see why in the first 30 seconds.",
+          "first_comment": "#PhuQuoc #VisitVietnam #TravelTips #VietnamTemple #HanoiTemple"
+        },
+        "instagram": {
+          "caption": "48,385 reviews. One island temple. Tran Quoc Pagoda, Hanoi.\n\nFree entry. Go before 8am. Share with someone planning Vietnam.",
+          "video_caption": "Sunrise at Tran Quoc Pagoda. Shrines, still water, zero crowds. 4.4 stars from 48k people. Go early.",
+          "hashtags": "#PhuQuocTips #VietnamTravel #TravelTips #HanoiTemple #VietnamTemple #TravelReels #ThingsToDoPhuQuoc"
+        },
+        "tiktok": {
+          "caption": "48,385 reviews on a tiny island temple in Hanoi. Tran Quoc Pagoda before 8am hits different. #VietnamTravel #HanoiTemple #TravelTips"
+        },
+        "video_script": {
+          "hook": "48,385 reviews. One island.",
+          "scenes": [
+            "Aerial: pagoda surrounded by West Lake",
+            "Walk the stone path, water both sides",
+            "Close-up: incense smoke rising at shrine",
+            "Monks passing through courtyard",
+            "Wide shot: full temple at golden hour"
+          ],
+          "cta": "Save this for your Vietnam trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJM7ZmjUmNpzERLAWS1d-uWFA",
+      "placeName": "NINH KITCHEN - VIETNAMESE CUISINE",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-22-RLAWS1d-uWFA-0.jpg",
+        "out/media/2026-12-22-RLAWS1d-uWFA-1.jpg",
+        "out/media/2026-12-22-RLAWS1d-uWFA-2.jpg",
+        "out/media/2026-12-22-RLAWS1d-uWFA-3.jpg",
+        "out/media/2026-12-22-RLAWS1d-uWFA-4.jpg",
+        "out/media/2026-12-22-RLAWS1d-uWFA-5.jpg",
+        "out/media/2026-12-22-RLAWS1d-uWFA-6.jpg",
+        "out/media/2026-12-22-RLAWS1d-uWFA-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists walk straight past this place. Locals at NINH KITCHEN - VIETNAMESE CUISINE keep it that way.\n\n4.8 stars. 452 reviews. A $$ spot on Lê Lợi where the food actually tastes like someone's grandmother made it.\n\nReal Vietnamese dishes. No tourist menu. No upsell. Just the stuff that earns repeat visits.\n\nAdd this to your Phu Quoc list before it blows up.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Fork hits the bowl. Steam rises. 452 people rated this 4.8 stars and most tourists never find it. NINH KITCHEN on Lê Lợi is the real deal. Tag your travel buddy.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #VisitVietnam #VietnamFood #TravelTips"
+        },
+        "instagram": {
+          "caption": "Locals don't talk about NINH KITCHEN. 4.8 stars, 452 reviews, $15-30 a head.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Steam. Chopsticks. 4.8 stars on a street tourists skip. NINH KITCHEN hits different.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #VietnamTravel #TravelTips #TravelReels #PhuQuocTips #VisitVietnam #VietnamFood"
+        },
+        "tiktok": {
+          "caption": "Tourists keep walking. Locals keep eating. NINH KITCHEN 4.8★ #PhuQuoc #PhuQuocFood #VietnamEats"
+        },
+        "video_script": {
+          "hook": "Locals don't post about this.",
+          "scenes": [
+            "Exterior shot: 10 Lê Lợi storefront",
+            "Close-up: steaming bowl hits the table",
+            "Hands pull chopsticks apart, dig in",
+            "Reaction shot: first bite, eyes close",
+            "Screen text: 4.8★ 452 reviews"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJeaUPhUuNpzERsYgZr-tG9Hw",
+      "placeName": "Chợ đêm Phú Quốc",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-22-RsYgZr-tG9Hw-0.jpg",
+        "out/media/2026-12-22-RsYgZr-tG9Hw-1.jpg",
+        "out/media/2026-12-22-RsYgZr-tG9Hw-2.jpg",
+        "out/media/2026-12-22-RsYgZr-tG9Hw-3.jpg",
+        "out/media/2026-12-22-RsYgZr-tG9Hw-4.jpg",
+        "out/media/2026-12-22-RsYgZr-tG9Hw-5.jpg",
+        "out/media/2026-12-22-RsYgZr-tG9Hw-6.jpg",
+        "out/media/2026-12-22-RsYgZr-tG9Hw-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-22-RsYgZr-tG9Hw.mp4",
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists walk through once and leave. Locals circle it twice. Chợ đêm Phú Quốc hits different when you slow down. Grilled seafood pulled straight from the display, street snacks under $2, and vendors who actually want to chat. 6,816 reviews and most visitors still rush it. Don't. This is where Phu Quoc eats at night. Save this for your Phu Quoc trip.",
+          "video_caption": "Smoke rising off the grill, neon lights, vendors calling out the catch of the day. Chợ đêm Phú Quốc after dark is pure sensory overload. This is the night market most tourists walk through too fast.",
+          "first_comment": "#PhuQuoc #PhuQuocNightMarket #PhuQuocFood #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Tourists rush it. Locals circle twice. Chợ đêm Phú Quốc is the real dinner plan. 6,816 reviews agree. Tag your travel buddy.",
+          "video_caption": "Grills smoking, neon glowing, $2 snacks everywhere. Chợ đêm Phú Quốc after dark. Don't skip this.",
+          "hashtags": "#PhuQuocNightMarket #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #NightMarket"
+        },
+        "tiktok": {
+          "caption": "Most tourists rush Chợ đêm Phú Quốc. Big mistake. Slow down and eat everything. #PhuQuoc #PhuQuocFood #NightMarket #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "Tourists keep walking past this.",
+          "scenes": [
+            "Wide shot: night market entrance lit up",
+            "Close-up: seafood grilling on open flame",
+            "Vendor scoops fresh dish onto plate",
+            "Crowd of locals eating at low tables",
+            "Hand holds steaming bowl toward camera"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ-y3_pUSLpzERdA_J9w9GuiM",
+      "placeName": "FUSION Treats Restaurant",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-22-RdA_J9w9GuiM-0.jpg",
+        "out/media/2026-12-22-RdA_J9w9GuiM-1.jpg",
+        "out/media/2026-12-22-RdA_J9w9GuiM-2.jpg",
+        "out/media/2026-12-22-RdA_J9w9GuiM-3.jpg",
+        "out/media/2026-12-22-RdA_J9w9GuiM-4.jpg",
+        "out/media/2026-12-22-RdA_J9w9GuiM-5.jpg",
+        "out/media/2026-12-22-RdA_J9w9GuiM-6.jpg",
+        "out/media/2026-12-22-RdA_J9w9GuiM-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.9 stars. 2,245 reviews. At a restaurant called FUSION Treats on Đường Dinh Bà.\n\nThat rating doesn't happen by accident. It means 2,245 people ate here, went home, and felt the need to tell someone.\n\nPhu Quoc has no shortage of restaurants. It has a serious shortage of ones that earn a 4.9 and keep it.\n\nFUSION Treats is on that short list. Add it to yours.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "2,245 reviews. All pointing at the same place on Đường Dinh Bà. Watch what comes out of that kitchen and you'll understand why FUSION Treats sits at 4.9 stars. Some ratings are earned slowly.",
+          "first_comment": "#PhuQuoc #PhuQuocRestaurants #PhuQuocFood #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "4.9★ from 2,245 people. That's not luck.\n\nFUSION Treats on Đường Dinh Bà keeps earning it.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "2,245 reviews at 4.9 stars. The food at FUSION Treats on Đường Dinh Bà does the talking.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #Foodie"
+        },
+        "tiktok": {
+          "caption": "4.9★ from 2,245 reviews. FUSION Treats on Đường Dinh Bà earns every one. #PhuQuoc #PhuQuocFood #PhuQuocTips"
+        },
+        "video_script": {
+          "hook": "4.9★. 2,245 reviews.",
+          "scenes": [
+            "Exterior shot: Đường Dinh Bà signage",
+            "Dish lands on table, steam rising",
+            "Close-up: food texture, plating detail",
+            "Wide shot: dining room, guests eating",
+            "Phone screen: 4.9 rating, review count"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJvc4-RWUgCDERx4AJFW81Tg4",
+      "placeName": "Phu Quoc National Park",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-22-Rx4AJFW81Tg4-0.jpg",
+        "out/media/2026-12-22-Rx4AJFW81Tg4-1.jpg",
+        "out/media/2026-12-22-Rx4AJFW81Tg4-2.jpg",
+        "out/media/2026-12-22-Rx4AJFW81Tg4-3.jpg",
+        "out/media/2026-12-22-Rx4AJFW81Tg4-4.jpg",
+        "out/media/2026-12-22-Rx4AJFW81Tg4-5.jpg",
+        "out/media/2026-12-22-Rx4AJFW81Tg4-6.jpg",
+        "out/media/2026-12-22-Rx4AJFW81Tg4-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-22-Rx4AJFW81Tg4.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "1,127 reviews. 4.2 stars. And most tourists skip it entirely.\n\nPhu Quoc National Park covers 31,422 hectares of UNESCO Biosphere Reserve. Evergreen forest, rare flora, endemic fauna, unique oceanic species. All of it on the island you're already flying to.\n\nThis isn't a day trip filler. It's the reason Phu Quoc's coastline still looks like it does.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Walking into 31,000+ hectares of UNESCO forest, and the trail is almost empty. This is Phu Quoc National Park, and it's on the island you're already visiting. Don't leave without seeing this side of it.",
+          "first_comment": "#PhuQuoc #PhuQuocNationalPark #VisitVietnam #TravelTips #VietnamTravel #ThingsToDoPhuQuoc #PhuQuocIsland"
+        },
+        "instagram": {
+          "caption": "1,127 reviews. Most tourists still skip this.\n\nPhu Quoc National Park. UNESCO Biosphere. 31,000+ hectares. Already on your island.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "31,000 hectares of UNESCO forest. Empty trails. That's Phu Quoc National Park. Tag your travel buddy.",
+          "hashtags": "#PhuQuocNationalPark #PhuQuocTips #PhuQuocIsland #VietnamTravel #TravelTips #TravelReels #VisitVietnam #NatureTravel"
+        },
+        "tiktok": {
+          "caption": "1,127 reviews and tourists still walk past this. Phu Quoc National Park hits different. #PhuQuoc #VietnamTravel #PhuQuocTips #NatureTravel"
+        },
+        "video_script": {
+          "hook": "1,127 reviews. Still empty.",
+          "scenes": [
+            "Drone pulls back over dense green canopy",
+            "Boots step onto a narrow forest trail",
+            "Close-up: rare bird perched on branch",
+            "Wide shot: sunlight breaks through tall trees",
+            "Sign: UNESCO Biosphere Reserve marker"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ2bp76JUfCDER2BAKZAkG66c",
+      "placeName": "Vinpearl Safari Phú Quốc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-22-R2BAKZAkG66c-0.jpg",
+        "out/media/2026-12-22-R2BAKZAkG66c-1.jpg",
+        "out/media/2026-12-22-R2BAKZAkG66c-2.jpg",
+        "out/media/2026-12-22-R2BAKZAkG66c-3.jpg",
+        "out/media/2026-12-22-R2BAKZAkG66c-4.jpg",
+        "out/media/2026-12-22-R2BAKZAkG66c-5.jpg",
+        "out/media/2026-12-22-R2BAKZAkG66c-6.jpg",
+        "out/media/2026-12-22-R2BAKZAkG66c-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "28,574 reviews. 4.6 stars. And it's an open zoo where animals roam free.\n\nVinpearl Safari Phú Quốc isn't a typical zoo. You ride through the reserve while lions, giraffes, and rare native Vietnamese species move around you. No cages. No glass.\n\nOne of the largest wildlife conservation parks in Southeast Asia, right on Bãi Dài.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "A giraffe walks past your safari bus. No fence between you. This is Vinpearl Safari Phú Quốc, 4.6 stars across 28,574 visits. Open zoo. Real animals. Bãi Dài, Phu Quoc.",
+          "first_comment": "#PhuQuoc #PhuQuocThingsToDo #VinpearlSafari #VisitVietnam #PhuQuocTips #VietnamTravel #FamilyTravel"
+        },
+        "instagram": {
+          "caption": "28,574 reviews. 4.6 stars. Open zoo where animals roam free.\n\nVinpearl Safari Phú Quốc. No cages. Just you and the wildlife.\n\nTag your travel buddy.",
+          "video_caption": "Safari bus. Giraffes. No fences. Vinpearl Safari Phú Quốc hits different. 4.6★, 28k+ reviews.",
+          "hashtags": "#PhuQuocThingsToDo #PhuQuocTips #VinpearlSafari #PhuQuocFamilyTravel #VietnamTravel #TravelTips #TravelReels #ZooLife"
+        },
+        "tiktok": {
+          "caption": "Open zoo in Phu Quoc. Animals roam FREE. 4.6★ across 28k reviews. Vinpearl Safari Phú Quốc 🦒 #PhuQuoc #VietnamTravel #SafariVibes #TravelTips"
+        },
+        "video_script": {
+          "hook": "28,574 reviews. Open zoo.",
+          "scenes": [
+            "Aerial shot of vast open reserve",
+            "Safari bus rolling through animal zone",
+            "Giraffe walking beside the bus",
+            "Close-up of rare native Vietnamese species",
+            "Family watching lions from bus window",
+            "Park sign: Vinpearl Safari Phú Quốc"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJbYvoSyqNpzER-Damlo13tio",
+      "placeName": "PHU QUOC CENTRE",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-22-R-Damlo13tio-0.jpg",
+        "out/media/2026-12-22-R-Damlo13tio-1.jpg",
+        "out/media/2026-12-22-R-Damlo13tio-2.jpg",
+        "out/media/2026-12-22-R-Damlo13tio-3.jpg",
+        "out/media/2026-12-22-R-Damlo13tio-4.jpg",
+        "out/media/2026-12-22-R-Damlo13tio-5.jpg",
+        "out/media/2026-12-22-R-Damlo13tio-6.jpg",
+        "out/media/2026-12-22-R-Damlo13tio-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-22-R-Damlo13tio.mp4",
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you wandered off Đường Trần Hưng Đạo and found Phu Quoc Centre.\n\nLocal stalls, real prices, zero resort markup. This is where the island actually shops. 4.2 stars from 197 reviews means it delivers.\n\nDrop this pin before your trip starts. Save this for your Phu Quoc trip.",
+          "video_caption": "Walking into Phu Quoc Centre on Đường Trần Hưng Đạo. Stall after stall, locals haggling, prices you won't see near the beach strip. This is the real market run.",
+          "first_comment": "#PhuQuoc #PhuQuocMarket #PhuQuocTips #VisitVietnam #TravelTips #VietnamTravel #ThingsToDoPhuQuoc"
+        },
+        "instagram": {
+          "caption": "POV: you found where Phu Quoc actually shops. Phu Quoc Centre, 4.2★, 197 reviews. Save this for your Phu Quoc trip.",
+          "video_caption": "Stalls, locals, real prices. Phu Quoc Centre on Đường Trần Hưng Đạo. Skip the resort shops.",
+          "hashtags": "#PhuQuocMarket #PhuQuocTips #PhuQuocShopping #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "POV: stumbled into Phu Quoc Centre. Locals only, real prices. 📍Đường Trần Hưng Đạo #PhuQuoc #PhuQuocMarket #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "POV: locals shop here, not tourists",
+          "scenes": [
+            "Pan down Đường Trần Hưng Đạo entrance sign",
+            "Zoom into packed market stalls",
+            "Locals browsing, prices on display",
+            "Close-up of goods, no resort branding",
+            "Reviewer rating 4.2★ on screen"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJCxSJFRGPpzERvq1ZTl4QO8c",
+      "placeName": "Fairy Waterfall",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-22-Rvq1ZTl4QO8c-0.jpg",
+        "out/media/2026-12-22-Rvq1ZTl4QO8c-1.jpg",
+        "out/media/2026-12-22-Rvq1ZTl4QO8c-2.jpg",
+        "out/media/2026-12-22-Rvq1ZTl4QO8c-3.jpg",
+        "out/media/2026-12-22-Rvq1ZTl4QO8c-4.jpg",
+        "out/media/2026-12-22-Rvq1ZTl4QO8c-5.jpg",
+        "out/media/2026-12-22-Rvq1ZTl4QO8c-6.jpg",
+        "out/media/2026-12-22-Rvq1ZTl4QO8c-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you took a wrong turn in Phu Quoc and found a waterfall. Fairy Waterfall sits off the main tourist drag, 4.3 stars across 246 reviews, and most visitors walk right past it. Jungle trail, cool water, almost no crowds. Pack your swimwear. This one earns the detour. Save this for your Phu Quoc trip.",
+          "video_caption": "Watch the moment the trail opens up at Fairy Waterfall. Cool water, jungle canopy overhead, 246 people rated it 4.3 stars. This is what a detour looks like in Phu Quoc.",
+          "first_comment": "#PhuQuoc #PhuQuocWaterfall #PhuQuocNature #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Took a wrong turn. Found Fairy Waterfall. 4.3 stars, 246 reviews, almost no one here. Pack swimwear. Tag your travel buddy.",
+          "video_caption": "Trail opens. Water drops. Zero crowds. Fairy Waterfall delivering in Phu Quoc.",
+          "hashtags": "#PhuQuocNature #PhuQuocWaterfall #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "Wrong turn. Best accident. Fairy Waterfall, Phu Quoc. 4.3 stars for a reason. #PhuQuoc #PhuQuocWaterfall #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "Took a wrong turn. Found this.",
+          "scenes": [
+            "Overgrown trail entrance, boots stepping in",
+            "Canopy closes overhead, light filters through",
+            "First glimpse of falling water through trees",
+            "Wide shot: full waterfall, rocks, mist rising",
+            "Swimmer enters pool, water splashes camera"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ8zUfc5iXpzERSSpBZR01y2c",
+      "placeName": "Phu Quoc Prison History Museum",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-22-RSSpBZR01y2c-0.jpg",
+        "out/media/2026-12-22-RSSpBZR01y2c-1.jpg",
+        "out/media/2026-12-22-RSSpBZR01y2c-2.jpg",
+        "out/media/2026-12-22-RSSpBZR01y2c-3.jpg",
+        "out/media/2026-12-22-RSSpBZR01y2c-4.jpg",
+        "out/media/2026-12-22-RSSpBZR01y2c-5.jpg",
+        "out/media/2026-12-22-RSSpBZR01y2c-6.jpg",
+        "out/media/2026-12-22-RSSpBZR01y2c-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-22-RSSpBZR01y2c.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "10,073 people reviewed this place. Most tourists still walk straight past it.\n\nPhu Quoc Prison History Museum sits a few minutes from the main strip. French-built, used through the Vietnam War to hold POWs. The mannequin displays are graphic. The history is heavier.\n\nThis island has two sides. Most visitors only see one.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Walking the cells of Phu Quoc's colonial prison. 10,073 reviews and tourists still skip it. This one stays with you.",
+          "first_comment": "#PhuQuoc #PhuQuocHistory #VisitVietnam #TravelTips #ThingsToDoPhuQuoc"
+        },
+        "instagram": {
+          "caption": "10,073 reviews. Tourists still walk past it.\n\nPhu Quoc Prison is real, raw, and worth every minute. Save this.",
+          "video_caption": "Inside the cells of Phu Quoc's war prison. Raw history most visitors skip entirely.",
+          "hashtags": "#PhuQuocHistory #PhuQuocTips #PhuQuocMuseum #VietnamTravel #TravelTips #TravelReels #VisitVietnam"
+        },
+        "tiktok": {
+          "caption": "10K+ reviews and tourists still skip this. Phu Quoc's prison museum is heavy, real, and worth it. #PhuQuoc #VietnamTravel #TravelTips #PhuQuocHistory"
+        },
+        "video_script": {
+          "hook": "10,073 reviews. Still skipped.",
+          "scenes": [
+            "Exterior gate of the prison, slow push-in",
+            "Walking narrow corridor between cell blocks",
+            "Close-up: iron shackles on cell floor",
+            "Mannequin display, camera pulls back slowly",
+            "Visitor reading information board, still frame",
+            "Wide shot of empty courtyard at close of day"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    }
+  ]
+}

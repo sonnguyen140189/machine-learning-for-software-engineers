@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "1,127 reviews. 4.2 stars. And most tourists skip it entirely.\n\nPhu Quoc National Park covers 31,422 hectares of UNESCO Biosphere Reserve. Evergreen forest, rare flora, endemic fauna, unique oceanic species. All of it on the island you're already flying to.\n\nThis isn't a day trip filler. It's the reason Phu Quoc's coastline still looks like it does.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Walking into 31,000+ hectares of UNESCO forest, and the trail is almost empty. This is Phu Quoc National Park, and it's on the island you're already visiting. Don't leave without seeing this side of it.",
+    "first_comment": "#PhuQuoc #PhuQuocNationalPark #VisitVietnam #TravelTips #VietnamTravel #ThingsToDoPhuQuoc #PhuQuocIsland"
+  },
+  "instagram": {
+    "caption": "1,127 reviews. Most tourists still skip this.\n\nPhu Quoc National Park. UNESCO Biosphere. 31,000+ hectares. Already on your island.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "31,000 hectares of UNESCO forest. Empty trails. That's Phu Quoc National Park. Tag your travel buddy.",
+    "hashtags": "#PhuQuocNationalPark #PhuQuocTips #PhuQuocIsland #VietnamTravel #TravelTips #TravelReels #VisitVietnam #NatureTravel"
+  },
+  "tiktok": {
+    "caption": "1,127 reviews and tourists still walk past this. Phu Quoc National Park hits different. #PhuQuoc #VietnamTravel #PhuQuocTips #NatureTravel"
+  },
+  "video_script": {
+    "hook": "1,127 reviews. Still empty.",
+    "scenes": [
+      "Drone pulls back over dense green canopy",
+      "Boots step onto a narrow forest trail",
+      "Close-up: rare bird perched on branch",
+      "Wide shot: sunlight breaks through tall trees",
+      "Sign: UNESCO Biosphere Reserve marker"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
