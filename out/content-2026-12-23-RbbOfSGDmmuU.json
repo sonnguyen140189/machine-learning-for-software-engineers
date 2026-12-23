@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes burnout.\n\nTiên Sơn Đỉnh sits above the noise of Phu Quoc with a 4.8-star rating across 460 reviews. That kind of score doesn't happen by accident.\n\nCome for the elevation. Stay for the quiet. Leave feeling like you actually used your trip.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "460 people rated Tiên Sơn Đỉnh 4.8 stars. Watch why. The views from the top hit different when the island finally goes quiet below you.",
+    "first_comment": "#PhuQuoc #PhuQuocAttractions #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "This place fixes burnout. 4.8★, 460 reviews. Tiên Sơn Đỉnh delivers elevation and silence most of Phu Quoc can't offer.\n\nSave this.",
+    "video_caption": "POV: you stop scrolling resorts and go to Tiên Sơn Đỉnh instead. 4.8 stars. The island below. Worth every step.",
+    "hashtags": "#PhuQuocAttractions #PhuQuocTips #PhuQuocVietnam #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Phu Quoc that doesn't feel touristy. Tiên Sơn Đỉnh. 4.8★ for a reason. #PhuQuoc #PhuQuocTips #VietnamTravel #TravelReels"
+  },
+  "video_script": {
+    "hook": "This place fixes burnout.",
+    "scenes": [
+      "Hike path cutting through dense green",
+      "Feet stepping onto elevated viewpoint",
+      "Island coastline stretching to horizon",
+      "Slow pan over Phu Quoc below",
+      "Traveler sitting still, no phone"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

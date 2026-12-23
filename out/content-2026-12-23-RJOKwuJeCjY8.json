@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you wandered down Hùng Vương and stumbled into The Cheers Phú Quốc. Seafood, cold drinks, real local energy. $15-30 a head for a full table spread. 4.6 stars from people who actually ate here. Not the tourist strip. Not the resort menu. Just good food at a price that makes sense. Save this for your Phu Quoc trip.",
+    "video_caption": "Fresh seafood hitting the table at The Cheers Phú Quốc. Watch the spread come out. This is what $20 gets you on Hùng Vương. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: you found the seafood spot on Hùng Vương. 4.6★, $15-30 a head, zero resort markup. The Cheers Phú Quốc. Save this.",
+    "video_caption": "Seafood order incoming at The Cheers Phú Quốc. $20 a head. This is the move.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #SeafoodVietnam"
+  },
+  "tiktok": {
+    "caption": "Walked down Hùng Vương and found this. Seafood for $15-30 a head. 4.6★. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "POV: best seafood on Hùng Vương",
+    "scenes": [
+      "Street-level walk down Hùng Vương",
+      "Exterior sign: The Cheers Phú Quốc",
+      "Dishes arriving on the table",
+      "Close-up: fresh seafood plated",
+      "Bill reveal, under $30 per person"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

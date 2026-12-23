@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you took the trail nobody told you about and found Suối Đá Bàn. Flat granite boulders. Natural pools carved by the stream. Zero crowd energy. This is Phu Quoc before the resorts showed up. Rated 4.5 stars by 97 people who clearly kept it quiet. Wear grip shoes, bring water, go early. Save this for your Phu Quoc trip.",
+    "video_caption": "Jumping boulder to boulder above the stream at Suối Đá Bàn. No resort. No beach bar. Just you, the water, and flat granite slabs that go on forever. This is the trail version of Phu Quoc.",
+    "first_comment": "#PhuQuoc #PhuQuocNature #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Took a trail. Found Suối Đá Bàn. 4.5 stars, 97 reviews, zero hype. Grip shoes. Go early. Tag your travel buddy.",
+    "video_caption": "Stream. Granite slabs. No tourists. Suối Đá Bàn hits different when you earn it on foot.",
+    "hashtags": "#PhuQuocNature #PhuQuocTips #PhuQuocTrail #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Took the wrong trail. Ended up at Suối Đá Bàn. Worth every wrong turn. #PhuQuoc #PhuQuocNature #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "Took the trail. Found this.",
+    "scenes": [
+      "Hiker enters dense jungle trail",
+      "Stream appears through the trees",
+      "Wide shot: granite boulders fill frame",
+      "Feet hopping rock to rock above water",
+      "Person sits on flat boulder, stream below"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

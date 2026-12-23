@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.6 stars. 6,902 reviews. Novotel Phu Quoc Resort keeps delivering.\n\nContemporary rooms and private-pool villas sitting right on a palm-lined beach at Đường Bào. This is the kind of resort where you check in and immediately cancel your day plans.\n\nThe numbers don't lie. Nearly 7,000 travelers rated it this high for a reason.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Palm beach out the window. Private pool off the deck. Novotel Phu Quoc Resort rated 4.6 stars across 6,902 reviews. Walk through what nearly 7,000 guests kept coming back for.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "6,902 reviews. 4.6 stars. Novotel Phu Quoc Resort earns every one.\n\nPrivate-pool villas. Palm beach. Đường Bào.\n\nTag your travel buddy.",
+    "video_caption": "Private pool. Palm beach. 4.6 stars from nearly 7,000 guests. Novotel Phu Quoc Resort on Đường Bào. This is why the reviews don't stop.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "6,902 reviews rated this 4.6 stars. Novotel Phu Quoc Resort hits different. #PhuQuoc #PhuQuocResort #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "6,902 reviews. 4.6 stars.",
+    "scenes": [
+      "Aerial pan over palm-lined beach",
+      "Resort entrance, guests checking in",
+      "Private pool villa door swings open",
+      "Pool deck with beach view behind",
+      "Close-up: 4.6 stars on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

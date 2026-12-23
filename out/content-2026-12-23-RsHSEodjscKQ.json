@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "540 reviews. 4.1 stars. And most tourists walk straight past Suối Đá Bàn.\n\nThis eco park is the real Phu Quoc. Rock pools, jungle streams, and zero beach-club crowds. Bring water shoes. The stones are worth climbing.\n\nNot every day in Phu Quoc needs a sunbed. Save this for your Phu Quoc trip.",
+    "video_caption": "Rock pools, jungle streams, 540 people rated it 4.1 stars. Suối Đá Bàn is the Phu Quoc trip most tourists never take. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocNature #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "540 reviews. 4.1 stars. Most tourists skip Suối Đá Bàn completely.\nRock pools. Jungle streams. Zero crowds. Save this.",
+    "video_caption": "Climbing rock pools at Suối Đá Bàn. 540 people rated it 4.1 stars and it's still empty.",
+    "hashtags": "#PhuQuocNature #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "540 reviews and tourists still skip this. Suối Đá Bàn hits different. #PhuQuoc #PhuQuocNature #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "540 reviews. Still empty.",
+    "scenes": [
+      "Aerial pan over jungle stream",
+      "Feet stepping across flat rock pools",
+      "Water rushing between boulder gaps",
+      "Wide shot of empty stone landscape",
+      "Close-up: crystal water over dark rocks"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "8,524 reviews. 4.8 stars. At a lobster cave on the water.\n\nHải sản Động Tôm Hùm sits right on Đường Bạch Đằng and it earns every one of those ratings. Fresh lobster, live tanks, serious seafood. This is Phu Quoc at its most unapologetic. Budget for it, $100+ per person, and don't rush the meal.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Live lobsters. Open tanks. 8,524 people rated this 4.8 stars and you can see exactly why the second you walk in. Hải sản Động Tôm Hùm on Đường Bạch Đằng. Book ahead.",
+    "first_comment": "#PhuQuoc #PhuQuocSeafood #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocRestaurants"
+  },
+  "instagram": {
+    "caption": "8,524 reviews. 4.8 stars. Hải sản Động Tôm Hùm is not a debate.\n\nLive lobster. Waterfront. Worth every dollar. Save this.",
+    "video_caption": "Live tanks. 4.8 stars from 8,524 people. Hải sản Động Tôm Hùm hits different when the lobster is this fresh.",
+    "hashtags": "#PhuQuocSeafood #PhuQuocFood #PhuQuocTips #PhuQuocRestaurants #VietnamTravel #TravelTips #TravelReels #FoodTravel"
+  },
+  "tiktok": {
+    "caption": "8,524 reviews at 4.8 stars. Hải sản Động Tôm Hùm is the move. #PhuQuoc #PhuQuocSeafood #VietnamTravel #FoodTok"
+  },
+  "video_script": {
+    "hook": "8,524 reviews. 4.8 stars.",
+    "scenes": [
+      "Exterior shot, Đường Bạch Đằng waterfront",
+      "Pan across live lobster tanks",
+      "Chef pulling lobster from tank",
+      "Plated lobster arriving at table",
+      "Close-up: fork breaking into tail",
+      "Wide shot: full table, candlelight, water view"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

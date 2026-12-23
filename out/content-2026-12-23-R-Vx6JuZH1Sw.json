@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "3,604 reviews. 4.7 stars. For a $100+ seafood dinner in Phu Quoc.\n\nNhà hàng Vịnh Xanh Phú Quốc earns every one of them. Fresh catch, waterfront setting on Đường Trần Hưng Đạo, and plates that justify the splurge. This is where you go when it's the last night and you want to do it right.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Plates arriving at Nhà hàng Vịnh Xanh Phú Quốc. Fresh seafood, waterfront table, 4.7 stars across 3,604 reviews. Worth every dollar of the splurge.",
+    "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "3,604 reviews. 4.7 stars. Nhà hàng Vịnh Xanh Phú Quốc hits different.\n\nSave this for the last night.",
+    "video_caption": "Fresh catch landing on the table at Nhà hàng Vịnh Xanh Phú Quốc. 4.7 stars don't lie.",
+    "hashtags": "#PhuQuocSeafood #PhuQuocRestaurants #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodTravelAsia"
+  },
+  "tiktok": {
+    "caption": "3,604 people rated this place 4.7 stars. Nhà hàng Vịnh Xanh Phú Quốc. Worth it. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "3,604 reviews. 4.7 stars.",
+    "scenes": [
+      "Exterior shot, waterfront entrance sign",
+      "Tank of live seafood, crab and lobster moving",
+      "Chef plating fresh grilled fish",
+      "Wide table spread, four dishes arriving",
+      "Close-up: fork breaking into white fish flesh",
+      "Sunset light hitting the water from the table"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

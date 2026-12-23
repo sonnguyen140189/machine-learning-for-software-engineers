@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists book the same 5 resorts. Locals know Andochine Resort & Spa Phu Quoc.\n\n4.8 stars across 1,021 reviews. Sitting inside Sonasea Villas & Resort 2 on Đường Bào, away from the crowded strip. The kind of property that earns repeat stays, not just first impressions.\n\nIf your Phu Quoc trip needs a proper base, this is it.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "1,021 people rated this 4.8 stars. Andochine Resort & Spa Phu Quoc sits off the tourist drag on Đường Bào. This is what a good call looks like. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Tourists skip this. 1,021 reviewers didn't. Andochine Resort & Spa Phu Quoc, 4.8 stars on Đường Bào.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "4.8 stars. 1,021 reviews. Andochine Resort & Spa Phu Quoc is not the one everyone books. That's the point.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "The resort tourists walk past. 4.8 stars says everything. #PhuQuoc #PhuQuocHotel #TravelTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Tourists keep missing this resort.",
+    "scenes": [
+      "Aerial pan over Sonasea complex",
+      "Resort entrance, wide and unhurried",
+      "Pool area, few guests visible",
+      "Close-up: 4.8 stars on screen",
+      "Room reveal, natural light flooding in"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

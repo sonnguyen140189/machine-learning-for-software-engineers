@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "SHOCK_PRICE",
+  "facebook": {
+    "caption": "Fresh seafood in Phu Quoc for under $30 a head. TUNA Restaurant on Trần Hưng Đạo is pulling 4.8 stars across 749 reviews and the plates look like they belong in a spot twice the price. Grilled fish, local catches, right off the water. This is the meal tourists overpay for elsewhere. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch this plate land on the table and try not to book a flight. TUNA Restaurant. 4.8 stars. Under $30 a person. Phu Quoc seafood at its best.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #SeafoodPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Under $30 for a 4.8-star seafood dinner in Phu Quoc. TUNA Restaurant, Trần Hưng Đạo. 749 reviews don't lie. Tag your travel buddy.",
+    "video_caption": "Seafood this fresh for this price. TUNA Restaurant is the move. 4.8 stars. Under $30.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #SeafoodPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "Under $30 for 4.8-star seafood in Phu Quoc. TUNA Restaurant is the answer. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Under $30. 4.8 stars. PHU QUOC.",
+    "scenes": [
+      "Exterior shot of TUNA Restaurant sign",
+      "Server carries loaded seafood platter",
+      "Close-up: grilled fish hits the table",
+      "Wide shot: full spread, local diners around",
+      "Phone screen shows 4.8 stars, 749 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists keep walking past this. Khu du lịch Suối Tranh sits in the middle of Phu Quoc and most visitors never make it here. Jungle trails. A real waterfall. Actual shade when the beach heat gets too much. 4.3 stars from 238 reviews and still nowhere near crowded. Wear proper shoes. Bring water. Go early. Save this for your Phu Quoc trip.",
+    "video_caption": "Jungle path, cold water, zero crowds. Khu du lịch Suối Tranh is what Phu Quoc looks like before the resorts. 4.3 stars. Most tourists skip it completely. Don't.",
+    "first_comment": "#PhuQuoc #PhuQuocNature #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Tourists keep walking past Khu du lịch Suối Tranh. Jungle trails, a real waterfall, 4.3 stars. Go early. Tag your travel buddy.",
+    "video_caption": "Cold water. Real jungle. Zero resort crowds. Khu du lịch Suối Tranh hits different.",
+    "hashtags": "#PhuQuocNature #PhuQuocHiking #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "The waterfall hike tourists skip in Phu Quoc. Khu du lịch Suối Tranh. Go early. #PhuQuoc #PhuQuocNature #PhuQuocTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this.",
+    "scenes": [
+      "Wide shot: jungle trail entrance, dense canopy",
+      "Feet stepping over roots, close-up",
+      "Stream appearing through trees, slow pan",
+      "Waterfall cascading, mist visible",
+      "Empty trail looking back, no crowds"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
