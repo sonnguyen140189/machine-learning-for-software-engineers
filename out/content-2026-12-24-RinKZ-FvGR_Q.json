@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists book the big resort dive shops. Locals point you here instead.\n\nVipDive Phu Quoc at Cửa Lấp is running a perfect 5.0★ across 94 reviews. That rating doesn't happen by accident. Small operation, serious instruction, and they actually care whether you come up breathing correctly.\n\nIf you're doing your first open water cert or just want a guided dive without the cattle-boat crowd, this is the spot to call.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "94 divers rated this place 5.0 stars. Every single one. VipDive Phu Quoc at Cửa Lấp is what happens when a dive school actually gives a damn. Book before the resort crowd finds it.",
+    "first_comment": "#PhuQuoc #PhuQuocDiving #ScubaDivingPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Locals don't send you to the resort dive shop. They send you to VipDive Phu Quoc. 5.0★, 94 reviews. Zero exceptions.\n\nTag your dive buddy.",
+    "video_caption": "5.0 stars. 94 reviews. No resort markup. VipDive Phu Quoc hits different. Comment if you're PADI certified.",
+    "hashtags": "#PhuQuocDiving #PhuQuocTips #ScubaDivingVietnam #VietnamTravel #TravelTips #TravelReels #DivingLife"
+  },
+  "tiktok": {
+    "caption": "The dive school locals actually recommend in Phu Quoc. 5.0★ no cap. #PhuQuoc #ScubaDiving #VietnamTravel #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "Locals don't tell tourists this.",
+    "scenes": [
+      "Aerial shot: Cửa Lấp coastline, calm water",
+      "Gear laid out on dock, instructor checks equipment",
+      "Student enters water, bubbles rise to surface",
+      "Underwater: coral reef, diver floats through frame",
+      "Close-up: 5.0★ review screen, 94 ratings"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

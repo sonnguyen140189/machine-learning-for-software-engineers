@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "9,770 reviews. 4.7 stars. Best Western Premier Sonasea Phú Quốc keeps showing up on every 'best resort' list for a reason. Full-service resort on Đường Bào, solid infrastructure, and a rating that holds across nearly 10,000 stays. That's not luck. That's consistency. Save this for your Phu Quoc trip.",
+    "video_caption": "Panning across the pool at Best Western Premier Sonasea Phú Quốc. 9,770 people rated this 4.7 stars. Watch why.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "9,770 reviews. 4.7 stars. Best Western Premier Sonasea Phú Quốc earns it every time. Save this for your Phu Quoc trip.",
+    "video_caption": "Nearly 10,000 stays. Still 4.7 stars. Best Western Premier Sonasea Phú Quốc delivers. Tag your travel buddy.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "9,770 reviews and still 4.7 stars. Best Western Premier Sonasea Phú Quốc hits different. #PhuQuoc #PhuQuocResort #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "9,770 reviews. 4.7 stars.",
+    "scenes": [
+      "Aerial shot of resort grounds from above",
+      "Slow pan across main pool at golden hour",
+      "Close-up of room balcony view",
+      "Lobby check-in desk, staff in motion",
+      "Rating card: 4.7★ 9,770 reviews on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

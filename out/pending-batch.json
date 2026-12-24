@@ -1,0 +1,524 @@
+{
+  "stamp": "2026-12-24",
+  "items": [
+    {
+      "placeId": "ChIJF9qetGKMpzER2yzXvft5qgg",
+      "placeName": "Phú Quốc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-24-R2yzXvft5qgg-0.jpg",
+        "out/media/2026-12-24-R2yzXvft5qgg-1.jpg",
+        "out/media/2026-12-24-R2yzXvft5qgg-2.jpg",
+        "out/media/2026-12-24-R2yzXvft5qgg-3.jpg",
+        "out/media/2026-12-24-R2yzXvft5qgg-4.jpg",
+        "out/media/2026-12-24-R2yzXvft5qgg-5.jpg",
+        "out/media/2026-12-24-R2yzXvft5qgg-6.jpg",
+        "out/media/2026-12-24-R2yzXvft5qgg-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "6,448 reviews. 4.4 stars. And Phu Quoc still surprises first-timers every single day.\n\nWhite-sand beaches. Dense jungle hiking trails. Resorts for every budget. This island does a lot, and does it well.\n\nIf you're planning Vietnam, Phú Quốc belongs on the itinerary. Not someday. This trip.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Jungle trails in the morning. White-sand beaches by noon. That's one day on Phú Quốc. 6,448 people rated it 4.4 stars, and you can see exactly why.",
+          "first_comment": "#PhuQuoc #PhuQuocIsland #VisitVietnam #VietnamTravel #TravelTips #IslandLife #PhuQuocTips"
+        },
+        "instagram": {
+          "caption": "6,448 reviews. 4.4 stars. Phú Quốc delivers every time.\n\nBeaches, jungle hikes, resorts. One island, zero excuses.\n\nTag your travel buddy.",
+          "video_caption": "Beach at sunrise. Jungle by 9am. Phú Quốc packs more into one day than most destinations pack into a week.",
+          "hashtags": "#PhuQuoc #PhuQuocIsland #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #IslandTravel #VisitVietnam #VietnamIsland"
+        },
+        "tiktok": {
+          "caption": "6,448 reviews. 4.4 stars. Phú Quốc hits different. #PhuQuoc #VietnamTravel #TravelTips #IslandLife"
+        },
+        "video_script": {
+          "hook": "6,448 reviews. 4.4 stars.",
+          "scenes": [
+            "Aerial shot of white-sand coastline",
+            "Waves hitting an empty beach at dawn",
+            "Hiker moving through dense jungle trail",
+            "Resort pool overlooking the ocean",
+            "Local market stalls, motion and color",
+            "Wide sunset over the island horizon"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJS4Ky0oiPpzERbE8mbGFjZ4k",
+      "placeName": "Ham Ninh fishing town",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-24-RbE8mbGFjZ4k-0.jpg",
+        "out/media/2026-12-24-RbE8mbGFjZ4k-1.jpg",
+        "out/media/2026-12-24-RbE8mbGFjZ4k-2.jpg",
+        "out/media/2026-12-24-RbE8mbGFjZ4k-3.jpg",
+        "out/media/2026-12-24-RbE8mbGFjZ4k-4.jpg",
+        "out/media/2026-12-24-RbE8mbGFjZ4k-5.jpg",
+        "out/media/2026-12-24-RbE8mbGFjZ4k-6.jpg",
+        "out/media/2026-12-24-RbE8mbGFjZ4k-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-24-RbE8mbGFjZ4k.mp4",
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you skip the resort beach for one morning and end up here.\n\nHam Ninh is a real working fishing village on the east coast of Phu Quoc. Wooden boats, crab traps, old women selling grilled seafood straight off the dock. No beach clubs. No DJs.\n\nThis is what Phu Quoc looked like before the resorts arrived.\n\n4.1★ from 1,090 reviews. Go before 9am. Save this for your Phu Quoc trip.",
+          "video_caption": "Wooden boats rocking. Crabs pulled straight from the trap. Ham Ninh fishing village hits different at sunrise. 4.1★ and most tourists walk right past it.",
+          "first_comment": "#PhuQuoc #PhuQuocTravel #VisitVietnam #TravelTips #VietnamTravel #PhuQuocTips #ThingsToDoPhuQuoc"
+        },
+        "instagram": {
+          "caption": "POV: you took the east coast road and found Ham Ninh.\n\nReal boats. Real fishermen. Grilled crab on the dock. 4.1★, 1,090 reviews.\n\nTag your travel buddy.",
+          "video_caption": "Boats in. Crabs out. Ham Ninh fishing village before the crowds arrive. This is Phu Quoc without the filter.",
+          "hashtags": "#PhuQuocTravel #PhuQuocTips #PhuQuocFood #VietnamTravel #TravelTips #TravelReels #VisitVietnam #PhuQuocIsland"
+        },
+        "tiktok": {
+          "caption": "Took the east road. Found Ham Ninh. Fresh crab, fishing boats, zero tourists. #PhuQuoc #VietnamTravel #TravelTips #PhuQuocTips"
+        },
+        "video_script": {
+          "hook": "POV: you found the real Phu Quoc",
+          "scenes": [
+            "Aerial: wooden boats line the dock",
+            "Close-up: crab traps pulled from water",
+            "Vendor grills seafood on open flame",
+            "Fishermen sort the morning catch",
+            "Wide shot: village before tourist rush"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJuV0Hp8KNpzER0WP9kmtfxoo",
+      "placeName": "Into The Blue - Phu Quoc Snorkeling Boat Trip",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-24-R0WP9kmtfxoo-0.jpg",
+        "out/media/2026-12-24-R0WP9kmtfxoo-1.jpg",
+        "out/media/2026-12-24-R0WP9kmtfxoo-2.jpg",
+        "out/media/2026-12-24-R0WP9kmtfxoo-3.jpg",
+        "out/media/2026-12-24-R0WP9kmtfxoo-4.jpg",
+        "out/media/2026-12-24-R0WP9kmtfxoo-5.jpg",
+        "out/media/2026-12-24-R0WP9kmtfxoo-6.jpg",
+        "out/media/2026-12-24-R0WP9kmtfxoo-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "742 reviews. Perfect 5.0 stars. Zero fluff.\n\nInto The Blue on Đường Trần Hưng Đạo is the snorkeling boat trip locals and repeat visitors keep rating a full five. No paid placement. No gimmick. Just consistent water, consistent crew, consistent results.\n\nBook early. It sells out. Save this for your Phu Quoc trip.",
+          "video_caption": "Watch the moment the mask goes on and the reef comes alive. Into The Blue runs the snorkeling boat trip everyone on this island keeps rating 5.0. 742 times. Book it before your dates fill up.",
+          "first_comment": "#PhuQuoc #PhuQuocSnorkeling #ThingsToDoPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+        },
+        "instagram": {
+          "caption": "742 reviews. 5.0 stars. Into The Blue delivers every single time.\n\nTop-rated snorkeling boat trip on the island. Book early.\n\nTag your travel buddy.",
+          "video_caption": "5.0 stars across 742 trips. Into The Blue snorkeling, Phu Quoc. The reef does the talking.",
+          "hashtags": "#PhuQuocSnorkeling #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc #VisitVietnam #IslandLife"
+        },
+        "tiktok": {
+          "caption": "742 reviews. PERFECT 5 stars. Into The Blue snorkeling Phu Quoc hits different. #PhuQuoc #PhuQuocSnorkeling #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "742 reviews. PERFECT 5.0★",
+          "scenes": [
+            "Boat leaving dock at sunrise",
+            "Crew handing out masks and fins",
+            "Diver drops below crystal surface",
+            "Close-up of coral and reef fish",
+            "Group laughing on deck after dive",
+            "5.0 star rating fills the screen"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJr3Ri4nKNpzERO5jEgIBd3hw",
+      "placeName": "Lặn biển Phú Quốc - Delight Diving",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-24-RO5jEgIBd3hw-0.jpg",
+        "out/media/2026-12-24-RO5jEgIBd3hw-1.jpg",
+        "out/media/2026-12-24-RO5jEgIBd3hw-2.jpg",
+        "out/media/2026-12-24-RO5jEgIBd3hw-3.jpg",
+        "out/media/2026-12-24-RO5jEgIBd3hw-4.jpg",
+        "out/media/2026-12-24-RO5jEgIBd3hw-5.jpg",
+        "out/media/2026-12-24-RO5jEgIBd3hw-6.jpg",
+        "out/media/2026-12-24-RO5jEgIBd3hw-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-24-RO5jEgIBd3hw.mp4",
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you booked a dive with Lặn biển Phú Quốc - Delight Diving and didn't expect much. Then you're 10 meters down watching reef fish dart past coral and you forget what stress feels like.\n\n5.0 stars. 209 reviews. Perfect score.\n\nTrần Hưng Đạo street, Duong Dong. Easy to find, hard to forget.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Gear on. Giant stride off the boat. That first breath underwater at Delight Diving hits different. 5.0 stars from 209 divers. Book before it fills.",
+          "first_comment": "#PhuQuoc #PhuQuocDiving #DivingVietnam #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocTips #VietnamTravel"
+        },
+        "instagram": {
+          "caption": "POV: you dropped underwater with Lặn biển Phú Quốc - Delight Diving and the reef did the rest.\n\n5.0★ across 209 reviews. Save this.",
+          "video_caption": "First breath underwater. Reef coming into focus. This is why people come to Phu Quoc. Delight Diving. 5.0★.",
+          "hashtags": "#PhuQuocDiving #PhuQuocTips #DivingVietnam #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "5.0 stars. 209 dives worth of proof. Lặn biển Phú Quốc - Delight Diving is the real deal. #PhuQuocDiving #PhuQuoc #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "POV: you found the best dive in Phu Quoc",
+          "scenes": [
+            "Gear up on the boat deck",
+            "Giant stride entry off the bow",
+            "Descend past coral columns",
+            "Reef fish swarm the camera",
+            "5.0 stars, 209 reviews on screen"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJhwi1TFqTpzERiZQmfO7PxUY",
+      "placeName": "Rooty Trip Phú Quốc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-24-RiZQmfO7PxUY-0.jpg",
+        "out/media/2026-12-24-RiZQmfO7PxUY-1.jpg",
+        "out/media/2026-12-24-RiZQmfO7PxUY-2.jpg",
+        "out/media/2026-12-24-RiZQmfO7PxUY-3.jpg",
+        "out/media/2026-12-24-RiZQmfO7PxUY-4.jpg",
+        "out/media/2026-12-24-RiZQmfO7PxUY-5.jpg",
+        "out/media/2026-12-24-RiZQmfO7PxUY-6.jpg",
+        "out/media/2026-12-24-RiZQmfO7PxUY-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists book the big-name tour operators. Locals point you to Rooty Trip Phú Quốc. 4.8 stars across 1,081 reviews on a street most visitors scroll past. The kind of agency that actually knows which spots are worth your day. Save this for your Phu Quoc trip.",
+          "video_caption": "1,081 people rated this Phu Quoc tour agency 4.8 stars. It's on Đường Trần Hưng Đạo and barely on the tourist radar. Book here before the crowds figure it out.",
+          "first_comment": "#PhuQuoc #PhuQuocTours #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Locals don't post about Rooty Trip Phú Quốc. 4.8 stars. 1,081 reviews. Find it on Đường Trần Hưng Đạo. Save this.",
+          "video_caption": "4.8 stars and 1,081 reviews deep. Rooty Trip Phú Quốc is the tour agency regulars keep to themselves.",
+          "hashtags": "#PhuQuocTours #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "The tour agency Phu Quoc regulars actually use. 4.8★ 1,081 reviews. #PhuQuoc #PhuQuocTours #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "Locals don't post about this.",
+          "scenes": [
+            "Street sign: Đường Trần Hưng Đạo rolls past",
+            "Storefront of Rooty Trip Phú Quốc appears",
+            "Close-up: 4.8 stars, 1,081 reviews on screen",
+            "Staff reviewing a tour map with a traveler",
+            "Cut to happy customers boarding a tour boat"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ9xs8gteNpzERinKZ-FvGR_Q",
+      "placeName": "VipDive Phu Quoc",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-24-RinKZ-FvGR_Q-0.jpg",
+        "out/media/2026-12-24-RinKZ-FvGR_Q-1.jpg",
+        "out/media/2026-12-24-RinKZ-FvGR_Q-2.jpg",
+        "out/media/2026-12-24-RinKZ-FvGR_Q-3.jpg",
+        "out/media/2026-12-24-RinKZ-FvGR_Q-4.jpg",
+        "out/media/2026-12-24-RinKZ-FvGR_Q-5.jpg",
+        "out/media/2026-12-24-RinKZ-FvGR_Q-6.jpg",
+        "out/media/2026-12-24-RinKZ-FvGR_Q-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-24-RinKZ-FvGR_Q.mp4",
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists book the big resort dive shops. Locals point you here instead.\n\nVipDive Phu Quoc at Cửa Lấp is running a perfect 5.0★ across 94 reviews. That rating doesn't happen by accident. Small operation, serious instruction, and they actually care whether you come up breathing correctly.\n\nIf you're doing your first open water cert or just want a guided dive without the cattle-boat crowd, this is the spot to call.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "94 divers rated this place 5.0 stars. Every single one. VipDive Phu Quoc at Cửa Lấp is what happens when a dive school actually gives a damn. Book before the resort crowd finds it.",
+          "first_comment": "#PhuQuoc #PhuQuocDiving #ScubaDivingPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Locals don't send you to the resort dive shop. They send you to VipDive Phu Quoc. 5.0★, 94 reviews. Zero exceptions.\n\nTag your dive buddy.",
+          "video_caption": "5.0 stars. 94 reviews. No resort markup. VipDive Phu Quoc hits different. Comment if you're PADI certified.",
+          "hashtags": "#PhuQuocDiving #PhuQuocTips #ScubaDivingVietnam #VietnamTravel #TravelTips #TravelReels #DivingLife"
+        },
+        "tiktok": {
+          "caption": "The dive school locals actually recommend in Phu Quoc. 5.0★ no cap. #PhuQuoc #ScubaDiving #VietnamTravel #PhuQuocTips"
+        },
+        "video_script": {
+          "hook": "Locals don't tell tourists this.",
+          "scenes": [
+            "Aerial shot: Cửa Lấp coastline, calm water",
+            "Gear laid out on dock, instructor checks equipment",
+            "Student enters water, bubbles rise to surface",
+            "Underwater: coral reef, diver floats through frame",
+            "Close-up: 5.0★ review screen, 94 ratings"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ9zpQVL2NpzERMZkMx_I5qFw",
+      "placeName": "ỐC CHỢ ĐÊM",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-24-RMZkMx_I5qFw-0.jpg",
+        "out/media/2026-12-24-RMZkMx_I5qFw-1.jpg",
+        "out/media/2026-12-24-RMZkMx_I5qFw-2.jpg",
+        "out/media/2026-12-24-RMZkMx_I5qFw-3.jpg",
+        "out/media/2026-12-24-RMZkMx_I5qFw-4.jpg",
+        "out/media/2026-12-24-RMZkMx_I5qFw-5.jpg",
+        "out/media/2026-12-24-RMZkMx_I5qFw-6.jpg",
+        "out/media/2026-12-24-RMZkMx_I5qFw-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you wandered past Chợ đêm Phú Quốc and spotted locals crowding a sidewalk table stacked with shells.\n\nThat's ỐC CHỢ ĐÊM at 36 Đường Nguyễn Trãi. 4.2 stars, 167 reviews, $15-30 a head for a full spread of fresh ốc straight off the night market strip.\n\nOrder loud, eat messy, repeat.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Cracking shells under neon lights at ỐC CHỢ ĐÊM. This is what $20 gets you at the Phu Quoc night market. The table next to us ordered three rounds. We understood why fast.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #NightMarketPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Walked past Chợ đêm Phú Quốc. Followed the crowd. Ended up at ỐC CHỢ ĐÊM.\n\n4.2★, $15-30/head, shells stacked high. Tag your travel buddy.",
+          "video_caption": "Shells, neon, $20. ỐC CHỢ ĐÊM hits different after dark. Don't walk past it.",
+          "hashtags": "#PhuQuocFood #PhuQuocNightMarket #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #SeafoodVietnam"
+        },
+        "tiktok": {
+          "caption": "Followed the locals. Found ỐC CHỢ ĐÊM. $20, full table of shells. #PhuQuoc #PhuQuocFood #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "Followed the crowd. Found this.",
+          "scenes": [
+            "Busy street outside Chợ đêm Phú Quốc at night",
+            "Pan to packed tables, shells piled on newspapers",
+            "Close-up hands cracking open fresh ốc",
+            "Steam rising from a sizzling clay pot",
+            "Bill arrives, camera lingers on total"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJuc0GvNH1pzER9rnXP_FJS-Q",
+      "placeName": "Viet Sail Phu Quoc - Sailing School - Rental & Tours",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-24-R9rnXP_FJS-Q-0.jpg",
+        "out/media/2026-12-24-R9rnXP_FJS-Q-1.jpg",
+        "out/media/2026-12-24-R9rnXP_FJS-Q-2.jpg",
+        "out/media/2026-12-24-R9rnXP_FJS-Q-3.jpg",
+        "out/media/2026-12-24-R9rnXP_FJS-Q-4.jpg",
+        "out/media/2026-12-24-R9rnXP_FJS-Q-5.jpg",
+        "out/media/2026-12-24-R9rnXP_FJS-Q-6.jpg",
+        "out/media/2026-12-24-R9rnXP_FJS-Q-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-24-R9rnXP_FJS-Q.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "5.0 stars. 130 reviews. Zero complaints.\n\nViet Sail Phú Quốc runs sailing lessons, rentals, and tours out of Peppercorn Beach Resort near Gành Dầu. Whether you've never touched a sail or just want to skip the tourist boat crowds, this is where to do it.\n\nNorth Phu Quoc. Open water. Perfect wind conditions.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Sails up off the north coast of Phu Quoc. Viet Sail Phú Quốc holds a perfect 5.0 from 130 sailors. Learn the ropes or rent and go. This is not a party cruise. This is the real thing.",
+          "first_comment": "#PhuQuoc #PhuQuocActivities #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "5.0 stars. 130 reviews. Viet Sail Phú Quốc delivers every time.\n\nSailing school, rentals, and tours. North Phu Quoc. No crowds.\n\nTag your travel buddy.",
+          "video_caption": "Catching wind off Gành Dầu with a perfect 5.0 rating. Viet Sail Phú Quốc, north Phu Quoc. Book it.",
+          "hashtags": "#PhuQuocActivities #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SailingVietnam"
+        },
+        "tiktok": {
+          "caption": "5.0 stars, 130 reviews. Viet Sail Phú Quốc hits different. #PhuQuoc #PhuQuocActivities #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "5.0 stars. 130 reviews.",
+          "scenes": [
+            "Sail rises against blue sky",
+            "Instructor adjusts rigging on dock",
+            "Wide shot: open water, no other boats",
+            "Sailor holds the tiller, grins",
+            "Aerial: sailboat cutting north Phu Quoc coast"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJSVVo1BORpzERFyzoL0kEyZE",
+      "placeName": "PHƯƠNG NHI TOUR – Island & Fishing Tour",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-24-RFyzoL0kEyZE-0.jpg",
+        "out/media/2026-12-24-RFyzoL0kEyZE-1.jpg",
+        "out/media/2026-12-24-RFyzoL0kEyZE-2.jpg",
+        "out/media/2026-12-24-RFyzoL0kEyZE-3.jpg",
+        "out/media/2026-12-24-RFyzoL0kEyZE-4.jpg",
+        "out/media/2026-12-24-RFyzoL0kEyZE-5.jpg",
+        "out/media/2026-12-24-RFyzoL0kEyZE-6.jpg",
+        "out/media/2026-12-24-RFyzoL0kEyZE-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you stop booking big-resort tours and actually go fishing with locals.\n\nPhương Nhi Tour runs island and fishing trips out of Phú Quốc. Small operation, 4.7 stars, 57 reviews. The kind of outfit where the crew knows every sandbar by name.\n\nSkip the crowded speedboat packages. This is the other kind of day on the water.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Cast a line off a local fishing boat in Phú Quốc. Phương Nhi Tour keeps it small, keeps it real. 4.7 stars from people who've done it. Book before the crowds catch on.",
+          "first_comment": "#PhuQuoc #PhuQuocTours #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "POV: you traded the resort pool for a fishing boat in Phú Quốc.\n\nPhương Nhi Tour. 4.7★. The real deal.\n\nTag your travel buddy.",
+          "video_caption": "Fishing with locals off Phú Quốc. Phương Nhi Tour. 4.7 stars. Small crew, real experience.",
+          "hashtags": "#PhuQuocTours #PhuQuocTravel #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #IslandTour"
+        },
+        "tiktok": {
+          "caption": "Stop booking tourist packages. Try Phương Nhi Tour instead. 4.7★ fishing + island trips in Phú Quốc. #PhuQuoc #PhuQuocTours #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "POV: fishing with locals in Phu Quoc",
+          "scenes": [
+            "Boat leaving shore at sunrise",
+            "Crew casting nets into open water",
+            "Close-up: fresh catch pulled aboard",
+            "Wide shot: small islands on the horizon",
+            "Traveler holding fishing line, grinning"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJLa_VvluMpzERVdeTFM021V4",
+      "placeName": "Jerry's Jungle Tours",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-24-RVdeTFM021V4-0.jpg",
+        "out/media/2026-12-24-RVdeTFM021V4-1.jpg",
+        "out/media/2026-12-24-RVdeTFM021V4-2.jpg",
+        "out/media/2026-12-24-RVdeTFM021V4-3.jpg",
+        "out/media/2026-12-24-RVdeTFM021V4-4.jpg",
+        "out/media/2026-12-24-RVdeTFM021V4-5.jpg",
+        "out/media/2026-12-24-RVdeTFM021V4-6.jpg",
+        "out/media/2026-12-24-RVdeTFM021V4-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-24-RVdeTFM021V4.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.5 stars. 72 reviews. And most tourists in Phu Quoc have no idea Jerry's Jungle Tours exists.\n\nBased in Cửa Lấp, this is where you get off the resort strip and actually see the island. Jungle. Mangroves. The Phu Quoc nobody photographs.\n\nSmall group. Local guides. Zero resort-tour-bus energy.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Boat cutting through the mangroves at Cửa Lấp. No resort. No crowd. Just you and the actual island. Jerry's Jungle Tours delivers what the beach hotels don't. Tag your travel buddy.",
+          "first_comment": "#PhuQuoc #PhuQuocTours #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "4.5 stars. 72 reviews. Zero resort energy.\n\nJerry's Jungle Tours, Cửa Lấp. The side of Phu Quoc nobody books. Save this.",
+          "video_caption": "Mangroves, jungle, local guides. Jerry's Jungle Tours at Cửa Lấp goes where the tour buses don't.",
+          "hashtags": "#PhuQuocTours #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocActivities"
+        },
+        "tiktok": {
+          "caption": "4.5★ jungle tour in Phu Quoc most tourists skip. Cửa Lấp hits different. #PhuQuoc #PhuQuocTours #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "4.5★. Most tourists skip this.",
+          "scenes": [
+            "Aerial: mangrove channels, Cửa Lấp",
+            "Boat launches from small dock",
+            "Guide points into dense jungle",
+            "Close-up: wildlife in canopy",
+            "Group wades through shallow water",
+            "Sunset over jungle, no resort in sight"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJyQi3u2GMpzERVXgllKB2V_A",
+      "placeName": "RED RIVER TOURS",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2026-12-24-RVXgllKB2V_A-0.jpg",
+        "out/media/2026-12-24-RVXgllKB2V_A-1.jpg",
+        "out/media/2026-12-24-RVXgllKB2V_A-2.jpg",
+        "out/media/2026-12-24-RVXgllKB2V_A-3.jpg",
+        "out/media/2026-12-24-RVXgllKB2V_A-4.jpg",
+        "out/media/2026-12-24-RVXgllKB2V_A-5.jpg",
+        "out/media/2026-12-24-RVXgllKB2V_A-6.jpg",
+        "out/media/2026-12-24-RVXgllKB2V_A-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists book the big-name agencies. Locals point you here.\n\nRed River Tours on 379 Đường Trần Hưng Đạo is the spot repeat visitors quietly recommend. 4.1 stars across 420 reviews. Small agency, personal service, and they actually know Phu Quoc.\n\nSkip the resort lobby booking desk. This is how you do it smarter.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Walk past the resort booking desk. Keep going. Red River Tours at 379 Đường Trần Hưng Đạo is what 420 reviewers found instead. 4.1 stars. Local knowledge. No upsell pressure.",
+          "first_comment": "#PhuQuoc #PhuQuocTours #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Tourists skip this. Repeat visitors don't.\n\nRed River Tours, 379 Đường Trần Hưng Đạo. 4.1★, 420 reviews. Local agency, real knowledge.\n\nTag your travel buddy.",
+          "video_caption": "420 reviews. Local-run. No resort markup. Red River Tours is the move.",
+          "hashtags": "#PhuQuocTours #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "Skip the resort desk. Locals go here instead. #PhuQuoc #PhuQuocTours #TravelTips #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "Locals don't book resorts for this.",
+          "scenes": [
+            "Walk along Đường Trần Hưng Đạo storefront",
+            "Close-up: 4.1★ rating on screen",
+            "Staff pointing at tour map on table",
+            "Traveler reviewing tour options",
+            "Quick cut: boat, beach, island shots"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJH58ibXKSpzERN59OMqttOUY",
+      "placeName": "Best Western Premier Sonasea Phu Quoc",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2026-12-24-RN59OMqttOUY-0.jpg",
+        "out/media/2026-12-24-RN59OMqttOUY-1.jpg",
+        "out/media/2026-12-24-RN59OMqttOUY-2.jpg",
+        "out/media/2026-12-24-RN59OMqttOUY-3.jpg",
+        "out/media/2026-12-24-RN59OMqttOUY-4.jpg",
+        "out/media/2026-12-24-RN59OMqttOUY-5.jpg",
+        "out/media/2026-12-24-RN59OMqttOUY-6.jpg",
+        "out/media/2026-12-24-RN59OMqttOUY-7.jpg"
+      ],
+      "videoPath": "out/media/2026-12-24-RN59OMqttOUY.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "9,770 reviews. 4.7 stars. Best Western Premier Sonasea Phú Quốc keeps showing up on every 'best resort' list for a reason. Full-service resort on Đường Bào, solid infrastructure, and a rating that holds across nearly 10,000 stays. That's not luck. That's consistency. Save this for your Phu Quoc trip.",
+          "video_caption": "Panning across the pool at Best Western Premier Sonasea Phú Quốc. 9,770 people rated this 4.7 stars. Watch why.",
+          "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "9,770 reviews. 4.7 stars. Best Western Premier Sonasea Phú Quốc earns it every time. Save this for your Phu Quoc trip.",
+          "video_caption": "Nearly 10,000 stays. Still 4.7 stars. Best Western Premier Sonasea Phú Quốc delivers. Tag your travel buddy.",
+          "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "9,770 reviews and still 4.7 stars. Best Western Premier Sonasea Phú Quốc hits different. #PhuQuoc #PhuQuocResort #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "9,770 reviews. 4.7 stars.",
+          "scenes": [
+            "Aerial shot of resort grounds from above",
+            "Slow pan across main pool at golden hour",
+            "Close-up of room balcony view",
+            "Lobby check-in desk, staff in motion",
+            "Rating card: 4.7★ 9,770 reviews on screen"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    }
+  ]
+}

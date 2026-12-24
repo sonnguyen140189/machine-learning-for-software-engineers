@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists book the big-name tour operators. Locals point you to Rooty Trip Phú Quốc. 4.8 stars across 1,081 reviews on a street most visitors scroll past. The kind of agency that actually knows which spots are worth your day. Save this for your Phu Quoc trip.",
+    "video_caption": "1,081 people rated this Phu Quoc tour agency 4.8 stars. It's on Đường Trần Hưng Đạo and barely on the tourist radar. Book here before the crowds figure it out.",
+    "first_comment": "#PhuQuoc #PhuQuocTours #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Locals don't post about Rooty Trip Phú Quốc. 4.8 stars. 1,081 reviews. Find it on Đường Trần Hưng Đạo. Save this.",
+    "video_caption": "4.8 stars and 1,081 reviews deep. Rooty Trip Phú Quốc is the tour agency regulars keep to themselves.",
+    "hashtags": "#PhuQuocTours #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "The tour agency Phu Quoc regulars actually use. 4.8★ 1,081 reviews. #PhuQuoc #PhuQuocTours #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this.",
+    "scenes": [
+      "Street sign: Đường Trần Hưng Đạo rolls past",
+      "Storefront of Rooty Trip Phú Quốc appears",
+      "Close-up: 4.8 stars, 1,081 reviews on screen",
+      "Staff reviewing a tour map with a traveler",
+      "Cut to happy customers boarding a tour boat"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

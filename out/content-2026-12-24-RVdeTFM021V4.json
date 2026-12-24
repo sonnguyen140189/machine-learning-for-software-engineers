@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.5 stars. 72 reviews. And most tourists in Phu Quoc have no idea Jerry's Jungle Tours exists.\n\nBased in Cửa Lấp, this is where you get off the resort strip and actually see the island. Jungle. Mangroves. The Phu Quoc nobody photographs.\n\nSmall group. Local guides. Zero resort-tour-bus energy.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Boat cutting through the mangroves at Cửa Lấp. No resort. No crowd. Just you and the actual island. Jerry's Jungle Tours delivers what the beach hotels don't. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocTours #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.5 stars. 72 reviews. Zero resort energy.\n\nJerry's Jungle Tours, Cửa Lấp. The side of Phu Quoc nobody books. Save this.",
+    "video_caption": "Mangroves, jungle, local guides. Jerry's Jungle Tours at Cửa Lấp goes where the tour buses don't.",
+    "hashtags": "#PhuQuocTours #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocActivities"
+  },
+  "tiktok": {
+    "caption": "4.5★ jungle tour in Phu Quoc most tourists skip. Cửa Lấp hits different. #PhuQuoc #PhuQuocTours #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.5★. Most tourists skip this.",
+    "scenes": [
+      "Aerial: mangrove channels, Cửa Lấp",
+      "Boat launches from small dock",
+      "Guide points into dense jungle",
+      "Close-up: wildlife in canopy",
+      "Group wades through shallow water",
+      "Sunset over jungle, no resort in sight"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "742 reviews. Perfect 5.0 stars. Zero fluff.\n\nInto The Blue on Đường Trần Hưng Đạo is the snorkeling boat trip locals and repeat visitors keep rating a full five. No paid placement. No gimmick. Just consistent water, consistent crew, consistent results.\n\nBook early. It sells out. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch the moment the mask goes on and the reef comes alive. Into The Blue runs the snorkeling boat trip everyone on this island keeps rating 5.0. 742 times. Book it before your dates fill up.",
+    "first_comment": "#PhuQuoc #PhuQuocSnorkeling #ThingsToDoPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "742 reviews. 5.0 stars. Into The Blue delivers every single time.\n\nTop-rated snorkeling boat trip on the island. Book early.\n\nTag your travel buddy.",
+    "video_caption": "5.0 stars across 742 trips. Into The Blue snorkeling, Phu Quoc. The reef does the talking.",
+    "hashtags": "#PhuQuocSnorkeling #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc #VisitVietnam #IslandLife"
+  },
+  "tiktok": {
+    "caption": "742 reviews. PERFECT 5 stars. Into The Blue snorkeling Phu Quoc hits different. #PhuQuoc #PhuQuocSnorkeling #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "742 reviews. PERFECT 5.0★",
+    "scenes": [
+      "Boat leaving dock at sunrise",
+      "Crew handing out masks and fins",
+      "Diver drops below crystal surface",
+      "Close-up of coral and reef fish",
+      "Group laughing on deck after dive",
+      "5.0 star rating fills the screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

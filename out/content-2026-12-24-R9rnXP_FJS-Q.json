@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "5.0 stars. 130 reviews. Zero complaints.\n\nViet Sail Phú Quốc runs sailing lessons, rentals, and tours out of Peppercorn Beach Resort near Gành Dầu. Whether you've never touched a sail or just want to skip the tourist boat crowds, this is where to do it.\n\nNorth Phu Quoc. Open water. Perfect wind conditions.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Sails up off the north coast of Phu Quoc. Viet Sail Phú Quốc holds a perfect 5.0 from 130 sailors. Learn the ropes or rent and go. This is not a party cruise. This is the real thing.",
+    "first_comment": "#PhuQuoc #PhuQuocActivities #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "5.0 stars. 130 reviews. Viet Sail Phú Quốc delivers every time.\n\nSailing school, rentals, and tours. North Phu Quoc. No crowds.\n\nTag your travel buddy.",
+    "video_caption": "Catching wind off Gành Dầu with a perfect 5.0 rating. Viet Sail Phú Quốc, north Phu Quoc. Book it.",
+    "hashtags": "#PhuQuocActivities #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SailingVietnam"
+  },
+  "tiktok": {
+    "caption": "5.0 stars, 130 reviews. Viet Sail Phú Quốc hits different. #PhuQuoc #PhuQuocActivities #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "5.0 stars. 130 reviews.",
+    "scenes": [
+      "Sail rises against blue sky",
+      "Instructor adjusts rigging on dock",
+      "Wide shot: open water, no other boats",
+      "Sailor holds the tiller, grins",
+      "Aerial: sailboat cutting north Phu Quoc coast"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

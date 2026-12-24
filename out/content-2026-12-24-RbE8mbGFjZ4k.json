@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you skip the resort beach for one morning and end up here.\n\nHam Ninh is a real working fishing village on the east coast of Phu Quoc. Wooden boats, crab traps, old women selling grilled seafood straight off the dock. No beach clubs. No DJs.\n\nThis is what Phu Quoc looked like before the resorts arrived.\n\n4.1★ from 1,090 reviews. Go before 9am. Save this for your Phu Quoc trip.",
+    "video_caption": "Wooden boats rocking. Crabs pulled straight from the trap. Ham Ninh fishing village hits different at sunrise. 4.1★ and most tourists walk right past it.",
+    "first_comment": "#PhuQuoc #PhuQuocTravel #VisitVietnam #TravelTips #VietnamTravel #PhuQuocTips #ThingsToDoPhuQuoc"
+  },
+  "instagram": {
+    "caption": "POV: you took the east coast road and found Ham Ninh.\n\nReal boats. Real fishermen. Grilled crab on the dock. 4.1★, 1,090 reviews.\n\nTag your travel buddy.",
+    "video_caption": "Boats in. Crabs out. Ham Ninh fishing village before the crowds arrive. This is Phu Quoc without the filter.",
+    "hashtags": "#PhuQuocTravel #PhuQuocTips #PhuQuocFood #VietnamTravel #TravelTips #TravelReels #VisitVietnam #PhuQuocIsland"
+  },
+  "tiktok": {
+    "caption": "Took the east road. Found Ham Ninh. Fresh crab, fishing boats, zero tourists. #PhuQuoc #VietnamTravel #TravelTips #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "POV: you found the real Phu Quoc",
+    "scenes": [
+      "Aerial: wooden boats line the dock",
+      "Close-up: crab traps pulled from water",
+      "Vendor grills seafood on open flame",
+      "Fishermen sort the morning catch",
+      "Wide shot: village before tourist rush"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you stop booking big-resort tours and actually go fishing with locals.\n\nPhương Nhi Tour runs island and fishing trips out of Phú Quốc. Small operation, 4.7 stars, 57 reviews. The kind of outfit where the crew knows every sandbar by name.\n\nSkip the crowded speedboat packages. This is the other kind of day on the water.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Cast a line off a local fishing boat in Phú Quốc. Phương Nhi Tour keeps it small, keeps it real. 4.7 stars from people who've done it. Book before the crowds catch on.",
+    "first_comment": "#PhuQuoc #PhuQuocTours #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: you traded the resort pool for a fishing boat in Phú Quốc.\n\nPhương Nhi Tour. 4.7★. The real deal.\n\nTag your travel buddy.",
+    "video_caption": "Fishing with locals off Phú Quốc. Phương Nhi Tour. 4.7 stars. Small crew, real experience.",
+    "hashtags": "#PhuQuocTours #PhuQuocTravel #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #IslandTour"
+  },
+  "tiktok": {
+    "caption": "Stop booking tourist packages. Try Phương Nhi Tour instead. 4.7★ fishing + island trips in Phú Quốc. #PhuQuoc #PhuQuocTours #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "POV: fishing with locals in Phu Quoc",
+    "scenes": [
+      "Boat leaving shore at sunrise",
+      "Crew casting nets into open water",
+      "Close-up: fresh catch pulled aboard",
+      "Wide shot: small islands on the horizon",
+      "Traveler holding fishing line, grinning"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

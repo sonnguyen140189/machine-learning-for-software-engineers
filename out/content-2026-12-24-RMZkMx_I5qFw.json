@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you wandered past Chợ đêm Phú Quốc and spotted locals crowding a sidewalk table stacked with shells.\n\nThat's ỐC CHỢ ĐÊM at 36 Đường Nguyễn Trãi. 4.2 stars, 167 reviews, $15-30 a head for a full spread of fresh ốc straight off the night market strip.\n\nOrder loud, eat messy, repeat.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Cracking shells under neon lights at ỐC CHỢ ĐÊM. This is what $20 gets you at the Phu Quoc night market. The table next to us ordered three rounds. We understood why fast.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #NightMarketPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Walked past Chợ đêm Phú Quốc. Followed the crowd. Ended up at ỐC CHỢ ĐÊM.\n\n4.2★, $15-30/head, shells stacked high. Tag your travel buddy.",
+    "video_caption": "Shells, neon, $20. ỐC CHỢ ĐÊM hits different after dark. Don't walk past it.",
+    "hashtags": "#PhuQuocFood #PhuQuocNightMarket #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #SeafoodVietnam"
+  },
+  "tiktok": {
+    "caption": "Followed the locals. Found ỐC CHỢ ĐÊM. $20, full table of shells. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Followed the crowd. Found this.",
+    "scenes": [
+      "Busy street outside Chợ đêm Phú Quốc at night",
+      "Pan to packed tables, shells piled on newspapers",
+      "Close-up hands cracking open fresh ốc",
+      "Steam rising from a sizzling clay pot",
+      "Bill arrives, camera lingers on total"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

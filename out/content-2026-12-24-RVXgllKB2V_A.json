@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists book the big-name agencies. Locals point you here.\n\nRed River Tours on 379 Đường Trần Hưng Đạo is the spot repeat visitors quietly recommend. 4.1 stars across 420 reviews. Small agency, personal service, and they actually know Phu Quoc.\n\nSkip the resort lobby booking desk. This is how you do it smarter.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Walk past the resort booking desk. Keep going. Red River Tours at 379 Đường Trần Hưng Đạo is what 420 reviewers found instead. 4.1 stars. Local knowledge. No upsell pressure.",
+    "first_comment": "#PhuQuoc #PhuQuocTours #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Tourists skip this. Repeat visitors don't.\n\nRed River Tours, 379 Đường Trần Hưng Đạo. 4.1★, 420 reviews. Local agency, real knowledge.\n\nTag your travel buddy.",
+    "video_caption": "420 reviews. Local-run. No resort markup. Red River Tours is the move.",
+    "hashtags": "#PhuQuocTours #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Skip the resort desk. Locals go here instead. #PhuQuoc #PhuQuocTours #TravelTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Locals don't book resorts for this.",
+    "scenes": [
+      "Walk along Đường Trần Hưng Đạo storefront",
+      "Close-up: 4.1★ rating on screen",
+      "Staff pointing at tour map on table",
+      "Traveler reviewing tour options",
+      "Quick cut: boat, beach, island shots"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

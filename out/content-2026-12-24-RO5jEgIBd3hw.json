@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you booked a dive with Lặn biển Phú Quốc - Delight Diving and didn't expect much. Then you're 10 meters down watching reef fish dart past coral and you forget what stress feels like.\n\n5.0 stars. 209 reviews. Perfect score.\n\nTrần Hưng Đạo street, Duong Dong. Easy to find, hard to forget.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Gear on. Giant stride off the boat. That first breath underwater at Delight Diving hits different. 5.0 stars from 209 divers. Book before it fills.",
+    "first_comment": "#PhuQuoc #PhuQuocDiving #DivingVietnam #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocTips #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "POV: you dropped underwater with Lặn biển Phú Quốc - Delight Diving and the reef did the rest.\n\n5.0★ across 209 reviews. Save this.",
+    "video_caption": "First breath underwater. Reef coming into focus. This is why people come to Phu Quoc. Delight Diving. 5.0★.",
+    "hashtags": "#PhuQuocDiving #PhuQuocTips #DivingVietnam #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "5.0 stars. 209 dives worth of proof. Lặn biển Phú Quốc - Delight Diving is the real deal. #PhuQuocDiving #PhuQuoc #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "POV: you found the best dive in Phu Quoc",
+    "scenes": [
+      "Gear up on the boat deck",
+      "Giant stride entry off the bow",
+      "Descend past coral columns",
+      "Reef fish swarm the camera",
+      "5.0 stars, 209 reviews on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
