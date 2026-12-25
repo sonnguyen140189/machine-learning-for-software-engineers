@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJgZXGLMmNpzERdpFiMil-ONw",
+    "ChIJD8-KD3uNpzERZVGLp2AdvPI",
+    "ChIJZTA3eeiNpzERbpv4uHBVcyY",
+    "ChIJh6tNOEiNpzERxoGlcVd66u4",
+    "ChIJ-RvbtGiNpzER2H1IufKqjGc",
+    "ChIJ-zqn9WCMpzER2Ko070p2nyo",
+    "ChIJ1aeQ29SNpzERQ6q22sUKYRc",
+    "ChIJkX-ZsFiTpzER9TM2r77QY5g",
+    "ChIJq31LD1-MpzERdIuwa2Bg2ok",
+    "ChIJKQ4XQIeMpzERd9lt9e6zGUg",
+    "ChIJAz1J0-mNpzERyQ40GMjmouI",
+    "ChIJ06-yPMWNpzERvRqJgvDuNe8",
     "ChIJH58ibXKSpzERN59OMqttOUY",
     "ChIJyQi3u2GMpzERVXgllKB2V_A",
     "ChIJLa_VvluMpzERVdeTFM021V4",
@@ -187,21 +199,189 @@
     "ChIJjyDBQaiNpzER-ZJ13hHpdEw",
     "ChIJLUwZPQCNpzERZrGj0TvOFHI",
     "ChIJUYfZHeSNpzER5-l8QW0lTcM",
-    "ChIJQz9pjguLpzERt20ZmhsgK9Y",
-    "ChIJFfC9MFqMpzERCramrnXjUjA",
-    "ChIJTY3AWZeXpzERGkjQ8WfR3Fg",
-    "ChIJO-aIpaKNpzERkCLeSERC9yE",
-    "ChIJvxdKNoKWpzERAWSyG5rABsg",
-    "ChIJ2_A_qiGNpzERECnKPGDMbqc",
-    "ChIJl1AwDfuNpzERAZBzVul_WO8",
-    "ChIJ46RrGACNpzERe2qzrhFzD2k",
-    "ChIJzwU_1waNpzERJApCT6UMoDk",
-    "ChIJK6PXziqyU2gREZvk_pErVag",
-    "ChIJLUpd9kSNpzER53HI0cebROw",
-    "ChIJE8hQn1ONpzER1K6-murM3g0",
-    "ChIJ3_BvKVqMpzERC9__5hfKN_Q"
+    "ChIJQz9pjguLpzERt20ZmhsgK9Y"
   ],
   "history": [
+    {
+      "date": "2026-12-25",
+      "placeId": "ChIJgZXGLMmNpzERdpFiMil-ONw",
+      "placeName": "ROOFTOP LOUNGE - PHU QUOC",
+      "results": {
+        "facebookVideo": {
+          "id": "1857925222185620"
+        },
+        "instagramReel": {
+          "id": "18115495547188893"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "placeId": "ChIJD8-KD3uNpzERZVGLp2AdvPI",
+      "placeName": "Sip & Heal Beach Bar Phu Quoc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139068637313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17888562429525828"
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "placeId": "ChIJZTA3eeiNpzERbpv4uHBVcyY",
+      "placeName": "BEACH",
+      "results": {
+        "facebookVideo": {
+          "id": "1198276959268144"
+        },
+        "instagramReel": {
+          "id": "18142569829709177"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "placeId": "ChIJh6tNOEiNpzERxoGlcVd66u4",
+      "placeName": "Versailles - Beach Club Phú Quốc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139067731313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18503993476106530"
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "placeId": "ChIJ-RvbtGiNpzER2H1IufKqjGc",
+      "placeName": "Ocean Night Bar",
+      "results": {
+        "facebookVideo": {
+          "id": "1216487857732993"
+        },
+        "instagramReel": {
+          "id": "18491320507113103"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "placeId": "ChIJ-zqn9WCMpzER2Ko070p2nyo",
+      "placeName": "The Rabbit Hole Irish Bar",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139066675313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18113996129526496"
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "placeId": "ChIJ1aeQ29SNpzERQ6q22sUKYRc",
+      "placeName": "OCSEN Beach Bar & Club",
+      "results": {
+        "facebookVideo": {
+          "id": "1200428672865554"
+        },
+        "instagramReel": {
+          "id": "18047763665836006"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "placeId": "ChIJkX-ZsFiTpzER9TM2r77QY5g",
+      "placeName": "Fu Bar Regent Phu Quoc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139065649313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18647497540062458"
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "placeId": "ChIJq31LD1-MpzERdIuwa2Bg2ok",
+      "placeName": "Sunset Beach Bar & Restaurant",
+      "results": {
+        "facebookVideo": {
+          "id": "1020386760830757"
+        },
+        "instagramReel": {
+          "id": "18505305940106208"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "placeId": "ChIJKQ4XQIeMpzERd9lt9e6zGUg",
+      "placeName": "House No. 1",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139064653313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18375866728208214"
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "placeId": "ChIJAz1J0-mNpzERyQ40GMjmouI",
+      "placeName": "The Cheeky Traveller English Pub & Bar",
+      "results": {
+        "facebookVideo": {
+          "id": "1805196197220907"
+        },
+        "instagramReel": {
+          "id": "18009815433033959"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "placeId": "ChIJ06-yPMWNpzERvRqJgvDuNe8",
+      "placeName": "Origin 1982 - Speakeasy bar in The last old house (1982)",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139063681313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18125908138745252"
+        }
+      }
+    },
     {
       "date": "2026-12-24",
       "placeId": "ChIJH58ibXKSpzERN59OMqttOUY",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "id": "18431835220086215"
-        }
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "placeId": "ChIJFfC9MFqMpzERCramrnXjUjA",
-      "placeName": "John's Tours Phú Quốc",
-      "results": {
-        "facebookVideo": {
-          "id": "1175552735092641"
-        },
-        "instagramReel": {
-          "id": "18021809069966998"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "placeId": "ChIJTY3AWZeXpzERGkjQ8WfR3Fg",
-      "placeName": "Phu Quoc Snorkelling Tour - Island hopping",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136887727313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18104131976661517"
-        }
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "placeId": "ChIJO-aIpaKNpzERkCLeSERC9yE",
-      "placeName": "Vietnam Active - PADI 5 Star Diving Center Phu Quoc",
-      "results": {
-        "facebookVideo": {
-          "id": "4635473573264747"
-        },
-        "instagramReel": {
-          "id": "18659888812017007"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "placeId": "ChIJvxdKNoKWpzERAWSyG5rABsg",
-      "placeName": "Sunworld Hòn Thơm - Hon Thom Cable Car Phu Quoc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136886419313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18176390320458455"
-        }
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "placeId": "ChIJ2_A_qiGNpzERECnKPGDMbqc",
-      "placeName": "Nhà Hàng Chay NẤM (Vegan Restaurant)",
-      "results": {
-        "facebookVideo": {
-          "id": "1881339493054595"
-        },
-        "instagramReel": {
-          "id": "18100880009236578"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "placeId": "ChIJl1AwDfuNpzERAZBzVul_WO8",
-      "placeName": "Massage DuBai Luxury Phú Quốc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136768741313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17906374743673971"
-        }
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "placeId": "ChIJ46RrGACNpzERe2qzrhFzD2k",
-      "placeName": "Aurum Spa",
-      "results": {
-        "facebookVideo": {
-          "id": "1133858892974968"
-        },
-        "instagramReel": {
-          "id": "18029315159943516"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "placeId": "ChIJzwU_1waNpzERJApCT6UMoDk",
-      "placeName": "ZEN Spa & Nail",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136767601313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18114284780524225"
-        }
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "placeId": "ChIJK6PXziqyU2gREZvk_pErVag",
-      "placeName": "Dgold Spa - body massage, foot massage, shampoo, nail",
-      "results": {
-        "facebookVideo": {
-          "id": "1628694702271680"
-        },
-        "instagramReel": {
-          "id": "17989802916102240"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "placeId": "ChIJLUpd9kSNpzER53HI0cebROw",
-      "placeName": "Little WIN SPA - MASSAGE (전신 마사지, 풋 마사지)",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136766539313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18093397802277402"
-        }
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "placeId": "ChIJE8hQn1ONpzER1K6-murM3g0",
-      "placeName": "Glow Day Spa Massage 1 ( 발 마사지, 바디 마사지,핫스톤 테라피)",
-      "results": {
-        "facebookVideo": {
-          "id": "1810346690269159"
-        },
-        "instagramReel": {
-          "id": "18100064456694135"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "placeId": "ChIJ3_BvKVqMpzERC9__5hfKN_Q",
-      "placeName": "Phu Quoc Day Spa - 푸꾸옥 스파 마사지 - 富国岛的水疗按摩",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136765291313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17970109097980888"
         }
       }
     }
