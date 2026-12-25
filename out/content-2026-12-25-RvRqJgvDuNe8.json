@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists keep walking past this bar on Đường Trần Hưng Đạo. Big mistake. Origin 1982 is a speakeasy hidden inside the last old house from 1982, and it has a 4.9-star rating from 606 people who clearly know something you don't. Cocktails, dim lighting, zero resort-crowd energy. This is where you drink in Phu Quoc. Save this for your Phu Quoc trip.",
+    "video_caption": "Walking into Origin 1982 at night feels like stepping into a different decade. A 1982 heritage house turned speakeasy, rated 4.9 stars by 606 people. Find it at 149 Đường Trần Hưng Đạo before the crowds do.",
+    "first_comment": "#PhuQuoc #PhuQuocBars #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocNightlife #TravelTips #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "Tourists keep walking past this bar. 4.9 stars, 606 reviews, zero resort-crowd energy. Origin 1982 is Phu Quoc's best-kept secret. Tag your travel buddy.",
+    "video_caption": "A 1982 house. A speakeasy. 4.9 stars. Origin 1982 on Đường Trần Hưng Đạo hits different at night.",
+    "hashtags": "#PhuQuocBars #PhuQuocNightlife #PhuQuocTips #PhuQuocFood #VietnamTravel #TravelTips #TravelReels #PhuQuocLife"
+  },
+  "tiktok": {
+    "caption": "The bar tourists walk past every night in Phu Quoc. 4.9 stars. Don't be them. #PhuQuoc #PhuQuocBars #PhuQuocTips #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this bar.",
+    "scenes": [
+      "Exterior shot: old 1982 house at night",
+      "Push open the hidden entrance door",
+      "Bartender shakes cocktail, dim warm light",
+      "Close-up: cocktail glass, condensation dripping",
+      "Wide shot: intimate crowd, zero tourists",
+      "On-screen text: 4.9 stars, 606 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

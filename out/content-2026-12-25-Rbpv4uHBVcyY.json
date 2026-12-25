@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes a bad travel day.\n\nBEACH bar on Lê Lợi hits different when you stop rushing. 4.5 stars. 601 reviews. People keep coming back for a reason.\n\nSit down. Order something cold. Watch the sky do its thing.\n\nPhu Quoc at its best is exactly this. No itinerary required.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Cold drink in hand, sky turning orange, zero plans. BEACH bar on Lê Lợi is where the good evenings happen. 4.5 stars, 601 reviews. Find it.",
+    "first_comment": "#PhuQuoc #PhuQuocBars #PhuQuocSunset #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "This place fixes a bad travel day.\n\nBEACH bar, Lê Lợi. 4.5★, 601 reviews. Just go.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Sky going orange. Drink going cold. BEACH bar, Lê Lợi. 4.5★, 601 reviews. This is the evening.",
+    "hashtags": "#PhuQuocBars #PhuQuocSunset #PhuQuocTips #PhuQuocNightlife #VietnamTravel #TravelTips #TravelReels #BeachBar"
+  },
+  "tiktok": {
+    "caption": "Bad travel day? This fixes it. BEACH bar, Lê Lợi, Phu Quoc. 4.5★ 601 reviews. #PhuQuoc #PhuQuocTips #BeachBar #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "This fixes a bad travel day.",
+    "scenes": [
+      "Exterior shot: BEACH bar signage, Lê Lợi street",
+      "Pan across bar seating facing the view",
+      "Close-up: cold drinks arriving on the table",
+      "Wide shot: sky turning pink and orange",
+      "Cut to: relaxed guests, no crowds, golden light",
+      "End card: 4.5★ 601 reviews, Lê Lợi, Phu Quoc"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

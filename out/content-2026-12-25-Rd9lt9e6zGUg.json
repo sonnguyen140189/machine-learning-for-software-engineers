@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 842 reviews. And you've probably walked right past it.\n\nHouse No. 1 on 58 Đường Bạch Đằng is pulling those numbers for a reason. Drinks run $15-30 a person, which for a bar with this kind of rep is genuinely good value. No gimmicks, no rooftop tax. Just solid pours and a crowd that keeps coming back.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "842 people rated this bar 4.8 stars. Watch why. House No. 1 at 58 Đường Bạch Đằng. Drinks, atmosphere, the full picture. Under $30 a head.",
+    "first_comment": "#PhuQuoc #PhuQuocBars #PhuQuocNightlife #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.8 stars. 842 reviews. House No. 1 is earning every one.\n\n$15-30 a person. 58 Đường Bạch Đằng. Save this.",
+    "video_caption": "842 reviews. 4.8 stars. House No. 1 on 58 Đường Bạch Đằng delivers. See it.",
+    "hashtags": "#PhuQuocBars #PhuQuocNightlife #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "4.8 stars and 842 reviews at House No. 1, Phu Quoc. $15-30/person. This bar earns it. #PhuQuoc #PhuQuocBars #PhuQuocNightlife"
+  },
+  "video_script": {
+    "hook": "4.8★ 842 reviews. This bar.",
+    "scenes": [
+      "Exterior shot: 58 Đường Bạch Đằng sign visible",
+      "Pan across bar interior, crowd settling in",
+      "Bartender pours drinks, close-up on glasses",
+      "Cut to happy customers, ambient lighting",
+      "Price graphic: $15-30 per person on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

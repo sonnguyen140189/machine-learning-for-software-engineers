@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you're in Phu Quoc, craving a cold pint and a proper pub vibe. You find The Cheeky Traveller English Pub & Bar on Hẻm 118 Đường Trần Hưng Đạo. 4.8 stars. 993 reviews. The kind of place where you sit down for one drink and close the tab three hours later. Budget around $15-30 a head. Save this for your Phu Quoc trip.",
+    "video_caption": "Cold pint. English pub. Phu Quoc. The Cheeky Traveller English Pub & Bar is pulling 4.8 stars from 993 people and it shows the second you walk in. Around $15-30 a head. Worth every dong.",
+    "first_comment": "#PhuQuoc #PhuQuocBars #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocNightlife #TravelTips #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "POV: you needed a pub. Phu Quoc delivered. The Cheeky Traveller English Pub & Bar. 4.8 stars, 993 reviews, $15-30/head. Tag your travel buddy.",
+    "video_caption": "Walk in, order a pint, check the rating later. 4.8 stars. The Cheeky Traveller English Pub & Bar does not miss.",
+    "hashtags": "#PhuQuocBars #PhuQuocNightlife #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocLife"
+  },
+  "tiktok": {
+    "caption": "POV: found the best pub in Phu Quoc by accident. 4.8 stars, 993 reviews. The Cheeky Traveller English Pub & Bar hit. #PhuQuoc #PhuQuocNightlife #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "POV: you found the pub.",
+    "scenes": [
+      "Exterior shot: pub sign lit up at night",
+      "Push through the door, crowd inside",
+      "Bartender pulling a cold pint close-up",
+      "Pan across packed tables, smiling faces",
+      "Screen text: 4.8 stars. 993 reviews."
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "Phu Quoc that doesn't feel touristy. Ocean Night Bar sits right on the water at 01 Võ Thị Sáu, cold drink in hand, salt air hitting different after a long travel day. 4.8 stars across 510 reviews. That's not luck, that's consistency. Bar, grill, waterfront. The combo that fixes a rough itinerary fast. Save this for your Phu Quoc trip.",
+    "video_caption": "Grills firing, water right there, 510 people rated this 4.8 stars. Ocean Night Bar at 01 Võ Thị Sáu delivers every single time. Add it to the list.",
+    "first_comment": "#PhuQuoc #PhuQuocBars #PhuQuocNightlife #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "Phu Quoc that doesn't feel touristy. Ocean Night Bar. 4.8★, 510 reviews, waterfront grill. Tag your travel buddy.",
+    "video_caption": "Bar. Grill. Water. 4.8 stars. Ocean Night Bar hits every time.",
+    "hashtags": "#PhuQuocBars #PhuQuocNightlife #PhuQuocFood #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "This is the vibe Phu Quoc actually owes you. Ocean Night Bar, 4.8★, waterfront. #PhuQuoc #PhuQuocNightlife #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Phu Quoc fixed my trip.",
+    "scenes": [
+      "Wide shot: bar lit up, water behind",
+      "Close: grill flames, meat sizzling",
+      "Pan across crowded outdoor tables",
+      "Guest lifts cold drink toward camera",
+      "Text overlay: 4.8★ 510 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

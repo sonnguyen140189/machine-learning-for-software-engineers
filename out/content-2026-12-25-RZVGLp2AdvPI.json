@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes burnout. Sip & Heal Beach Bar on Đường Trần Hưng Đạo does exactly what the name says. Feet in the sand, cocktail in hand, zero rush. 4.6 stars from 60 reviews and it still feels like a local find. Phu Quoc beach bars don't all hit this vibe. This one does. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch the bartender build your drink with the ocean right behind them. Sip & Heal Beach Bar, Đường Trần Hưng Đạo. 4.6 stars. The name is not an exaggeration. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocBeachBar #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "This place fixes burnout. Sip & Heal Beach Bar, Đường Trần Hưng Đạo. 4.6 stars. Sand underfoot, cocktail incoming. Save this.",
+    "video_caption": "Cocktail. Sand. Zero tourists hovering. Sip & Heal Beach Bar delivers every time. 4.6★, Đường Trần Hưng Đạo.",
+    "hashtags": "#PhuQuocBeachBar #PhuQuocTips #PhuQuocCocktails #VietnamTravel #TravelTips #TravelReels #PhuQuocVibes"
+  },
+  "tiktok": {
+    "caption": "Phu Quoc beach bar that actually heals you. 4.6★, no crowd. Đường Trần Hưng Đạo. #PhuQuoc #PhuQuocBeachBar #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Phu Quoc that fixes burnout.",
+    "scenes": [
+      "Wide shot: bar meets shoreline at golden hour",
+      "Close up: bartender pouring into ice-filled glass",
+      "Pan across near-empty beachfront seating",
+      "Guest lifts cocktail, ocean blurs behind",
+      "On-screen text: 4.6 stars, Đường Trần Hưng Đạo"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

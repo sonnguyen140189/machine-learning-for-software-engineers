@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes the 3pm slump every time. Cold drink in hand, feet in the sand, sun dropping into the sea at Sunset Beach Bar & Restaurant on Đường Trần Hưng Đạo. 4.4 stars across 2,691 reviews. That rating holds for a reason. Budget around $15-30 a head. Worth every cent. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch the sky turn orange over the water at Sunset Beach Bar & Restaurant. $15-30 a head, 2,691 people already know. Now you do too.",
+    "first_comment": "#PhuQuoc #PhuQuocBar #SunsetPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "Phu Quoc that doesn't feel touristy. Sunset Beach Bar & Restaurant. 4.4★, 2,691 reviews, $15-30 a head. Tag your travel buddy.",
+    "video_caption": "Sun hits different here. Sunset Beach Bar & Restaurant. Under $30, 2,691 fans strong.",
+    "hashtags": "#PhuQuocBar #PhuQuocBeaches #SunsetPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocTips #ThingsToDoPhuQuoc"
+  },
+  "tiktok": {
+    "caption": "The sunset bar Phu Quoc actually delivers on. 4.4★, 2,691 reviews, $15-30 a head. #PhuQuoc #PhuQuocBar #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Phu Quoc that fixes burnout.",
+    "scenes": [
+      "Wide shot: beach bar, sun low on horizon",
+      "Close-up: cold drink sweating on table",
+      "Pan across crowd, golden light on faces",
+      "Slow zoom: sun touching the waterline",
+      "Cut to: menu price tag, $15-30"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

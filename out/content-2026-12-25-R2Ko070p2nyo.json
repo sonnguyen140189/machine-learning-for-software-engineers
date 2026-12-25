@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "992 reviews. 4.4 stars. On a tropical island.\n\nThe Rabbit Hole Irish Bar on Đường Trần Hưng Đạo is the kind of place that earns those numbers. Cold pints, live sport on every screen, $15-30 a head. Phu Quoc nightlife that actually delivers.\n\nIf your trip needs a proper bar night, this is the address.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Cold beer. Big screens. 992 people rated this place 4.4 stars at The Rabbit Hole Irish Bar. Watch the game, skip the tourist traps. $15-30 a head on Đường Trần Hưng Đạo.",
+    "first_comment": "#PhuQuoc #PhuQuocNightlife #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "992 reviews. 4.4 stars. Best sports bar in Phu Quoc?\n\nThe Rabbit Hole Irish Bar, Đường Trần Hưng Đạo. Cold pints, live sport, $15-30 a head.\n\nTag your travel buddy.",
+    "video_caption": "4.4 stars. 992 ratings. The Rabbit Hole Irish Bar earns every one. Cold pints, big screens, Phu Quoc nights done right.",
+    "hashtags": "#PhuQuocNightlife #PhuQuocBars #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #IrishBar"
+  },
+  "tiktok": {
+    "caption": "992 reviews. 4.4 stars. Best sports bar in Phu Quoc? The Rabbit Hole Irish Bar. #PhuQuoc #PhuQuocNightlife #TravelTips"
+  },
+  "video_script": {
+    "hook": "992 reviews. 4.4 stars.",
+    "scenes": [
+      "Exterior shot: bar sign at night",
+      "Pan across screens showing live sport",
+      "Bartender pulling a cold pint",
+      "Crowd reacting to a goal",
+      "Food arriving at a packed table",
+      "Price graphic: $15-30 per person"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

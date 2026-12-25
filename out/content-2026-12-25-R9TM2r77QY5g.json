@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 233 reviews. At a beach bar on Bãi Trường.\n\nFu Bar at Regent Phu Quoc is not playing games. Sand between your toes, drinks in hand, and a rating that beats most restaurants on the island.\n\nThis is the bar you book the sunset around. Not the other way.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Drinks hitting. Sun dropping over Bãi Trường. Fu Bar at Regent Phu Quoc pulling a 4.9 from 233 people. Watch this and tell me you're not adding it to your list.",
+    "first_comment": "#PhuQuoc #PhuQuocBar #BaiTruong #RegentPhuQuoc #PhuQuocTips #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 233 reviews. Beach bar on Bãi Trường. Fu Bar at Regent Phu Quoc earns every one.\n\nTag your travel buddy.",
+    "video_caption": "Sun going down over Bãi Trường. 4.9-star beach bar energy at Fu Bar, Regent Phu Quoc. This one lives up to it.",
+    "hashtags": "#PhuQuocBar #PhuQuocTips #BaiTruong #RegentPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocBeach"
+  },
+  "tiktok": {
+    "caption": "4.9 stars at a beach bar on Bãi Trường. Fu Bar at Regent Phu Quoc is different. #PhuQuoc #PhuQuocBar #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.9★ beach bar. 233 reviews.",
+    "scenes": [
+      "Aerial pull back over Bãi Trường shoreline",
+      "Feet in sand, cold drink enters frame",
+      "Bar counter, bottles backlit by sunset",
+      "Crowd laughing, golden hour glow",
+      "Close up: 4.9-star review screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

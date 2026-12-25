@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes the overscheduled, overheated tourist day.\n\nVersionsailles - Beach Club Phú Quốc sits right on Đường Trần Hưng Đạo. Cold drink in hand, feet near sand, zero rush. At $15-30 a head, it's a full reset without the resort price tag.\n\n4.6 stars across 489 reviews. That's not luck, that's consistency.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the sun drop behind the water at Versailles - Beach Club Phú Quốc. Drinks arrive cold. Music stays low. This is what the whole trip was supposed to feel like.",
+    "first_comment": "#PhuQuoc #PhuQuocBeachClub #PhuQuocRestaurant #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "Phu Quoc that doesn't feel like a checklist.\n\nVersionsailles - Beach Club Phú Quốc. 4.6★, $15-30/head. Tag your travel buddy.",
+    "video_caption": "Sun going down at Versailles - Beach Club Phú Quốc. Drink cold. No itinerary. Just this.",
+    "hashtags": "#PhuQuocBeachClub #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "When Phu Quoc finally slows down. Versailles - Beach Club Phú Quốc hits different at golden hour. #PhuQuoc #PhuQuocTips #VietnamTravel #BeachClub"
+  },
+  "video_script": {
+    "hook": "This fixes a bad tourist day.",
+    "scenes": [
+      "Wide shot: beachfront chairs, golden light",
+      "Close-up: cold drink condensation dripping",
+      "Pan across crowd, relaxed, unhurried",
+      "Plate of food lands on table",
+      "Sun touching the horizon, silhouettes"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
