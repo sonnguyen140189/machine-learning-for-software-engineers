@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "5.0 stars. 116 reviews. Zero complaints.\n\nAurum Spa in Phu Quoc is running a perfect score and it's not by accident. Guests keep coming back for the pressure, the calm, and the fact that it actually delivers on the promise.\n\nIf your body needs a reset mid-trip, this is the stop. Book ahead. It fills up.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch what a 5-star spa session in Phu Quoc actually looks like. Aurum Spa. 116 reviews. Still perfect. Your muscles will thank you for adding this to the itinerary.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "5.0 stars. 116 reviews. Still perfect.\n\nAurum Spa is the Phu Quoc stop your body is asking for. Tag your travel buddy.",
+    "video_caption": "Perfect score. 116 people in. Zero regrets. Aurum Spa, Phu Quoc.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "5.0 stars. 116 reviews. Aurum Spa in Phu Quoc is running a perfect score. Book before it fills. #PhuQuoc #PhuQuocSpa #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "5.0 stars. 116 reviews.",
+    "scenes": [
+      "Exterior shot of Aurum Spa entrance",
+      "Hands pressing into back, slow motion",
+      "Steam rising from hot towels",
+      "Reviewer quotes appearing on screen",
+      "Guest leaving relaxed, slow walk out"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

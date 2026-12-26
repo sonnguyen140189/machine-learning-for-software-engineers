@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes the noise.\n\n58 CAFÉ on 19 Hoàng Văn Thụ sits at 4.5 stars across 164 reviews. Not a fluke. Phu Quoc moves fast. This spot slows it down.\n\nOrder something, sit, stop checking your itinerary.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Hands wrap a warm cup. Street sounds fade. 58 CAFÉ at 19 Hoàng Văn Thụ, Phú Quốc. 4.5 stars, 164 reviews, and zero rush. Some Phu Quoc hours are meant to go slow.",
+    "first_comment": "#PhuQuoc #PhuQuocCafe #CoffeeVietnam #VisitVietnam #TravelTips #PhuQuocTips #VietnamCoffee"
+  },
+  "instagram": {
+    "caption": "Phu Quoc that doesn't feel like a race.\n\n58 CAFÉ. 4.5★, 164 reviews. Worth the stop.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Coffee lands on the table. Everything slows. 58 CAFÉ, Phú Quốc. 4.5★ for a reason.",
+    "hashtags": "#PhuQuocCafe #PhuQuocTips #VietnamCoffee #VietnamTravel #TravelTips #TravelReels #CoffeeTime"
+  },
+  "tiktok": {
+    "caption": "When Phu Quoc gets loud, 58 CAFÉ fixes that. 4.5★, 164 reviews. #PhuQuoc #PhuQuocCafe #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Phu Quoc that fixes burnout.",
+    "scenes": [
+      "Street outside, busy and loud",
+      "Push open café door, noise drops",
+      "Coffee poured in slow motion",
+      "Hands around cup, eyes close",
+      "Shop sign: 58 CAFÉ, 19 Hoàng Văn Thụ"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

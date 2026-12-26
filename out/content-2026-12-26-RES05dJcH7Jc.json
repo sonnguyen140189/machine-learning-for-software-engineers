@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "5.0 stars. 5,710 reviews. No debate.\n\nT-lounge & Moon Spa on Đường Trần Hưng Đạo is the kind of place that earns a perfect rating and keeps it. Full spa treatments, a chill lounge, and a team that clearly takes the work seriously. In Phu Quoc, that combination is rarer than you'd think.\n\nBook ahead. The reviews speak for themselves.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Walking into T-lounge & Moon Spa with 5,710 five-star reviews behind it. Watch what happens next. This is what a perfect spa day in Phu Quoc actually looks like.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "5,710 reviews. Still 5.0 stars. T-lounge & Moon Spa, Đường Trần Hưng Đạo. Book this one early.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "5,710 people rated this spa 5 stars. Stepping inside to see why. Phu Quoc delivered.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SpaDay"
+  },
+  "tiktok": {
+    "caption": "5.0 stars. 5,710 reviews. This spa in Phu Quoc has zero bad reviews to hide behind. #PhuQuoc #PhuQuocSpa #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "5,710 reviews. Still 5.0★.",
+    "scenes": [
+      "Pan: spa entrance on Đường Trần Hưng Đạo",
+      "Show: lounge area, calm lighting",
+      "Cut: treatment room setup, clean detail shot",
+      "Close: Google review screen, 5.0 stars locked in",
+      "Shot: guest leaving relaxed, smiling"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

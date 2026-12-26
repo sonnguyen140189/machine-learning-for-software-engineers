@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4,135 reviews. 4.8 stars. On one of Phu Quoc's busiest streets.\n\nFIONA SPA on Đường Trần Hưng Đạo isn't flying under the radar. It's just that good.\n\nOver 4,000 people rated it and the score barely moved. That's not luck. That's consistency.\n\nBook it before your Phu Quoc trip fills up with things you'll regret more.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the tension leave. Fiona Spa on Đường Trần Hưng Đạo holds a 4.8 from 4,135 reviews and it shows the moment you walk in. This is the spot locals keep going back to.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4,135 reviews. 4.8 stars. FIONA SPA delivers every time.\n\nPhu Quoc's most consistent massage spot on Đường Trần Hưng Đạo. Tag your travel buddy.",
+    "video_caption": "4.8 stars from 4,135 people. Fiona Spa on Đường Trần Hưng Đạo earns it every visit.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SpaDay"
+  },
+  "tiktok": {
+    "caption": "4,135 reviews. 4.8 stars. Fiona Spa delivers every single time. #PhuQuoc #PhuQuocSpa #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4,135 reviews. 4.8 stars.",
+    "scenes": [
+      "Street sign: Đường Trần Hưng Đạo",
+      "Push through Fiona Spa front door",
+      "Therapist prepares oils, hands in frame",
+      "Guest face-down, visibly relaxing",
+      "Close-up: 4.8 stars on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

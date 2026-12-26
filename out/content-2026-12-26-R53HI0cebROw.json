@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 1,555 reviews. On a street most tourists walk straight past.\n\nLittle WIN SPA - MASSAGE on Đường Trần Hưng Đạo is the kind of place regulars don't loud-talk about. Full body massage. Foot massage. Staff who actually know what they're doing.\n\nBook it before your beach days wreck your legs.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "1,555 people rated this Phu Quoc massage spot 4.9 stars. Watch what they kept coming back for. Little WIN SPA - MASSAGE, Đường Trần Hưng Đạo. Your post-beach recovery plan starts here.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #MassagePhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 1,555 reviews. Đường Trần Hưng Đạo.\n\nLittle WIN SPA - MASSAGE is Phu Quoc's most-rated secret. Tag your travel buddy.",
+    "video_caption": "Full body or foot massage. 4.9 stars. Little WIN SPA never misses. Đường Trần Hưng Đạo, Phu Quoc.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #MassagePhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "4.9 stars & 1,555 reviews in Phu Quoc. Little WIN SPA hits different after a beach day. #PhuQuoc #PhuQuocSpa #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4.9★ · 1,555 reviews.",
+    "scenes": [
+      "Exterior shot: Đường Trần Hưng Đạo sign visible",
+      "Pan across calm, clean treatment rooms",
+      "Close-up: therapist working foot massage",
+      "Guest's relaxed face, eyes closed",
+      "Rating card: 4.9★ · 1,555 reviews on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

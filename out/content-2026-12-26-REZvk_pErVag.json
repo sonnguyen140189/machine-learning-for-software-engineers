@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists walk straight past this spa on Đường Trần Hưng Đạo. Locals don't. Dgold Spa covers body massage, foot massage, shampoo, and nails, all under one roof. 4.9 stars from 95 reviews means basically nobody leaves unhappy. Skip the resort spa markup. This is where you actually recover. Save this for your Phu Quoc trip.",
+    "video_caption": "Feet wrecked from beach-hopping? Dgold Spa on Đường Trần Hưng Đạo is 4.9 stars and the resort crowds have no idea it exists. Body massage, foot massage, nails, shampoo. One stop. Done.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Locals don't share this one. Dgold Spa, 4.9 stars, 95 reviews, zero resort prices. Tag your travel buddy.",
+    "video_caption": "4.9 stars. The tourists keep walking. The locals keep coming back. Dgold Spa, Phu Quoc.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SpaDay"
+  },
+  "tiktok": {
+    "caption": "The spa locals actually go to in Phu Quoc. 4.9 stars. No resort markup. #PhuQuoc #PhuQuocSpa #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Locals don't share this spa.",
+    "scenes": [
+      "Street-level shot: 47 Đường Trần Hưng Đạo sign",
+      "Pan across reception, clean minimal interior",
+      "Close-up: foot massage in progress",
+      "Hands during nail service, fresh color applied",
+      "Staff smiling, 4.9 stars graphic on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

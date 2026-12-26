@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "2,007 reviews. Perfect 5.0 stars. And most tourists walk straight past it.\n\nGreen Paradise Spa on 131 Đường Trần Hưng Đạo is what locals quietly book after a long beach day. Full-body massage. Foot massage. Zero pretension.\n\nIf your feet are wrecked from island walking, this is your stop.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Feet destroyed after a full Phu Quoc beach day? Watch this. Green Paradise Spa. 5.0 stars. 2,007 reviews. 131 Đường Trần Hưng Đạo. Book it.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "5.0 stars. 2,007 reviews. Green Paradise Spa on Đường Trần Hưng Đạo. Full-body or foot massage after a long beach day. Tag your travel buddy.",
+    "video_caption": "2,007 people gave this spa a perfect 5.0. Green Paradise Spa, Phu Quoc. Your feet will thank you.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #PhuQuocLife"
+  },
+  "tiktok": {
+    "caption": "5.0 stars. 2,007 reviews. This spa in Phu Quoc is not a fluke. #PhuQuoc #PhuQuocSpa #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "5.0 stars. 2,007 reviews.",
+    "scenes": [
+      "Exterior shot: 131 Đường Trần Hưng Đạo sign",
+      "Hands pouring warm massage oil",
+      "Foot soak basin being prepared",
+      "Client visibly melting into the chair",
+      "Google review screen: 5.0, 2,007 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

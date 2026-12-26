@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 5,970 reviews. On a massage spa in Phu Quoc.\n\nYUJU SPA Phu Quoc on Đường Trần Hưng Đạo is not flying under the radar. Nearly 6,000 people rated it and the needle barely moved from perfect.\n\nBook ahead. This one fills up fast and for good reason.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the tension leave. YUJU SPA Phu Quoc has 5,970 reviews at 4.9 stars. Hands-down the most trusted massage spot on the island. 99A Đường Trần Hưng Đạo. Go.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 5,970 reviews. One spa in Phu Quoc.\n\nYUJU SPA on Đường Trần Hưng Đạo. Book early.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "5,970 people rated YUJU SPA 4.9 stars. Best massage call on the island. 99A Đường Trần Hưng Đạo.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SpaDay"
+  },
+  "tiktok": {
+    "caption": "4.9 stars & 5,970 reviews. YUJU SPA Phu Quoc is the move. Book early. #PhuQuoc #PhuQuocSpa #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.9★ · 5,970 reviews.",
+    "scenes": [
+      "Exterior shot: 99A Đường Trần Hưng Đạo sign",
+      "Hands pouring warm massage oil",
+      "Full-body massage table, low lighting",
+      "Review count scrolling on screen: 5,970",
+      "Guest exhales, closes eyes, relaxes"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

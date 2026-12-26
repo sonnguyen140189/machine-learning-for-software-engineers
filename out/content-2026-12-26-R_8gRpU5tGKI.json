@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "1,236 reviews. 4.7 stars. At a café down a lane most tourists never turn into.\n\nNora's Cafe - Restaurant in Cửa Lấp is earning those numbers the hard way. Real food, real portions, real prices in the $15-30 range. No gimmicks.\n\nIf your Phu Quoc itinerary is all beachfront restaurants, you're missing this. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch the locals eat. Then order what they ordered. That's the move at Nora's Cafe - Restaurant, Cửa Lấp. 4.7 stars across 1,236 reviews. The numbers don't lie.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.7 stars. 1,236 reviews. Down a lane in Cửa Lấp.\n\nNora's Cafe - Restaurant is quietly winning. $15-30 a head. Tag your travel buddy.",
+    "video_caption": "1,236 people rated this place 4.7 stars. It's on a back lane in Cửa Lấp. Go find it.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #CuaLap #VietnamTravel #TravelTips #TravelReels #FoodieTravel"
+  },
+  "tiktok": {
+    "caption": "4.7 stars, 1,236 reviews, back lane in Cửa Lấp. Nora's hits different. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4.7★ from 1,236 reviews.",
+    "scenes": [
+      "Pan down the narrow lane to entrance",
+      "Close-up: full plates landing on table",
+      "Locals eating, place buzzing",
+      "Zoom in on 4.7-star rating on screen",
+      "Fork hits food, steam rises"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
