@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJ4S3p-tSNpzERDYsRxEN2Jmo",
+    "ChIJOS1SBvaNpzER_8gRpU5tGKI",
+    "ChIJ46RrGACNpzERe2qzrhFzD2k",
+    "ChIJzwU_1waNpzERJApCT6UMoDk",
+    "ChIJK6PXziqyU2gREZvk_pErVag",
+    "ChIJLUpd9kSNpzER53HI0cebROw",
+    "ChIJE8hQn1ONpzER1K6-murM3g0",
+    "ChIJ3_BvKVqMpzERC9__5hfKN_Q",
+    "ChIJFQgAJs2NpzER0WPyHaJXWLk",
+    "ChIJPXLuTs2NpzERES05dJcH7Jc",
+    "ChIJiyzaO4CNpzERTH6QKehpvBw",
+    "ChIJCT7IJHeNpzERsmyKSQegiig",
     "ChIJgZXGLMmNpzERdpFiMil-ONw",
     "ChIJD8-KD3uNpzERZVGLp2AdvPI",
     "ChIJZTA3eeiNpzERbpv4uHBVcyY",
@@ -187,21 +199,189 @@
     "ChIJn6kim_SXpzERd6rlRMQmpZc",
     "ChIJR8uGGm2TpzERCyP0dgpgLX0",
     "ChIJQ4JcfECSpzER9dUT9AlYDJk",
-    "ChIJkcMAuZCNpzERRQmhoqfUVYk",
-    "ChIJGeOzddMfCDERWqFBHDihXo0",
-    "ChIJI6oge0mLpzERKUoKtQLR-oc",
-    "ChIJxfXY0YeMpzERVIRnrvcuBKE",
-    "ChIJLZPWxLiWpzERwrkgfIa1P8I",
-    "ChIJEYK7sD6LpzERgAa_oy1mPEg",
-    "ChIJ2SBPKCONpzER36aEkpOGpyk",
-    "ChIJgw37s0-XpzERx2gWzxP5Qfg",
-    "ChIJgfT9NoygKU8R8P0qLndf3k0",
-    "ChIJjyDBQaiNpzER-ZJ13hHpdEw",
-    "ChIJLUwZPQCNpzERZrGj0TvOFHI",
-    "ChIJUYfZHeSNpzER5-l8QW0lTcM",
-    "ChIJQz9pjguLpzERt20ZmhsgK9Y"
+    "ChIJkcMAuZCNpzERRQmhoqfUVYk"
   ],
   "history": [
+    {
+      "date": "2026-12-26",
+      "placeId": "ChIJ4S3p-tSNpzERDYsRxEN2Jmo",
+      "placeName": "58 CAFÉ",
+      "results": {
+        "facebookVideo": {
+          "id": "1518915573494989"
+        },
+        "instagramReel": {
+          "id": "18625407211067736"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "placeId": "ChIJOS1SBvaNpzER_8gRpU5tGKI",
+      "placeName": "Nora’s Cafe - Restaurant",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139196599313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18358974475285657"
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "placeId": "ChIJ46RrGACNpzERe2qzrhFzD2k",
+      "placeName": "Aurum Spa",
+      "results": {
+        "facebookVideo": {
+          "id": "2015426913173842"
+        },
+        "instagramReel": {
+          "id": "17960522232037781"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "placeId": "ChIJzwU_1waNpzERJApCT6UMoDk",
+      "placeName": "ZEN Spa & Nail",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139195423313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18002223204114857"
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "placeId": "ChIJK6PXziqyU2gREZvk_pErVag",
+      "placeName": "Dgold Spa - body massage, foot massage, shampoo, nail",
+      "results": {
+        "facebookVideo": {
+          "id": "1069662632830500"
+        },
+        "instagramReel": {
+          "id": "18022499033989990"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "placeId": "ChIJLUpd9kSNpzER53HI0cebROw",
+      "placeName": "Little WIN SPA - MASSAGE (전신 마사지, 풋 마사지)",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139194331313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18021218702990683"
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "placeId": "ChIJE8hQn1ONpzER1K6-murM3g0",
+      "placeName": "Glow Day Spa Massage 1 ( 발 마사지, 바디 마사지,핫스톤 테라피)",
+      "results": {
+        "facebookVideo": {
+          "id": "1167523136067141"
+        },
+        "instagramReel": {
+          "id": "18158213449531169"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "placeId": "ChIJ3_BvKVqMpzERC9__5hfKN_Q",
+      "placeName": "Phu Quoc Day Spa - 푸꾸옥 스파 마사지 - 富国岛的水疗按摩",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139193299313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "error": "IG Graph /17841415599286595/media_publish failed: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"error_user_title\":\"Cannot Publish\",\"fbtrace_id\":\"AA8PSAJPrgMpatTlv_b7Ttg\"}}"
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "placeId": "ChIJFQgAJs2NpzER0WPyHaJXWLk",
+      "placeName": "Green Paradise Spa - Massage (전신 마사지, 풋 마사지)",
+      "results": {
+        "facebookVideo": {
+          "id": "2062981194366634"
+        },
+        "instagramReel": {
+          "id": "18170110633495334"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "placeId": "ChIJPXLuTs2NpzERES05dJcH7Jc",
+      "placeName": "푸꾸옥 티라운지 엔 문스파(t-lounge & moon spa ) 카카오톡",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139192405313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17908272300676602"
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "placeId": "ChIJiyzaO4CNpzERTH6QKehpvBw",
+      "placeName": "FIONA SPA",
+      "results": {
+        "facebookVideo": {
+          "id": "1742640660980723"
+        },
+        "instagramReel": {
+          "id": "18115566260276092"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "placeId": "ChIJCT7IJHeNpzERsmyKSQegiig",
+      "placeName": "YUJU SPA Phu Quoc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139191397313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18100111031178473"
+        }
+      }
+    },
     {
       "date": "2026-12-25",
       "placeId": "ChIJgZXGLMmNpzERdpFiMil-ONw",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "id": "18167221504503455"
-        }
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "placeId": "ChIJGeOzddMfCDERWqFBHDihXo0",
-      "placeName": "Wyndham Grand Phu Quoc",
-      "results": {
-        "facebookVideo": {
-          "id": "1878376149950718"
-        },
-        "instagramReel": {
-          "id": "17979486479942717"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "placeId": "ChIJI6oge0mLpzERKUoKtQLR-oc",
-      "placeName": "Ocean Bay Resort & Spa Phu Quoc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137056057313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18130470409920327"
-        }
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "placeId": "ChIJxfXY0YeMpzERVIRnrvcuBKE",
-      "placeName": "Seashells Phu Quoc Hotel & Spa",
-      "results": {
-        "facebookVideo": {
-          "id": "1864055391299285"
-        },
-        "instagramReel": {
-          "id": "18101286662671860"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "placeId": "ChIJLZPWxLiWpzERwrkgfIa1P8I",
-      "placeName": "JW Marriott Phu Quoc Emerald Bay Resort & Spa",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137054983313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18157974709533689"
-        }
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "placeId": "ChIJEYK7sD6LpzERgAa_oy1mPEg",
-      "placeName": "Basket Boat Tour & Kayak Tour (Dynasty Phu Quoc)",
-      "results": {
-        "facebookVideo": {
-          "id": "986510481205558"
-        },
-        "instagramReel": {
-          "id": "18141987436659716"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "placeId": "ChIJ2SBPKCONpzER36aEkpOGpyk",
-      "placeName": "Nice Tours Phu Quoc - Tailor Made Travel",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136892545313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18126840707516439"
-        }
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "placeId": "ChIJgw37s0-XpzERx2gWzxP5Qfg",
-      "placeName": "VEGAYACHTS - Phu Quoc",
-      "results": {
-        "facebookVideo": {
-          "id": "1157295750395972"
-        },
-        "instagramReel": {
-          "id": "17973881652203607"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "placeId": "ChIJgfT9NoygKU8R8P0qLndf3k0",
-      "placeName": "Poseidon Diving School Phu Quoc Padi",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136891639313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18211574335374477"
-        }
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "placeId": "ChIJjyDBQaiNpzER-ZJ13hHpdEw",
-      "placeName": "Phil Hai Diving Club",
-      "results": {
-        "facebookVideo": {
-          "id": "1840741887072317"
-        },
-        "instagramReel": {
-          "id": "18118650440173773"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "placeId": "ChIJLUwZPQCNpzERZrGj0TvOFHI",
-      "placeName": "Layla Mermaid Tours - Premium 3 Island Snorkeling & Beach BBQ Escape",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136890577313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18139134256893771"
-        }
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "placeId": "ChIJUYfZHeSNpzER5-l8QW0lTcM",
-      "placeName": "Liby Travel - Phu Quoc Snorkeling Tours",
-      "results": {
-        "facebookVideo": {
-          "id": "1984265586290639"
-        },
-        "instagramReel": {
-          "id": "18443606971180076"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "placeId": "ChIJQz9pjguLpzERt20ZmhsgK9Y",
-      "placeName": "Flipper diving club",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122136889035313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18431835220086215"
         }
       }
     }
