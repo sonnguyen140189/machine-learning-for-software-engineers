@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJae-ceQCNpzERtWCIN8zNl3g",
+    "ChIJeZwCeQCNpzER3Y4Gqsr86ww",
+    "ChIJybqyDQCRpzER7ojvdd5xiqQ",
+    "ChIJVX1ODrIfCDERlnrDWWdlWYQ",
+    "ChIJFxJfXGiNpzER5oQGw5O9TkU",
+    "ChIJf6ykc4iMpzER-X7O0fSCJSs",
+    "ChIJ6ZS5Zl6MpzERb-qhkr9ofs4",
+    "ChIJxyir2P0fCDERr4lf9WU--CQ",
+    "ChIJze_KNYiMpzERLa0Mfzg3-ZE",
+    "ChIJ22idLmGNpzERjGFt76Jpj7s",
+    "ChIJw0KgNACVpzERw5KrYRFhYrk",
+    "ChIJ00OuQxuTpzER-w6UBHVBLJo",
     "ChIJ4S3p-tSNpzERDYsRxEN2Jmo",
     "ChIJOS1SBvaNpzER_8gRpU5tGKI",
     "ChIJ46RrGACNpzERe2qzrhFzD2k",
@@ -187,21 +199,189 @@
     "ChIJh0oTEUaLpzERgI8_SI_bkLg",
     "ChIJf82jTACNpzERAWulRuqUlbg",
     "ChIJKzlafMuLpzERtBF-FredP28",
-    "ChIJi4uGpxKNpzERP7b_sLCQiqY",
-    "ChIJW-dwUgCNpzEROm6tVugd7qw",
-    "ChIJZ4DYfi6NpzERwk2Xbd77-PU",
-    "ChIJSQvg5PCNpzERilomshpyO-w",
-    "ChIJHfkAZ4WVpzERmME-KkMKRrI",
-    "ChIJbWwp_zj1pzERg-_J_57c0UA",
-    "ChIJ4YZT316MpzERCRfSDHQgbtk",
-    "ChIJDz3c2puNpzERnfsc7Mo0TOQ",
-    "ChIJQ6NpnkEeCDER1xPLzXd8bKk",
-    "ChIJn6kim_SXpzERd6rlRMQmpZc",
-    "ChIJR8uGGm2TpzERCyP0dgpgLX0",
-    "ChIJQ4JcfECSpzER9dUT9AlYDJk",
-    "ChIJkcMAuZCNpzERRQmhoqfUVYk"
+    "ChIJi4uGpxKNpzERP7b_sLCQiqY"
   ],
   "history": [
+    {
+      "date": "2026-12-27",
+      "placeId": "ChIJae-ceQCNpzERtWCIN8zNl3g",
+      "placeName": "NHÀ HÀNG PHỐ ĐẢO PHÚ QUỐC",
+      "results": {
+        "facebookVideo": {
+          "id": "2042427376453380"
+        },
+        "instagramReel": {
+          "id": "18083183471730050"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "placeId": "ChIJeZwCeQCNpzER3Y4Gqsr86ww",
+      "placeName": "Xóm Cồn Hải Sản Tươi Sống & Coffee",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139327231313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17894008752624826"
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "placeId": "ChIJybqyDQCRpzER7ojvdd5xiqQ",
+      "placeName": "Bè Nắng - Quán Ăn Hải Sản Tươi Sống Trên Bè Phú Quốc",
+      "results": {
+        "facebookVideo": {
+          "id": "2534162063778676"
+        },
+        "instagramReel": {
+          "id": "18152174752602693"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "placeId": "ChIJVX1ODrIfCDERlnrDWWdlWYQ",
+      "placeName": "Mai Hương Restaurant - Grand World Phú Quốc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139325977313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18001865073064228"
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "placeId": "ChIJFxJfXGiNpzER5oQGw5O9TkU",
+      "placeName": "Nhà hàng hải sản Thuận Kiều 2 - Fresh Seafood & Vietnamese Cuisine",
+      "results": {
+        "facebookVideo": {
+          "id": "1507224681345358"
+        },
+        "instagramReel": {
+          "id": "17961268128337257"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "placeId": "ChIJf6ykc4iMpzER-X7O0fSCJSs",
+      "placeName": "Si’s Crab House Seafood Restaurant",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139324903313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18178033132479024"
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "placeId": "ChIJ6ZS5Zl6MpzERb-qhkr9ofs4",
+      "placeName": "Phuong Hoang Seafood Restaurant",
+      "results": {
+        "facebookVideo": {
+          "id": "1974142290415979"
+        },
+        "instagramReel": {
+          "id": "17918848326567169"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "placeId": "ChIJxyir2P0fCDERr4lf9WU--CQ",
+      "placeName": "Mai Hương Beachfront",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139323997313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17961907029326185"
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "placeId": "ChIJze_KNYiMpzERLa0Mfzg3-ZE",
+      "placeName": "Xin Chao seafood restaurant",
+      "results": {
+        "facebookVideo": {
+          "id": "1183226967796599"
+        },
+        "instagramReel": {
+          "id": "18115050499919385"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "placeId": "ChIJ22idLmGNpzERjGFt76Jpj7s",
+      "placeName": "Cyan Bar & Sunset Dining",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139322791313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17892622584492005"
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "placeId": "ChIJw0KgNACVpzERw5KrYRFhYrk",
+      "placeName": "Loop Jacuzzi Bar",
+      "results": {
+        "facebookVideo": {
+          "id": "2640947483077643"
+        },
+        "instagramReel": {
+          "id": "18134358670856685"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "placeId": "ChIJ00OuQxuTpzER-w6UBHVBLJo",
+      "placeName": "INK 360 Rooftop Bar",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139321519313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18395709169226403"
+        }
+      }
+    },
     {
       "date": "2026-12-26",
       "placeId": "ChIJ4S3p-tSNpzERDYsRxEN2Jmo",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "id": "18024724085731072"
-        }
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "placeId": "ChIJW-dwUgCNpzEROm6tVugd7qw",
-      "placeName": "Ann Cafe & Brunch Phu Quoc ( Coffee Shop at Duong Dong Night Market )",
-      "results": {
-        "facebookVideo": {
-          "id": "1173941988349379"
-        },
-        "instagramReel": {
-          "id": "18101202092395028"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "placeId": "ChIJZ4DYfi6NpzERwk2Xbd77-PU",
-      "placeName": "ANBA COFFEE",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137202901313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18145715302620401"
-        }
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "placeId": "ChIJSQvg5PCNpzERilomshpyO-w",
-      "placeName": "Là-Men Coffee & Brunch Phu Quoc",
-      "results": {
-        "facebookVideo": {
-          "id": "1156558650621362"
-        },
-        "instagramReel": {
-          "id": "18020888852973173"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "placeId": "ChIJHfkAZ4WVpzERmME-KkMKRrI",
-      "placeName": "Lotus Home & Cafe",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137201833313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18120829043467857"
-        }
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "placeId": "ChIJbWwp_zj1pzERg-_J_57c0UA",
-      "placeName": "Green Bay Phu Quoc Resort & Spa",
-      "results": {
-        "facebookVideo": {
-          "id": "1233422315684535"
-        },
-        "instagramReel": {
-          "id": "17992284189089834"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "placeId": "ChIJ4YZT316MpzERCRfSDHQgbtk",
-      "placeName": "Cassia Cottage Resort & Spa Phu Quoc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137060095313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18028813454870713"
-        }
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "placeId": "ChIJDz3c2puNpzERnfsc7Mo0TOQ",
-      "placeName": "Dusit Princess Moonrise beach resort",
-      "results": {
-        "facebookVideo": {
-          "id": "1582696457011973"
-        },
-        "instagramReel": {
-          "id": "18506030623096284"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "placeId": "ChIJQ6NpnkEeCDER1xPLzXd8bKk",
-      "placeName": "Meliá Vinpearl Phu Quoc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137059237313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17889927807505724"
-        }
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "placeId": "ChIJn6kim_SXpzERd6rlRMQmpZc",
-      "placeName": "Premier Residences Phu Quoc Emerald Bay Managed by Accor",
-      "results": {
-        "facebookVideo": {
-          "id": "3376624189190726"
-        },
-        "instagramReel": {
-          "id": "18107391086566137"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "placeId": "ChIJR8uGGm2TpzERCyP0dgpgLX0",
-      "placeName": "Sailing Club Signature Resort Phu Quoc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137058301313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17915193570311109"
-        }
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "placeId": "ChIJQ4JcfECSpzER9dUT9AlYDJk",
-      "placeName": "InterContinental Phu Quoc Long Beach Resort by IHG",
-      "results": {
-        "facebookVideo": {
-          "id": "1161123206324274"
-        },
-        "instagramReel": {
-          "id": "18080114762751558"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "placeId": "ChIJkcMAuZCNpzERRQmhoqfUVYk",
-      "placeName": "Salinda Resort Phu Quoc Island",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137057173313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18167221504503455"
         }
       }
     }
