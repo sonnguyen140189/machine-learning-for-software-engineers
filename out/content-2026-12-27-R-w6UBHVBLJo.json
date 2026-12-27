@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists book the beach clubs. Locals who actually drink in Phu Quoc go here.\n\nINK 360 Rooftop Bar sits above the InterContinental, 360 degrees of open sky, Gulf of Thailand on one side, marina lights on the other. 4.7 stars across 853 reviews and it still doesn't have a queue at golden hour.\n\nOrder a cocktail. Find the west-facing rail. Wait for the sun to drop. That's the whole plan.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Rooftop. Full 360. Gulf of Thailand in every direction. INK 360 at the InterContinental is the bar Phu Quoc visitors keep sleeping on. 4.7 stars, 853 reviews, and somehow still not packed at sunset.",
+    "first_comment": "#PhuQuoc #PhuQuocBars #PhuQuocNightlife #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Tourists skip this bar. Big mistake.\n\nINK 360 Rooftop. 4.7★, 853 reviews, Gulf views on all sides. Save this.",
+    "video_caption": "360 degrees of Gulf of Thailand. INK 360 Rooftop Bar hits different at golden hour. Don't sleep on this one.",
+    "hashtags": "#PhuQuocBars #PhuQuocNightlife #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "The rooftop bar tourists keep walking past in Phu Quoc. INK 360 at the InterCon. Go. #PhuQuoc #PhuQuocBars #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Tourists keep skipping this bar.",
+    "scenes": [
+      "Elevator doors open to open sky",
+      "Wide pan: Gulf of Thailand 360°",
+      "Bartender pours cocktail, golden light",
+      "Guest leans on rail, sun dropping",
+      "Marina lights flicker on below",
+      "Close-up: glass, view, nothing else"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

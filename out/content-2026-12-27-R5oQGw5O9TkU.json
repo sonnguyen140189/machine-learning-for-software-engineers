@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists walk right past this place on Trần Hưng Đạo. Locals keep booking it out. Nhà hàng hải sản Thuận Kiều 2 is pulling 4.7 stars across 786 reviews and the crowd inside is almost entirely Vietnamese. That's the tell. Fresh seafood, proper Vietnamese cooking, zero performance for foreigners. Find it at 70B Đường Trần Hưng Đạo. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch the table orders coming out of Nhà hàng hải sản Thuận Kiều 2. Whole grilled fish. Steamed clams. Giant prawns. 786 reviews. Almost no tourists inside. 70B Đường Trần Hưng Đạo.",
+    "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocFood #VisitVietnam #TravelTips #VietnamFood #PhúQuốc"
+  },
+  "instagram": {
+    "caption": "Locals keep booking this out. Tourists keep walking past it. Nhà hàng hải sản Thuận Kiều 2. 4.7 stars, 786 reviews. Save this.",
+    "video_caption": "Fresh seafood landing on the table at Nhà hàng hải sản Thuận Kiều 2. Mostly locals inside. That says everything.",
+    "hashtags": "#PhuQuocFood #PhuQuocSeafood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #SeafoodVietnam"
+  },
+  "tiktok": {
+    "caption": "Locals eat here. Tourists walk past. Nhà hàng hải sản Thuận Kiều 2, 4.7★ 786 reviews. #PhuQuoc #PhuQuocFood #VietnamFood #TravelTips"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this.",
+    "scenes": [
+      "Pan street sign: Đường Trần Hưng Đạo",
+      "Push into busy dining room, mostly locals",
+      "Close-up: whole grilled fish arrives",
+      "Steam rising off clams on the table",
+      "Cut to 4.7★ rating on screen",
+      "Wide shot: packed tables, zero tourists"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you stop at a crab house on Đường Nguyễn Trãi and it has 1,873 reviews.\n\nSi's Crab House Seafood Restaurant in Dương Đông is the kind of place locals loop back to. Fresh seafood, 4.3 stars, and a crowd that isn't just tourists.\n\nIf crab is on your Phu Quoc list, this is a solid starting point. Save this for your Phu Quoc trip.",
+    "video_caption": "Crabs hitting the table at Si's Crab House Seafood Restaurant. 1,873 people rated this place and it still doesn't feel like a tourist trap. Dương Đông delivers.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocSeafood #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: random Dương Đông street. 1,873 reviews on the door.\n\nSi's Crab House Seafood Restaurant. 4.3 stars. Go hungry.\n\nTag your travel buddy.",
+    "video_caption": "Crab shell cracking, 4.3 stars, Dương Đông. Si's Crab House Seafood Restaurant earns every review.",
+    "hashtags": "#PhuQuocFood #PhuQuocSeafood #PhuQuocRestaurants #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "POV: you find a crab spot with 1,873 reviews in Dương Đông. Si's Crab House. Go. #PhuQuoc #PhuQuocFood #PhuQuocSeafood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "1,873 reviews. This crab house.",
+    "scenes": [
+      "Pan up: street sign Đường Nguyễn Trãi",
+      "Push in: packed outdoor tables, full crabs on plates",
+      "Close-up: shell cracking, steam rising",
+      "Wide shot: busy local crowd, not tourists",
+      "Zoom in: 4.3-star rating on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

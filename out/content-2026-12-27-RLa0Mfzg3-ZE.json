@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "SHOCK_PRICE",
+  "facebook": {
+    "caption": "Upmarket seafood with a sea-view terrace for $15-30 a head. At Xin Chao, that's not a typo. 5,100 people rated it 4.2 stars and the plates look like they belong in a fine-dining magazine. Fresh catch, buzzing open-air terrace, Đường Trần Hưng Đạo waterfront. This is the dinner spot you book before your flight lands. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch the sun drop over the water while plates of fresh seafood land on the table. Xin Chao on Đường Trần Hưng Đạo. $15-30 per person. 5,100 reviews don't lie.",
+    "first_comment": "#PhuQuoc #PhuQuocSeafood #PhuQuocFood #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "$15-30 for upmarket seafood on a sea-view terrace. Xin Chao is not playing around. 4.2★ across 5,100 reviews. Tag your travel buddy.",
+    "video_caption": "Sea breeze. Fresh catch. $15-30 a head. Xin Chao delivers every time.",
+    "hashtags": "#PhuQuocSeafood #PhuQuocFood #PhuQuocTips #PhuQuocRestaurant #VietnamTravel #TravelTips #TravelReels #FoodReels"
+  },
+  "tiktok": {
+    "caption": "Upmarket seafood terrace overlooking the sea. Under $30/head. Xin Chao, Phu Quoc. #PhuQuoc #PhuQuocFood #VietnamTravel #SeafoodLovers"
+  },
+  "video_script": {
+    "hook": "Upmarket seafood. Under $30.",
+    "scenes": [
+      "Aerial pan: terrace seats fill up at sunset",
+      "Close-up: whole grilled fish lands on table",
+      "Wide shot: sea glittering behind the diners",
+      "Hands cracking open fresh prawns",
+      "Price tag graphic: '$15-30 per person'"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

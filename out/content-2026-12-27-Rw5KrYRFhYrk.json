@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes burnout. A jacuzzi bar inside Sunset Town, Phú Quốc, where you soak in warm water while the sky turns orange. 4.3 stars across 472 reviews. That's not luck. Loop Jacuzzi Bar hits different when the sun drops. Book a slot before the evening rush fills up. Save this for your Phu Quoc trip.",
+    "video_caption": "Warm jacuzzi. Sunset sky. Cold drink in hand. Loop Jacuzzi Bar in Sunset Town is the Phu Quoc hour you didn't plan but won't forget. 4.3★ from 472 people. Get there early.",
+    "first_comment": "#PhuQuoc #PhuQuocBars #SunsetTownPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "This place fixes burnout. Warm jacuzzi, sunset sky, cold drink. Loop Jacuzzi Bar, Sunset Town. 4.3★ 472 reviews. Tag your travel buddy.",
+    "video_caption": "Soaking in a jacuzzi while Phu Quoc turns golden. Loop Jacuzzi Bar is the hour that makes the whole trip.",
+    "hashtags": "#PhuQuocBars #SunsetTownPhuQuoc #PhuQuocTips #PhuQuocNightlife #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "A jacuzzi bar at golden hour in Phu Quoc. Yes this is real. Loop Jacuzzi Bar, Sunset Town. #PhuQuoc #PhuQuocTips #VietnamTravel #TravelReels"
+  },
+  "video_script": {
+    "hook": "Jacuzzi bar at golden hour.",
+    "scenes": [
+      "Wide shot: Sunset Town skyline glowing",
+      "Pan into Loop Jacuzzi Bar entrance",
+      "Bubbling jacuzzi water, drinks on rim",
+      "Guests soaking, sky turning orange",
+      "Close-up: glass raised against the sunset",
+      "Text overlay: 4.3★ 472 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
