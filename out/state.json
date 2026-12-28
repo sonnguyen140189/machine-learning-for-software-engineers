@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJvxdKNoKWpzERAWSyG5rABsg",
+    "ChIJd0gNgm2NpzERDXfIdWAqH0U",
+    "ChIJgfT9NoygKU8R8P0qLndf3k0",
+    "ChIJjyDBQaiNpzER-ZJ13hHpdEw",
+    "ChIJUYfZHeSNpzER5-l8QW0lTcM",
+    "ChIJLUwZPQCNpzERZrGj0TvOFHI",
+    "ChIJTY3AWZeXpzERGkjQ8WfR3Fg",
+    "ChIJFfC9MFqMpzERCramrnXjUjA",
+    "ChIJQz9pjguLpzERt20ZmhsgK9Y",
+    "ChIJO-aIpaKNpzERkCLeSERC9yE",
+    "ChIJw9DS5DofCDERIiLSz3fmVKY",
+    "ChIJ4QSQI2yJpzERRmh6eVFXHdU",
     "ChIJae-ceQCNpzERtWCIN8zNl3g",
     "ChIJeZwCeQCNpzER3Y4Gqsr86ww",
     "ChIJybqyDQCRpzER7ojvdd5xiqQ",
@@ -187,21 +199,189 @@
     "ChIJcxX3RgCNpzERDr_3FzLo3EI",
     "ChIJTd2mCvyNpzERdeSpl6CVO3A",
     "ChIJ-_tD7H2NpzERkBJsCHT_kk8",
-    "ChIJAe-RVCeNpzERzcgEJ38gJY0",
-    "ChIJkXqwPFeNpzERTPv9JMJKOHg",
-    "ChIJGW6TumGMpzERhbri9iJjUhI",
-    "ChIJ_UyQR16MpzERxeEPTGIlsuA",
-    "ChIJ44prVx6LpzERai_OMQwtHu0",
-    "ChIJdaBXGQCVpzERp96WmmKwHM4",
-    "ChIJcSuWQQ6NpzERWBZdPTXD4J4",
-    "ChIJMwe2gsuXpzERYM-EJba18Po",
-    "ChIJ1SUXRwCVpzERK21wkH1D7nM",
-    "ChIJh0oTEUaLpzERgI8_SI_bkLg",
-    "ChIJf82jTACNpzERAWulRuqUlbg",
-    "ChIJKzlafMuLpzERtBF-FredP28",
-    "ChIJi4uGpxKNpzERP7b_sLCQiqY"
+    "ChIJAe-RVCeNpzERzcgEJ38gJY0"
   ],
   "history": [
+    {
+      "date": "2026-12-28",
+      "placeId": "ChIJvxdKNoKWpzERAWSyG5rABsg",
+      "placeName": "Sunworld Hòn Thơm - Hon Thom Cable Car Phu Quoc",
+      "results": {
+        "facebookVideo": {
+          "id": "1711710650484928"
+        },
+        "instagramReel": {
+          "id": "18343952680262981"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "placeId": "ChIJd0gNgm2NpzERDXfIdWAqH0U",
+      "placeName": "PHU QUOC DIVING CLUB - SSI DIVE CENTER",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139442971313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17998861878074333"
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "placeId": "ChIJgfT9NoygKU8R8P0qLndf3k0",
+      "placeName": "Poseidon Diving School Phu Quoc Padi",
+      "results": {
+        "facebookVideo": {
+          "id": "2440803130068661"
+        },
+        "instagramReel": {
+          "id": "18141601591709097"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "placeId": "ChIJjyDBQaiNpzER-ZJ13hHpdEw",
+      "placeName": "Phil Hai Diving Club",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139441897313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18364480345171845"
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "placeId": "ChIJUYfZHeSNpzER5-l8QW0lTcM",
+      "placeName": "Liby Travel - Phu Quoc Snorkeling Tours",
+      "results": {
+        "facebookVideo": {
+          "id": "999638839641513"
+        },
+        "instagramReel": {
+          "id": "18088219418754187"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "placeId": "ChIJLUwZPQCNpzERZrGj0TvOFHI",
+      "placeName": "Layla Mermaid Tours - Premium 3 Island Snorkeling & Beach BBQ Escape",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139441075313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18129959693038290"
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "placeId": "ChIJTY3AWZeXpzERGkjQ8WfR3Fg",
+      "placeName": "Phu Quoc Snorkelling Tour - Island hopping",
+      "results": {
+        "facebookVideo": {
+          "id": "2041761703467380"
+        },
+        "instagramReel": {
+          "id": "18104949392441463"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "placeId": "ChIJFfC9MFqMpzERCramrnXjUjA",
+      "placeName": "John's Tours Phú Quốc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139440103313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18139577758665356"
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "placeId": "ChIJQz9pjguLpzERt20ZmhsgK9Y",
+      "placeName": "Flipper diving club",
+      "results": {
+        "facebookVideo": {
+          "id": "2632292690613993"
+        },
+        "instagramReel": {
+          "id": "18114592292353544"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "placeId": "ChIJO-aIpaKNpzERkCLeSERC9yE",
+      "placeName": "Vietnam Active - PADI 5 Star Diving Center Phu Quoc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139438915313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17931521586199514"
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "placeId": "ChIJw9DS5DofCDERIiLSz3fmVKY",
+      "placeName": "Cầu Ánh Sáng (Bridge of Light)",
+      "results": {
+        "facebookVideo": {
+          "id": "1209248611465714"
+        },
+        "instagramReel": {
+          "id": "18150616864587377"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "placeId": "ChIJ4QSQI2yJpzERRmh6eVFXHdU",
+      "placeName": "Duong Dong Lake",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139437769313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18135357673694114"
+        }
+      }
+    },
     {
       "date": "2026-12-27",
       "placeId": "ChIJae-ceQCNpzERtWCIN8zNl3g",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "id": "18123762641180432"
-        }
-      }
-    },
-    {
-      "date": "2026-12-12",
-      "placeId": "ChIJkXqwPFeNpzERTPv9JMJKOHg",
-      "placeName": "Chip Funny (Drinks - Foods - Bar)",
-      "results": {
-        "facebookVideo": {
-          "id": "1477123647365977"
-        },
-        "instagramReel": {
-          "id": "18106560719380024"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-12",
-      "placeId": "ChIJGW6TumGMpzERhbri9iJjUhI",
-      "placeName": "Boroda Bar",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137320267313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18138005830868338"
-        }
-      }
-    },
-    {
-      "date": "2026-12-12",
-      "placeId": "ChIJ_UyQR16MpzERxeEPTGIlsuA",
-      "placeName": "Luna Bar",
-      "results": {
-        "facebookVideo": {
-          "id": "1844272973488116"
-        },
-        "instagramReel": {
-          "id": "18124374202766875"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-12",
-      "placeId": "ChIJ44prVx6LpzERai_OMQwtHu0",
-      "placeName": "Highball Bar",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137319133313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18053819882825349"
-        }
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "placeId": "ChIJdaBXGQCVpzERp96WmmKwHM4",
-      "placeName": "Ryrao Bakery",
-      "results": {
-        "facebookVideo": {
-          "id": "1544116744206373"
-        },
-        "instagramReel": {
-          "id": "18108336440355702"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "placeId": "ChIJcSuWQQ6NpzERWBZdPTXD4J4",
-      "placeName": "The Cake Corner",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137207167313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18118337458877422"
-        }
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "placeId": "ChIJMwe2gsuXpzERYM-EJba18Po",
-      "placeName": "Ann Seafood",
-      "results": {
-        "facebookVideo": {
-          "id": "1482997343983023"
-        },
-        "instagramReel": {
-          "id": "18144493678617353"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "placeId": "ChIJ1SUXRwCVpzERK21wkH1D7nM",
-      "placeName": "Mai Hương Restaurant - Sunset Town",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137205883313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18132249433859695"
-        }
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "placeId": "ChIJh0oTEUaLpzERgI8_SI_bkLg",
-      "placeName": "Tiệm Cà Phê Đồng Giao",
-      "results": {
-        "facebookVideo": {
-          "id": "1204227752180331"
-        },
-        "instagramReel": {
-          "id": "18226417636351199"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "placeId": "ChIJf82jTACNpzERAWulRuqUlbg",
-      "placeName": "Shan - Trà Cổ Thụ Phú Quốc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137204869313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18390796717237548"
-        }
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "placeId": "ChIJKzlafMuLpzERtBF-FredP28",
-      "placeName": "Hoa Đảo Viên Coffee - Phú Quốc",
-      "results": {
-        "facebookVideo": {
-          "id": "1229916576388743"
-        },
-        "instagramReel": {
-          "id": "18224074354353572"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "placeId": "ChIJi4uGpxKNpzERP7b_sLCQiqY",
-      "placeName": "GÓC CÀ PHÊ - Phú Quốc Riverside Coffee, Tea & Books",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137203915313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18024724085731072"
         }
       }
     }
