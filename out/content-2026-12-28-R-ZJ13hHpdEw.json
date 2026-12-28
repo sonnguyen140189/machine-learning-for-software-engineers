@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 137 divers rated it. And most tourists walk straight past it.\n\nPhil Hai Diving Club on 68 Đường Trần Hưng Đạo is one of Phu Quoc's highest-rated dive spots, and the crowds haven't caught up yet. Whether you're a first-timer or already certified, this is the spot locals and expats keep coming back to.\n\nBook before your trip fills up. Save this for your Phu Quoc trip.",
+    "video_caption": "Gear up. Drop in. 4.9 stars earned underwater. Phil Hai Diving Club on Đường Trần Hưng Đạo is the dive club Phu Quoc visitors keep sleeping on. First-timers welcome.",
+    "first_comment": "#PhuQuoc #PhuQuocDiving #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 137 reviews. The dive club most tourists miss.\n\nPhil Hai Diving Club, Đường Trần Hưng Đạo. Save this for your Phu Quoc trip.",
+    "video_caption": "Drop into 4.9-star waters. Phil Hai Diving Club is Phu Quoc's most-rated dive spot. Tag your travel buddy.",
+    "hashtags": "#PhuQuocDiving #PhuQuocTips #PhuQuocActivities #VietnamTravel #TravelTips #TravelReels #ScubaDiving"
+  },
+  "tiktok": {
+    "caption": "4.9 stars. 137 divers. Still under the radar. Phil Hai Diving Club, Phu Quoc. #PhuQuoc #PhuQuocDiving #ScubaDiving #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.9 stars. 137 dives.",
+    "scenes": [
+      "Diver gears up on dock",
+      "Underwater coral reef wide shot",
+      "Instructor gives thumbs up signal",
+      "School of fish bursts past camera",
+      "Diver surfaces, smiling, removes mask"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

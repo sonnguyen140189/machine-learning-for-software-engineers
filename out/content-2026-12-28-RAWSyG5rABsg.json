@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "19,878 reviews. 4.5 stars. And somehow people still sleep on this.\n\nSunworld Hòn Thơm is a cable car ride over open ocean, an Ancient Rome-themed shopping district, AND a full island water park, all linked together.\n\nThe Hon Thom Cable Car stretches over 7km, one of the longest sea-crossing cable cars on the planet. The views mid-ride are genuinely hard to believe.\n\nAdd it to your Phu Quoc itinerary. Save this post.",
+    "video_caption": "Cable car. Open ocean below. Ancient Rome on the other side. This is Sunworld Hòn Thơm and 19,878 people rated it 4.5 stars for a reason. Full breakdown in the caption.",
+    "first_comment": "#PhuQuoc #PhuQuocThingsToDo #SunworldHonThom #HonThomCableCar #VisitVietnam #TravelTips #PhuQuocIsland"
+  },
+  "instagram": {
+    "caption": "19,878 reviews. 4.5 stars. Cable car over open ocean + Ancient Rome + island water park.\n\nSunworld Hòn Thơm is a lot. Save this.",
+    "video_caption": "7km cable car over the sea. Water park on the other side. Sunworld Hòn Thơm hits different. Tag your travel buddy.",
+    "hashtags": "#PhuQuocThingsToDo #HonThomCableCar #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #Sunworld"
+  },
+  "tiktok": {
+    "caption": "19,878 reviews don't lie. Cable car over open ocean in Phu Quoc hits different. #PhuQuoc #HonThomCableCar #VietnamTravel #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "19,878 reviews. 4.5 stars.",
+    "scenes": [
+      "Aerial shot: cable car leaving mainland station",
+      "Wide angle: open ocean 100m below gondola",
+      "Tilt down: Ancient Rome-style archways at arrival",
+      "Slow pan: water park slides, crowds, island",
+      "Close-up: rider face, jaw-drop reaction shot",
+      "Text overlay: address at Bãi Đất Đỏ, Phú Quốc"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

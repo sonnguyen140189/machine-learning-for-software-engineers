@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you booked the snorkelling island hop and suddenly your whole Phu Quoc trip made sense.\n\nCoral reefs, multiple islands, water so clear you forget you're wearing a mask. This is the tour locals point you toward when you ask what not to miss.\n\n4.8 stars. 49 reviews. Consistently delivers.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Mask on, fins in, drop. Island hopping in Phu Quoc hits different when the reef is 2 feet below you. 4.8 stars for a reason. Book before the spot fills.",
+    "first_comment": "#PhuQuoc #PhuQuocTour #IslandHopping #SnorkellingVietnam #ThingsToDoPhuQuoc #VietnamTravel #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: you booked the island hop and the reef does the rest.\n\n4.8 stars, multiple islands, zero regrets. Tag your travel buddy.",
+    "video_caption": "Fins on. Jump. That's the whole plan. Phu Quoc island hopping, 4.8 stars.",
+    "hashtags": "#PhuQuocTour #PhuQuocIsland #IslandHoppingVietnam #SnorkellingPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "POV: one boat tour changes your whole Phu Quoc trip 🤿 4.8 stars, multiple islands, don't skip it #PhuQuoc #IslandHopping #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "POV: best decision in Phu Quoc",
+    "scenes": [
+      "Boat pulling away from dock, wide shot",
+      "First island appears on horizon",
+      "Mask and fins going on, diver ready",
+      "Underwater: coral and fish close-up",
+      "Swimmer surfaces, smiling, thumbs up",
+      "Group on boat, second island behind them"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

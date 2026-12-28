@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 446 reviews. At a diving club in Phu Quoc.\n\nFlipper diving club at Búng Gội keeps showing up in every serious diver's feed, and those numbers tell you why. Whether you're a first-timer or already certified, this is the spot locals and repeat visitors keep coming back to.\n\nPhu Quoc's underwater world is genuinely underrated. Clear water, coral, and a club that clearly takes care of its people.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Gearing up at Flipper diving club, Búng Gội. 4.9 stars from 446 divers. Watch what's under the surface in Phu Quoc.",
+    "first_comment": "#PhuQuoc #PhuQuocDiving #DivingVietnam #VisitVietnam #TravelTips #PhuQuocTips #ScubaDiving"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 446 reviews. Flipper diving club at Búng Gội.\n\nPhu Quoc's underwater world hits different. Tag your dive buddy.",
+    "video_caption": "446 divers rated this 4.9. Flipper diving club, Búng Gội. Go see what's underneath Phu Quoc.",
+    "hashtags": "#PhuQuocDiving #PhuQuocTips #BungGoi #DivingVietnam #VietnamTravel #TravelTips #TravelReels #ScubaDiving #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "4.9 stars. 446 reviews. Flipper diving club in Phu Quoc goes hard. #PhuQuoc #PhuQuocDiving #DivingVietnam #ScubaDiving"
+  },
+  "video_script": {
+    "hook": "4.9★. 446 divers. Phu Quoc.",
+    "scenes": [
+      "Aerial shot: turquoise water at Búng Gội",
+      "Divers gearing up on the boat deck",
+      "Underwater: coral reef, fish swarming",
+      "Diver signals OK to camera",
+      "Close-up: 4.9 star rating on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

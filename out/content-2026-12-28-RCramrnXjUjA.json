@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "1,797 reviews. 4.1 stars. John's Tours Phú Quốc keeps showing up for a reason.\n\nBased on Đường Trần Hưng Đạo, this is one of the most-reviewed tour operators on the island. Snorkeling, island hopping, fishing trips, they run it all.\n\nIf you're spending more than 3 days in Phu Quoc, booking a day tour is the move. Skip the guesswork.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Nearly 1,800 people reviewed this tour agency in Phu Quoc. Watch what they actually take you to see. Boats, reefs, islands, one booking covers it all.",
+    "first_comment": "#PhuQuoc #PhuQuocTours #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "1,797 reviews. John's Tours Phú Quốc earns its reputation.\nIsland hopping, snorkeling, fishing. One stop, full day sorted.\n\nTag your travel buddy.",
+    "video_caption": "Boats leaving at dawn. 1,797 reviews back this up. John's Tours Phú Quốc delivers.",
+    "hashtags": "#PhuQuocTours #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #IslandHopping"
+  },
+  "tiktok": {
+    "caption": "1,797 reviews on this Phu Quoc tour agency. Here's what you actually get. #PhuQuoc #PhuQuocTours #TravelTips #IslandHopping"
+  },
+  "video_script": {
+    "hook": "1,797 reviews. Worth it?",
+    "scenes": [
+      "Boat launches from Phu Quoc dock",
+      "Snorkel gear handed to tourists",
+      "Underwater coral reef shot",
+      "Island coastline from the boat",
+      "Group back on deck, fish haul shown"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

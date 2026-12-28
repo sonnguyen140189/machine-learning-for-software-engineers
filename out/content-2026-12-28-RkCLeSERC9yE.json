@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "1,679 reviews. Every single one a 5-star rating. That's Vietnam Active on Đường Trần Hưng Đạo, Cửa Lấp. A PADI 5 Star Dive Center with a perfect score isn't luck. It's the kind of place that turns first-timers into divers and divers into regulars. Phu Quoc's underwater world is serious. Go with the crew that actually knows it. Save this for your Phu Quoc trip.",
+    "video_caption": "Gear on, mask down, ocean floor incoming. Vietnam Active runs a perfect 5.0 from 1,679 divers. If Phu Quoc is on your list, this is how you go deeper than the beach.",
+    "first_comment": "#PhuQuoc #PhuQuocDiving #DivingVietnam #VisitVietnam #TravelTips #ScubaDiving #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "1,679 reviews. Perfect 5.0 stars. Vietnam Active doesn't miss. PADI 5 Star diving in Phú Quốc, done right. Tag your travel buddy.",
+    "video_caption": "Bubbles, coral, 5.0 stars from 1,679 divers. Vietnam Active hits different underwater.",
+    "hashtags": "#PhuQuocDiving #PhuQuocTips #DivingVietnam #VietnamTravel #TravelTips #TravelReels #ScubaDiving #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "1,679 people gave this dive center 5 stars. Every. Single. One. #PhuQuoc #ScubaDiving #VietnamTravel #PhuQuocDiving"
+  },
+  "video_script": {
+    "hook": "1,679 reviews. All 5 stars.",
+    "scenes": [
+      "Diver gears up on the boat deck",
+      "Giant stride entry off the stern",
+      "Coral reef filmed from below surface",
+      "School of fish parts around camera",
+      "Instructor gives thumbs-up underwater",
+      "Diver surfaces, grins at camera"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

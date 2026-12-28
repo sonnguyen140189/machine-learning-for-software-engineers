@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists walk right past this. Cầu Ánh Sáng sits inside Grand World and most visitors never stop to look up. The light installation changes everything after dark. 4.6 stars, 137 reviews, and somehow still not on the main tourist radar. Free to walk across. Zero crowds if you time it right. Save this for your Phu Quoc trip.",
+    "video_caption": "Walking Cầu Ánh Sáng after dark inside Grand World. Lights reflecting off the water, almost nobody around. This is what Phu Quoc looks like when you leave the beach resort strip.",
+    "first_comment": "#PhuQuoc #PhuQuocAttractions #GrandWorldPhuQuoc #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocTips #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "Tourists keep walking past Cầu Ánh Sáng. Big mistake. 4.6 stars and somehow never crowded after dark. Tag your travel buddy.",
+    "video_caption": "Lights on. Nobody around. Cầu Ánh Sáng after dark hits different.",
+    "hashtags": "#PhuQuocAttractions #PhuQuocTips #GrandWorldPhuQuoc #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Nobody talks about Cầu Ánh Sáng and I don't get it. Free, 4.6 stars, zero crowds after dark. #PhuQuoc #GrandWorldPhuQuoc #PhuQuocTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Tourists keep walking past this.",
+    "scenes": [
+      "Wide shot: bridge glowing at night",
+      "Slow walk onto Cầu Ánh Sáng",
+      "Close-up: lights reflecting on water",
+      "Pan: near-empty bridge, Grand World behind",
+      "Look down at lit bridge underfoot"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
