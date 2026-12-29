@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 332 reviews. For a pho spot in Phu Quoc.\n\nPhở Vương Phú Quốc is not a restaurant people stumble into. They come back for it. Bowl after bowl, trip after trip. Rich broth, generous portions, $15-30 a head. That's the whole case.\n\nFind it at 70 Đ. 30 Tháng 4, Khu 1. Go early. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch the broth hit the bowl at Phở Vương Phú Quốc. 4.9 stars from 332 people. Under $30 a head. Some ratings actually mean something. 70 Đ. 30 Tháng 4, Khu 1.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 332 reviews. For PHO.\n\nPhở Vương Phú Quốc hits different. Rich broth, $15-30 a head. Tag your travel buddy.",
+    "video_caption": "Broth this good earns 4.9 stars. Phở Vương Phú Quốc. Don't walk past it.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocEats"
+  },
+  "tiktok": {
+    "caption": "4.9 stars for pho in Phu Quoc. Phở Vương Phú Quốc delivers every time. #PhuQuoc #PhuQuocFood #VietnamFood #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.9 stars. 332 reviews. Pho.",
+    "scenes": [
+      "Close-up: steaming broth poured into bowl",
+      "Pull back: packed local dining room",
+      "Slow zoom: chopsticks lift tender beef",
+      "Cut to: Google review 4.9 on screen",
+      "Wide shot: storefront at 70 Đ. 30 Tháng 4"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

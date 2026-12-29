@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "3,358 reviews. 4.9 stars. At a Vietnamese restaurant in Phu Quoc.\n\nXóm Mới Garden Phú Quốc 씀모이가든 푸꾸옥 맛집 on Đường Trần Hưng Đạo is not flying under the radar, and once you eat here, you'll understand why. Garden setting, serious food, the kind of place that earns repeat visits.\n\nPrice range is $$$, so budget $40-80 per person. Worth every dollar for a 4.9-rated meal. Save this for your Phu Quoc trip.",
+    "video_caption": "4.9 stars from 3,358 people. Watch the food land on this table at Xóm Mới Garden Phú Quốc 씀모이가든 푸꾸옥 맛집 and tell me you're not booking a table tonight.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips #VietnamFood #ThingsToDoPhuQuoc"
+  },
+  "instagram": {
+    "caption": "3,358 reviews. 4.9 stars. One restaurant in Phu Quoc.\n\nXóm Mới Garden Phú Quốc 씀모이가든 푸꾸옥 맛집 earns it. Save this.",
+    "video_caption": "Dish after dish at 4.9 stars. Xóm Mới Garden Phú Quốc 씀모이가든 푸꾸옥 맛집 is the dinner reservation you need to make.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #VietnamFood"
+  },
+  "tiktok": {
+    "caption": "4.9 stars. 3,358 reviews. This Vietnamese restaurant in Phu Quoc is not a joke. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.9★ from 3,358 reviews.",
+    "scenes": [
+      "Exterior shot: garden entrance, lush greenery",
+      "Pan across crowded tables, full house",
+      "Close-up: steaming Vietnamese dishes arriving",
+      "Slow zoom on plating details, vibrant colors",
+      "Reaction shot: first bite, eyes widen",
+      "Sign reveal: Xóm Mới Garden Phú Quốc"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

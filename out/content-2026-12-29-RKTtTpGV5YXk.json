@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists walk right past the best spots in Sunset Town. The golden-hour light here hits differently, and most visitors never slow down long enough to notice. 4.6 stars across nearly 6,000 reviews says everyone who does stop, stays longer than planned. Find the waterfront promenade, pick a spot before 5pm, and just wait. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch the sky turn orange over Sunset Town while the crowds are still at the beach. This is the shot tourists keep missing. 4.6 stars, 5,964 reviews. Now you know.",
+    "first_comment": "#PhuQuoc #PhuQuocSunset #SunsetTown #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "Tourists keep walking past the best view in Sunset Town. 4.6 stars, 5,964 reviews. Don't be one of them. Tag your travel buddy.",
+    "video_caption": "Sunset Town golden hour. No filter. 4.6 stars, 5,964 people agree this is worth stopping for.",
+    "hashtags": "#PhuQuocSunset #PhuQuocTips #SunsetTown #VietnamTravel #TravelTips #TravelReels #PhuQuoc #ThingsToDoPhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Tourists walk past this every day. Big mistake. #PhuQuoc #SunsetTown #VietnamTravel #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "Tourists keep missing this.",
+    "scenes": [
+      "Wide shot: Sunset Town waterfront, golden hour",
+      "Crowd walking, camera pans to empty viewpoint",
+      "Sky turning deep orange over rooftops",
+      "Close-up: 4.6 stars on phone screen",
+      "Slow zoom out on lit-up promenade at dusk"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

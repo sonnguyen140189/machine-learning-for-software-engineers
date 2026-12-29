@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "495 reviews. Every single one a 5-star.\n\nPhở Feu by Camia Resort & Spa on Đường Trần Hưng Đạo is not playing around. Vietnamese pho done right, inside one of Phu Quoc's best resort properties. Expect rich broth, fresh herbs, and a setting that makes $15-30 feel like a steal.\n\nThis is the kind of bowl you come back for twice in one trip.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the broth hit the bowl at Phở Feu by Camia Resort & Spa. 495 five-star reviews on a restaurant that seats you like a resort guest, bills you like a local spot. Phu Quoc pho doesn't get more legit than this.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "495 reviews. Perfect 5.0★. At Phở Feu by Camia Resort & Spa.\n\nThe broth earns it. Tag your travel buddy.",
+    "video_caption": "Perfect 5.0★ pho in Phu Quoc. Phở Feu by Camia Resort & Spa is doing something right.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhoVietnam"
+  },
+  "tiktok": {
+    "caption": "495 reviews. Zero imperfections. Phở Feu by Camia hits different. #PhuQuoc #PhuQuocFood #VietnamFood #PhoTime #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "495 reviews. Perfect 5.0★.",
+    "scenes": [
+      "Close-up: steaming broth poured into bowl",
+      "Hands layering fresh herbs and lime",
+      "Wide shot: resort dining room, nearly full",
+      "Slow zoom on the 5-star rating on screen",
+      "First spoonful, genuine reaction shot"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
