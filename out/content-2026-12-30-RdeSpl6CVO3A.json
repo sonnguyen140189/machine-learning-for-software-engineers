@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists don't find Passion Pub & Sports Bar. It's in Cửa Lấp, away from the main strip, and that's exactly why it works. 4.8 stars across 365 reviews. Cold drinks, live sport on the screens, $15-30 a person. No resort markup. No tourist-trap energy. Just a proper bar that locals actually rate. Save this for your Phu Quoc trip.",
+    "video_caption": "Cold beer, big screen sport, real crowd. Passion Pub & Sports Bar in Cửa Lấp is 4.8 stars for a reason. $15-30 a head and zero tourist-trap vibes. This is where the night actually starts.",
+    "first_comment": "#PhuQuoc #PhuQuocBars #PhuQuocNightlife #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Locals don't post about Passion Pub & Sports Bar. 4.8 stars, 365 reviews, Cửa Lấp. $15-30 a person. Tag your travel buddy.",
+    "video_caption": "Big screens. Cold drinks. Real locals. Passion Pub & Sports Bar hits different when you find it.",
+    "hashtags": "#PhuQuocBars #PhuQuocNightlife #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "The bar tourists keep missing in Phu Quoc. 4.8 stars. Cửa Lấp. $15-30. #PhuQuoc #PhuQuocNightlife #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "Locals don't post this bar.",
+    "scenes": [
+      "Exterior shot, Cửa Lấp streetside sign",
+      "Pan across packed bar crowd",
+      "Close-up cold beer poured, condensation drips",
+      "Wide screen showing live sport above crowd",
+      "Quick cut: Google review 4.8 stars, 365 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

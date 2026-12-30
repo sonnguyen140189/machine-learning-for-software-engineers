@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you wandered into Chợ đêm Phú Quốc and followed the smell of fish cake broth.\n\nBánh canh chả cá chợ đêm on Đường Nguyễn Đình Chiểu. 4.9 stars from 90 reviews. That rating at a night market stall hits different.\n\nThick rice noodles, fish cake slices, broth that actually has depth. $15-30 a head and you will not leave hungry.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Steam rising, broth ladled fast, fish cake hitting the bowl. This stall at Chợ đêm Phú Quốc is pulling 4.9 stars for a reason. Bánh canh chả cá chợ đêm, Đường Nguyễn Đình Chiểu. Go hungry.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocNightMarket #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: followed the broth smell straight to a 4.9-star stall.\n\nBánh canh chả cá chợ đêm, Đường Nguyễn Đình Chiểu. Tag your travel buddy.",
+    "video_caption": "Thick noodles. Fish cake. 4.9 stars in a night market. Bánh canh chả cá chợ đêm is the move tonight.",
+    "hashtags": "#PhuQuocFood #PhuQuocNightMarket #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "POV: you let the broth smell guide you at Chợ đêm Phú Quốc. 4.9 stars later. #PhuQuocFood #PhuQuocTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "POV: broth smell. You follow it.",
+    "scenes": [
+      "Wide shot: busy Chợ đêm Phú Quốc stalls at night",
+      "Close-up: pot of broth boiling, steam rising",
+      "Hands ladling thick noodles into bowl",
+      "Fish cake slices fanned on top",
+      "Bowl placed on table, full frame",
+      "Rating card: 4.9 stars, 90 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

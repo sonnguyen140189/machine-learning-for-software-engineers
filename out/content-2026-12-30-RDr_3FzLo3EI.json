@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists walk straight past this bar. Locals don't. Hookah Vibes on 1 Đường Trần Hưng Đạo is pulling a 4.9★ from 239 reviews and barely anyone in the foreign crowd knows it exists. Hookah, drinks, and a vibe that actually feels local. Not the strip. Not the resort bar. This. Save this for your Phu Quoc trip.",
+    "video_caption": "Clouds rolling, 4.9 stars, and 239 people saying the same thing. Hookah Vibes is the bar most tourists never find. Walk in. You'll see why the locals keep coming back.",
+    "first_comment": "#PhuQuoc #PhuQuocNightlife #PhuQuocBars #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Tourists keep walking past this bar. 4.9★ from 239 reviews. Locals know. Hookah Vibes, Phú Quốc. Save this for your trip.",
+    "video_caption": "4.9 stars. 239 reviews. The bar most tourists never find. Hookah Vibes delivers.",
+    "hashtags": "#PhuQuocNightlife #PhuQuocBars #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocLife"
+  },
+  "tiktok": {
+    "caption": "The bar tourists walk past every night. 4.9★ and the locals love it. Hookah Vibes, Phú Quốc. #PhuQuoc #PhuQuocNightlife #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this bar.",
+    "scenes": [
+      "Exterior shot: busy street, bar easy to miss",
+      "Push through entrance, smoke in the air",
+      "Close-up: hookah coals glowing, lit",
+      "Wide shot: packed local crowd, low lighting",
+      "Rack focus: drinks arriving at table",
+      "Slow pan: rating 4.9★ on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

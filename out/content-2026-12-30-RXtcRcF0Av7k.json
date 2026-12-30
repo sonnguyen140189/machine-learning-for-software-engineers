@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "3,878 reviews on a pearl farm. That number means something.\n\nNgoc Hien Pearl Farm on Đường Trần Hưng Đạo is where you see how Phu Quoc pearls actually go from oyster to jewelry. Watch the full process, then shop direct from the source. No middleman markup.\n\n4.2 stars across nearly 4,000 visits. Worth the stop.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch a pearl come out of a live oyster. Then buy it. Ngoc Hien Pearl Farm on Đường Trần Hưng Đạo is the full process, start to finish. 3,878 reviews back this up. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocPearls #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "3,878 reviews on a pearl farm. That tracks.\n\nNgoc Hien Pearl Farm. Oyster to jewelry, no middleman. 4.2 stars.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Oyster opens. Pearl drops out. You can buy it on the spot. Ngoc Hien Pearl Farm. 3,878 reviews don't lie.",
+    "hashtags": "#PhuQuocPearls #PhuQuocTips #ThingsToDoPhuQuoc #PhuQuocShopping #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "3,878 people reviewed a pearl farm. Here's why. Ngoc Hien Pearl Farm, Phu Quoc. #PhuQuoc #PhuQuocPearls #TravelTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "3,878 reviews. One pearl farm.",
+    "scenes": [
+      "Exterior shot: farm entrance sign",
+      "Hands pry open a live oyster",
+      "Pearl lifted out, held to camera",
+      "Rows of finished pearl jewelry",
+      "Price tags visible on display cases",
+      "Visitor holds pearl necklace up"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "Phu Quoc that doesn't feel touristy. At Phu Quoc Bee Farm, you're walking through hives, tasting raw honey straight from the comb, and suddenly you've forgotten what day it is. 4.8 stars across 856 reviews. Families, solo travelers, couples, all rating it the same way. This is what a slow afternoon on the island actually looks like. Save this for your Phu Quoc trip.",
+    "video_caption": "Raw honey, live hives, zero crowds. Phu Quoc Bee Farm is the afternoon reset you didn't know you needed. 4.8 stars and 856 people agree. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocFarm #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Phu Quoc that doesn't feel touristy. 4.8★, 856 reviews, zero resort energy. Phu Quoc Bee Farm hits different. Save this.",
+    "video_caption": "Live hives. Raw honey off the comb. This is the slow afternoon Phu Quoc actually owes you.",
+    "hashtags": "#PhuQuocFarm #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocIsland"
+  },
+  "tiktok": {
+    "caption": "The afternoon that fixed the trip. Phu Quoc Bee Farm, 4.8★. #PhuQuoc #PhuQuocTips #VietnamTravel #TravelReels"
+  },
+  "video_script": {
+    "hook": "Phu Quoc without the tourist noise.",
+    "scenes": [
+      "Wide shot: rows of hives, no crowds",
+      "Close-up: beekeeper lifts active frame",
+      "Slow pour: raw honey off the comb",
+      "Visitor tastes honey, genuine reaction",
+      "Aerial or wide: farm surrounded by greenery"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists walk straight past this place on Đường Trần Hưng Đạo. Big mistake.\n\nLong Beach Pearl is where real Phu Quoc pearl shopping happens. 4.5 stars across 471 reviews. The locals know.\n\nPhu Quoc produces some of the finest cultured pearls in Southeast Asia. This is the spot on the strip that actually earns it.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Rows of pearl jewelry, real craftsmanship, zero tourist-trap energy. Long Beach Pearl on Đường Trần Hưng Đạo. 4.5 stars. 471 people didn't lie. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocShopping #PhuQuocPearls #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Tourists keep walking past this pearl shop. Don't.\n\nLong Beach Pearl. 4.5★, 471 reviews. The real deal on Đường Trần Hưng Đạo.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Pearl cases, real craftsmanship, no gimmicks. Long Beach Pearl is what Phu Quoc shopping should look like.",
+    "hashtags": "#PhuQuocPearls #PhuQuocShopping #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Tourists walk past this every day. 4.5★ pearl shop on Đường Trần Hưng Đạo. Don't skip it. #PhuQuoc #PhuQuocPearls #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this.",
+    "scenes": [
+      "Pan across pearl display cases",
+      "Close-up: pearl necklaces under light",
+      "Hands examining loose pearls",
+      "Staff explaining pearl grading",
+      "Wide shot of storefront signage"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "SHOCK_PRICE",
+  "facebook": {
+    "caption": "Under $10 a round. At a bar THIS good on Trần Hưng Đạo.\n\nBoroda Bar keeps showing up in locals' stories for a reason. Cold drinks, good energy, no resort markup. 4.6 stars across 305 reviews says the word is out, but it's still worth your night.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Drinks flowing, crowd's buzzing, bill comes out under $10. Boroda Bar on Trần Hưng Đạo is the kind of find you tell everyone about. 4.6 stars. 305 reviews. Go.",
+    "first_comment": "#PhuQuoc #PhuQuocNightlife #PhuQuocBars #VisitVietnam #TravelTips #PhuQuocTips #ThingsToDoPhuQuoc"
+  },
+  "instagram": {
+    "caption": "Under $10 a round at Boroda Bar. No resort prices, just good vibes and 4.6 stars.\n\nTag your travel buddy.",
+    "video_caption": "Bar tab under $10. 4.6 stars. 305 reviews. Boroda Bar just changed your Phu Quoc night plan.",
+    "hashtags": "#PhuQuocBars #PhuQuocNightlife #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Under $10 a round at Boroda Bar in Phu Quoc. 4.6 stars. 305 reviews. Your wallet is safe. #PhuQuoc #PhuQuocBars #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "Under $10. At THIS bar.",
+    "scenes": [
+      "Exterior shot of Boroda Bar sign lit up",
+      "Bartender pouring drinks, close on glass",
+      "Crowd laughing, glasses clinking",
+      "Wide shot of full bar energy at night",
+      "Phone screen shows 4.6 stars, 305 reviews",
+      "Receipt or bill under $10 on the bar"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

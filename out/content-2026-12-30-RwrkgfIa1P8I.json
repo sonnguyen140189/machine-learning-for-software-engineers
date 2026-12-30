@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.7 stars. 3,652 reviews. At Bãi Khem, Phú Quốc.\n\nJW Marriott Phu Quoc Emerald Bay Resort & Spa isn't just a hotel. It's 3 pools, 5 restaurants, a full spa, and a beachfront that earns those numbers every single day.\n\nThe design is theatrical. The beach is real. Both hit harder in person.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Three pools. Five restaurants. One beach that justifies every review. JW Marriott Phu Quoc Emerald Bay Resort & Spa at Bãi Khem is what luxury actually looks like on this island. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #LuxuryHotelsPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.7★ from 3,652 people. JW Marriott Phu Quoc Emerald Bay Resort & Spa at Bãi Khem delivers.\n\n3 pools. 5 restaurants. Spa. Beachfront. Save this.",
+    "video_caption": "Bãi Khem beach, 3 pools, 5 restaurants. This is JW Marriott Phu Quoc. 4.7 stars. Earned.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocBeaches #LuxuryTravel #VietnamTravel #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "3,652 reviews and 4.7 stars at Bãi Khem. JW Marriott Phu Quoc lives up. #PhuQuoc #PhuQuocResort #VietnamTravel #LuxuryTravel"
+  },
+  "video_script": {
+    "hook": "4.7★. 3,652 reviews. Phu Quoc.",
+    "scenes": [
+      "Aerial pull back over Bãi Khem beach",
+      "Slow pan across 3 outdoor pools",
+      "Walk through dramatic resort architecture",
+      "Close-up: food plating at one of 5 restaurants",
+      "Spa treatment room, candles lit",
+      "Guest steps onto private beachfront at golden hour"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

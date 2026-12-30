@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 299 reviews. One bar on Đường Trần Hưng Đạo that keeps delivering.\n\nChip Funny (Drinks - Foods - Bar) is pulling serious numbers for a reason. Drinks, food, full bar setup. Budget around $15-30 a head and you're set for the night.\n\nPhu Quoc nightlife doesn't need to be expensive or overcrowded. This one proves it.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Glasses clinking, plates landing, bar lighting just right. Chip Funny earns that 4.8 the hard way. $15-30 a head on Đường Trần Hưng Đạo. Go see why 299 people rated it this high.",
+    "first_comment": "#PhuQuoc #PhuQuocNightlife #PhuQuocBar #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.8 stars. 299 reviews. Chip Funny on Đường Trần Hưng Đạo is not an accident.\n\nDrinks, food, bar. $15-30/head. Tag your travel buddy.",
+    "video_caption": "Bar seats filling up. Drinks pouring. 299 people rated Chip Funny 4.8 and it shows.",
+    "hashtags": "#PhuQuocBar #PhuQuocNightlife #PhuQuocTips #PhuQuocFood #VietnamTravel #TravelTips #TravelReels #PhuQuocLife"
+  },
+  "tiktok": {
+    "caption": "4.8 stars and 299 reviews on this bar in Phu Quoc. Drinks + food + full bar. $15-30/head. #PhuQuoc #PhuQuocBar #VietnamNightlife"
+  },
+  "video_script": {
+    "hook": "4.8★. 299 reviews. ONE bar.",
+    "scenes": [
+      "Exterior shot of Chip Funny at night",
+      "Bartender pouring a cocktail close-up",
+      "Food plate hitting the bar counter",
+      "Wide shot of a lively crowd inside",
+      "Screen shows 4.8 star review page"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

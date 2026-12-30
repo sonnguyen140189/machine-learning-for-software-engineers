@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes the 3pm slump.\n\nHorizon Beach Bar Phu Quoc on Đường Trần Hưng Đạo hits different when the heat breaks and the cocktails start at $15. Sit down, order something cold, and watch the sky do its thing.\n\n4.6 stars. 51 reviews. Consistently solid.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Cocktail in hand, sun going down at Horizon Beach Bar Phu Quoc. $15 gets you in. The view is free. 4.6 stars for a reason.",
+    "first_comment": "#PhuQuoc #PhuQuocBars #PhuQuocNightlife #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "This place fixes the 3pm slump. Horizon Beach Bar Phu Quoc. Cocktails from $15. 4.6 stars.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Sun dropping. Cold drink arriving. Horizon Beach Bar Phu Quoc doing what it does. 4.6 stars, $15 in.",
+    "hashtags": "#PhuQuocBars #PhuQuocNightlife #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "The bar that fixes a rough day in Phu Quoc. 4.6 stars, cocktails from $15. #PhuQuoc #PhuQuocBars #PhuQuocTips #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "This place fixes burnout.",
+    "scenes": [
+      "Wide shot: bar facing the water",
+      "Bartender pours cocktail, slow motion",
+      "Close-up: condensation on cold glass",
+      "Guest tilts back in chair, exhales",
+      "Sky shifts orange behind the bar"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
