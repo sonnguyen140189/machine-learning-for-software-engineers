@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you stop booking group tour boats and find this instead. Catamaran Sarita Phu Quoc runs catamaran trips out of 3 Lý Thường Kiệt. 4.5 stars. Small crew. Actual sailing, not a floating party bus. If you want the islands without the crowd, this is the move. Save this for your Phu Quoc trip.",
+    "video_caption": "Catamaran off Phu Quoc. No packed speedboat. No DJ at 9am. Just wind, water, and a 4.5-star crew who actually know these islands. This is how you do it.",
+    "first_comment": "#PhuQuoc #PhuQuocBoatTrip #ThingsToDoPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "POV: you skipped the group speedboat. Catamaran Sarita Phu Quoc. 4.5★. Sailing, not sightseeing. Tag your travel buddy.",
+    "video_caption": "Sails up. Crowds behind. Catamaran Sarita Phu Quoc hits different at 4.5★.",
+    "hashtags": "#PhuQuocBoatTrip #PhuQuocTips #PhuQuocIslands #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Skipped the speedboat. Booked a catamaran instead. No regrets. #PhuQuoc #PhuQuocTips #VietnamTravel #BoatTrip"
+  },
+  "video_script": {
+    "hook": "POV: you found the catamaran.",
+    "scenes": [
+      "Wide shot: catamaran on open water",
+      "Crew hoisting sail, wind catching",
+      "Passengers relaxed on deck, no crowds",
+      "Island coastline sliding past slowly",
+      "Close-up: 4.5★ review on phone screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

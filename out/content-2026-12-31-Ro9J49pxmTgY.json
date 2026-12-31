@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you stop scrolling resorts and just book Pullman Phu Quoc Beach Resort. Private beach. Outdoor pool. Spa. Three bars. 4.8 stars across 7,311 reviews, so the crowd has spoken. This is the kind of place you check in and immediately cancel your plans to leave the property. Save this for your Phu Quoc trip.",
+    "video_caption": "Walking into Pullman Phu Quoc Beach Resort and the private beach is RIGHT THERE. Pool on one side, three bars on the other, 4.8 stars backing it all up. This is what 7,311 reviewers were talking about.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: you booked Pullman Phu Quoc Beach Resort and now you're not leaving. 4.8★, 7,311 reviews, private beach, spa, 3 bars. Save this.",
+    "video_caption": "Private beach. Pool. 3 bars. 4.8 stars. Pullman Phu Quoc Beach Resort just ended the debate. Tag your travel buddy.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocBeaches #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "POV: you stop comparing and just book this. Pullman Phu Quoc Beach Resort. Private beach. 4.8★. #PhuQuoc #PhuQuocResort #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "POV: you finally just book it.",
+    "scenes": [
+      "Drone shot: resort meets private beach",
+      "Slow pan across outdoor pool at noon",
+      "Spa entrance, dim lighting, calm music",
+      "Bartender pours drink at beachside bar",
+      "Review counter animates: 7,311 reviews, 4.8★"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

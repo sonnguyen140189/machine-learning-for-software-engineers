@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists scroll past this one. Locals in Duong Dong know better. Seashells Phu Quoc Hotel & Spa sits right on 01 Võ Thị Sáu with a private beach area, full spa, and free breakfast included. 4.4 stars across 3,058 reviews. The pool alone is worth it. Book the beach-facing room. You'll figure out why fast. Save this for your Phu Quoc trip.",
+    "video_caption": "Private beach. Spa. Free breakfast. Seashells Phu Quoc Hotel & Spa is sitting at 4.4 stars for a reason. Watch what you get for the price point here.",
+    "first_comment": "#PhuQuoc #PhuQuocHotels #PhuQuocResort #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Locals in Duong Dong don't hype this hotel. 4.4 stars, private beach, spa, free breakfast. Seashells Phu Quoc Hotel & Spa. Save this.",
+    "video_caption": "Private beach access. Spa included. 3,058 reviews don't lie. Seashells Phu Quoc Hotel & Spa hits different.",
+    "hashtags": "#PhuQuocHotels #PhuQuocResort #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Locals keep this one quiet. Private beach + spa + free breakfast. Seashells Phu Quoc Hotel & Spa. #PhuQuoc #PhuQuocHotels #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this hotel.",
+    "scenes": [
+      "Aerial pan over private beach at sunrise",
+      "Slow push into pool, palm reflections on water",
+      "Breakfast spread shot, full table wide angle",
+      "Spa room door opens, candles lit inside",
+      "Guest walks beachfront at golden hour",
+      "Hotel facade at night, lights on"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

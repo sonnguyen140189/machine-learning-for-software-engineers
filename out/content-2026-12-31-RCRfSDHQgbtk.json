@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes burnout. Cassia Cottage Resort & Spa Phu Quoc sits right on a private beach on Đường Trần Hưng Đạo. Outdoor pools. A beach bar. 4.7 stars across 1,513 reviews. This is where you stop rushing and actually land somewhere. Save this for your Phu Quoc trip.",
+    "video_caption": "Private beach. Cold drink in hand. Zero agenda. Cassia Cottage Resort & Spa Phu Quoc is 4.7 stars for a reason. Watch what a real reset looks like.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "This place fixes burnout. Private beach. Outdoor pools. Beach bar. Cassia Cottage Resort & Spa Phu Quoc, 4.7★ from 1,513 guests. Save this.",
+    "video_caption": "Drop your bags. Walk straight to the private beach. Cassia Cottage Resort & Spa Phu Quoc hits different. 4.7★ proven.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocBeaches #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #BeachResort"
+  },
+  "tiktok": {
+    "caption": "When did you last actually switch off? Cassia Cottage Resort & Spa Phu Quoc. Private beach. 4.7★. #PhuQuoc #PhuQuocResort #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "This place fixes burnout.",
+    "scenes": [
+      "Aerial glide over private beach at golden hour",
+      "Guest walks barefoot from room to shoreline",
+      "Cold drink poured slow at the beach bar",
+      "Wide shot of outdoor pool, still water, no crowds",
+      "Close-up: 4.7★ 1,513 reviews on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "9,648 reviews. 4.8 stars. Meliá Vinpearl Phu Quoc keeps showing up at the top for a reason. Located in the Cửa Cạn - Gành Dầu area, this is Bãi Dài coastline at its best. Far enough from the crowds. Close enough to everything that matters. If you're planning a Phu Quoc stay, this one belongs on your shortlist. Save this for your Phu Quoc trip.",
+    "video_caption": "Bãi Dài coast, 4.8 stars, nearly 10,000 reviews. Watch what Meliá Vinpearl Phu Quoc actually looks like from arrival to the water. This is the benchmark other Phu Quoc hotels get compared to.",
+    "first_comment": "#PhuQuoc #PhuQuocHotels #VisitVietnam #TravelTips #PhuQuocResort"
+  },
+  "instagram": {
+    "caption": "9,648 reviews. 4.8 stars. Meliá Vinpearl Phu Quoc on Bãi Dài. The numbers don't lie. Save this for your Phu Quoc trip.",
+    "video_caption": "4.8 stars. Nearly 10K reviews. Bãi Dài just raised the bar. Meliá Vinpearl Phu Quoc.",
+    "hashtags": "#PhuQuocHotels #PhuQuocResort #BaiDai #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "9,648 reviews. 4.8 stars. Meliá Vinpearl Phu Quoc on Bãi Dài just built different. #PhuQuoc #PhuQuocHotels #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "9,648 reviews. 4.8 stars.",
+    "scenes": [
+      "Drone pulls back over Bãi Dài shoreline",
+      "Entrance gate, slow push into lobby",
+      "Pool deck with ocean in background",
+      "Room reveal, floor-to-ceiling sea view",
+      "Guest walks to waterline at golden hour"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

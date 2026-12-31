@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists book the glass-bottom boat. Locals spin a basket boat.\n\nBasket Boat Tour & Kayak Tour (Dynasty Phu Quoc) is the activity most resort guests never find. 4.8 stars across 425 reviews. Spin, tip, laugh, repeat. The basket boat is harder than it looks and twice as fun.\n\nKayak the same stretch after. Same spot, completely different vibe.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch this basket boat spin in real time. 4.8 stars. 425 people didn't lie. Book the one the resort doesn't advertise.",
+    "first_comment": "#PhuQuoc #PhuQuocActivities #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Tourists skip this. 4.8 stars say they're wrong. Basket boat + kayak in one session.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Spinning a basket boat is harder than it looks. 425 reviews. Zero regrets.",
+    "hashtags": "#PhuQuocActivities #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "The activity tourists walk past every day. 4.8 stars. Try not to tip over. #PhuQuoc #PhuQuocActivities #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Tourists keep skipping this.",
+    "scenes": [
+      "Basket boat spinning on flat water",
+      "Rider laughing, nearly tipping over",
+      "Hands paddling, boat barely moving straight",
+      "Cut to kayak gliding same stretch",
+      "Close-up: 4.8 stars on phone screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

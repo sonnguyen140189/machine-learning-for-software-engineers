@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "Phu Quoc will wear you out. The heat, the bikes, the planning. Relax Spa on Hẻm Chùa Ông is exactly what your legs are asking for. Massage, waxing, nails, all under one roof. 4.9 stars across 543 reviews means this place earns repeat customers. Book a slot before dinner and thank yourself later. Save this for your Phu Quoc trip.",
+    "video_caption": "Feet up. Fan spinning. Someone else doing the work. Relax Spa sits on Hẻm Chùa Ông in Cửa Lấp and 543 people gave it 4.9 stars. That number tells you everything. Walk in after the beach.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #ThingsToDoPhuQuoc #VisitVietnam #TravelTips #PhuQuocTips #VietnamTravel"
+  },
+  "instagram": {
+    "caption": "Your body will ask for this by day 3. 4.9★, 543 reviews, Hẻm Chùa Ông. Save this for your Phu Quoc trip.",
+    "video_caption": "4.9 stars. 543 reviews. One street in Cửa Lấp. Relax Spa earns every single one.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #SpaDay"
+  },
+  "tiktok": {
+    "caption": "Day 3 in Phu Quoc and your body is done. Relax Spa, Hẻm Chùa Ông. 4.9★ 543 reviews. Go. #PhuQuoc #PhuQuocSpa #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "Your body is done. Fix it here.",
+    "scenes": [
+      "Street sign: Hẻm Chùa Ông, Cửa Lấp",
+      "Push open the spa door",
+      "Hands kneading tired shoulders close-up",
+      "Nail station, clean tools, steady hands",
+      "Review screen: 4.9★, 543 ratings"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

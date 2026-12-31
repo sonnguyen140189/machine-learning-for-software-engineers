@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 387 reviews. On the main strip in Phu Quoc.\n\nMassage DuBai Luxury Phú Quốc sits right on Đường Trần Hưng Đạo, Khu 1, and the numbers don't lie. Nearly 400 people rated it and the average barely moved.\n\nIf you're staying nearby and your legs are done from the beach, this is the stop. Save this for your Phu Quoc trip.",
+    "video_caption": "Walk in off Đường Trần Hưng Đạo. 387 reviews at 4.9 stars. Massage DuBai Luxury Phú Quốc delivers. Watch what you get for a session on the main street in Phu Quoc.",
+    "first_comment": "#PhuQuoc #PhuQuocSpa #MassagePhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 387 reviews. Massage DuBai Luxury Phú Quốc, Đường Trần Hưng Đạo.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "387 people rated it. Almost all 5 stars. Massage DuBai Luxury Phú Quốc. Main road. No excuses.",
+    "hashtags": "#PhuQuocSpa #PhuQuocTips #MassagePhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "4.9 stars, 387 reviews, right on the main strip. Massage DuBai Luxury Phú Quốc hits. #PhuQuoc #PhuQuocSpa #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4.9★ · 387 reviews · Phu Quoc",
+    "scenes": [
+      "Pan across front entrance on Đường Trần Hưng Đạo",
+      "Show review count on screen: 387 at 4.9",
+      "Staff greeting guests at reception",
+      "Close-up of massage room setup",
+      "Guest relaxing mid-session"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

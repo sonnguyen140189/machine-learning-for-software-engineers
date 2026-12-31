@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes burnout. Green Bay Phu Quoc Resort & Spa puts you in a beachfront bungalow, two open-air restaurants steps away, and a spa that actually delivers. 4.8 stars across 1,066 reviews. The kind of quiet that resets you. Save this for your Phu Quoc trip.",
+    "video_caption": "Beachfront bungalow. Open-air dinner. Spa day. Green Bay Phu Quoc Resort & Spa is rated 4.8 stars by 1,066 guests and it shows the second you arrive. This is what switching off actually looks like.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocHotel #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "This place fixes burnout. Beachfront bungalows, open-air dining, a spa. Green Bay Phu Quoc Resort & Spa, 4.8★ from 1,066 guests. Save this.",
+    "video_caption": "4.8 stars. 1,066 guests agree. Green Bay Phu Quoc Resort & Spa is the reset button you actually need.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocVietnam"
+  },
+  "tiktok": {
+    "caption": "Beachfront bungalows + open-air dining + spa. This is burnout's worst enemy. #PhuQuoc #PhuQuocResort #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "This place fixes burnout.",
+    "scenes": [
+      "Aerial pan over beachfront bungalows",
+      "Door opens to villa, ocean fills the frame",
+      "Plates arriving at open-air restaurant",
+      "Hands receiving spa treatment, close-up",
+      "Guest sitting still, water in background"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
