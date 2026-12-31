@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJ4YZT316MpzERCRfSDHQgbtk",
+    "ChIJbWwp_zj1pzERg-_J_57c0UA",
+    "ChIJkcMAuZCNpzERRQmhoqfUVYk",
+    "ChIJ0cqxY2ySpzERo9J49pxmTgY",
+    "ChIJQ6NpnkEeCDER1xPLzXd8bKk",
+    "ChIJR8uGGm2TpzERCyP0dgpgLX0",
+    "ChIJxfXY0YeMpzERVIRnrvcuBKE",
+    "ChIJDz3c2puNpzERnfsc7Mo0TOQ",
+    "ChIJl1AwDfuNpzERAZBzVul_WO8",
+    "ChIJMy-NusSNpzERrIESZrdhmz0",
+    "ChIJwUzGbH-MpzERwZw0BxLOowU",
+    "ChIJEYK7sD6LpzERgAa_oy1mPEg",
     "ChIJI6oge0mLpzERKUoKtQLR-oc",
     "ChIJQ4JcfECSpzER9dUT9AlYDJk",
     "ChIJLZPWxLiWpzERwrkgfIa1P8I",
@@ -187,21 +199,189 @@
     "ChIJYVpQmqSJpzERQ2jruG6WqKE",
     "ChIJcaz-DACLpzER2v45cdTn6oU",
     "ChIJT6Xejc2NpzERdkK-4arbWEI",
-    "ChIJIxst3A-NpzERxKcvb8CHI2Y",
-    "ChIJGXZel_ONpzERtQgInjMPXU4",
-    "ChIJOwIiCSmNpzER1ISpdLmLcEg",
-    "ChIJYR0kkkuNpzERyLTt-5KL60Y",
-    "ChIJt4XvJwCNpzERDsy4DogoAGY",
-    "ChIJj3KLVmuNpzERRcxS6PIioiI",
-    "ChIJh-NscYeMpzER9zBF1Ddrbo0",
-    "ChIJlehMyBUfCDERDSqZ_aeChQA",
-    "ChIJY6klvwiLpzERbXSkUvWfTOs",
-    "ChIJbUZGsQEfCDERXgX4I2SUCsI",
-    "ChIJn_OoioaMpzER6LmKuuTHasY",
-    "ChIJtUtPLACTpzERCt9IhppxL9Y",
-    "ChIJTdwiKNmVpzER1knXm_zr2zA"
+    "ChIJIxst3A-NpzERxKcvb8CHI2Y"
   ],
   "history": [
+    {
+      "date": "2026-12-31",
+      "placeId": "ChIJ4YZT316MpzERCRfSDHQgbtk",
+      "placeName": "Cassia Cottage Resort & Spa Phu Quoc",
+      "results": {
+        "facebookVideo": {
+          "id": "1844224006650146"
+        },
+        "instagramReel": {
+          "id": "18366921757220690"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "placeId": "ChIJbWwp_zj1pzERg-_J_57c0UA",
+      "placeName": "Green Bay Phu Quoc Resort & Spa",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139800571313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18119773400028708"
+        }
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "placeId": "ChIJkcMAuZCNpzERRQmhoqfUVYk",
+      "placeName": "Salinda Resort Phu Quoc Island",
+      "results": {
+        "facebookVideo": {
+          "id": "1938990937541267"
+        },
+        "instagramReel": {
+          "id": "18186901432436891"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "placeId": "ChIJ0cqxY2ySpzERo9J49pxmTgY",
+      "placeName": "Pullman Phu Quoc Beach Resort",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139799227313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18234712300327185"
+        }
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "placeId": "ChIJQ6NpnkEeCDER1xPLzXd8bKk",
+      "placeName": "Meliá Vinpearl Phu Quoc",
+      "results": {
+        "facebookVideo": {
+          "id": "2618678295292766"
+        },
+        "instagramReel": {
+          "id": "17996761689073482"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "placeId": "ChIJR8uGGm2TpzERCyP0dgpgLX0",
+      "placeName": "Sailing Club Signature Resort Phu Quoc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139798207313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18189402322423977"
+        }
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "placeId": "ChIJxfXY0YeMpzERVIRnrvcuBKE",
+      "placeName": "Seashells Phu Quoc Hotel & Spa",
+      "results": {
+        "facebookVideo": {
+          "id": "1474807201305292"
+        },
+        "instagramReel": {
+          "id": "17973647481238511"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "placeId": "ChIJDz3c2puNpzERnfsc7Mo0TOQ",
+      "placeName": "Dusit Princess Moonrise beach resort",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139797163313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18026225873978407"
+        }
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "placeId": "ChIJl1AwDfuNpzERAZBzVul_WO8",
+      "placeName": "Massage DuBai Luxury Phú Quốc",
+      "results": {
+        "facebookVideo": {
+          "id": "1832092227849008"
+        },
+        "instagramReel": {
+          "id": "18119599349126212"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "placeId": "ChIJMy-NusSNpzERrIESZrdhmz0",
+      "placeName": "Relax Spa massage , waxing and nail",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139795729313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17939753340426429"
+        }
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "placeId": "ChIJwUzGbH-MpzERwZw0BxLOowU",
+      "placeName": "Catamaran Sarita Phu Quoc",
+      "results": {
+        "facebookVideo": {
+          "id": "1195143996343927"
+        },
+        "instagramReel": {
+          "id": "18374923315301787"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "placeId": "ChIJEYK7sD6LpzERgAa_oy1mPEg",
+      "placeName": "Basket Boat Tour & Kayak Tour (Dynasty Phu Quoc)",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122139794541313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18295759651295194"
+        }
+      }
+    },
     {
       "date": "2026-12-30",
       "placeId": "ChIJI6oge0mLpzERKUoKtQLR-oc",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "id": "18113603240459634"
-        }
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "placeId": "ChIJGXZel_ONpzERtQgInjMPXU4",
-      "placeName": "Bún quậy THIỆN MỸ",
-      "results": {
-        "facebookVideo": {
-          "id": "2364578004337097"
-        },
-        "instagramReel": {
-          "id": "18141556111657337"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "placeId": "ChIJOwIiCSmNpzER1ISpdLmLcEg",
-      "placeName": "Mì Tê - Artisan Noodles",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137777299313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18086183240372193"
-        }
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "placeId": "ChIJYR0kkkuNpzERyLTt-5KL60Y",
-      "placeName": "Food Garden Phu Quoc",
-      "results": {
-        "facebookVideo": {
-          "id": "4093136334155802"
-        },
-        "instagramReel": {
-          "id": "18081675623769382"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "placeId": "ChIJt4XvJwCNpzERDsy4DogoAGY",
-      "placeName": "Song Gia Food Phu quoc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137776387313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18476810923187919"
-        }
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "placeId": "ChIJj3KLVmuNpzERRcxS6PIioiI",
-      "placeName": "RASOI INDIAN PURE VEGETARIAN RESTAURANT",
-      "results": {
-        "facebookVideo": {
-          "id": "2721915568278231"
-        },
-        "instagramReel": {
-          "id": "18204617674388998"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "placeId": "ChIJh-NscYeMpzER9zBF1Ddrbo0",
-      "placeName": "Khánh Ly Vegetarian Restaurant",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137642707313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17991198876095433"
-        }
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "placeId": "ChIJlehMyBUfCDERDSqZ_aeChQA",
-      "placeName": "Lam Vegan - Tiệm Chay Lam",
-      "results": {
-        "facebookVideo": {
-          "id": "1207812615093177"
-        },
-        "instagramReel": {
-          "id": "18087943172715147"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "placeId": "ChIJY6klvwiLpzERbXSkUvWfTOs",
-      "placeName": "Bếp Chay Nhà An | VEGETARIAN BISTRO",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137641741313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18013040252785762"
-        }
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "placeId": "ChIJbUZGsQEfCDERXgX4I2SUCsI",
-      "placeName": "Grand World Phu Quoc",
-      "results": {
-        "facebookVideo": {
-          "id": "1689286722633132"
-        },
-        "instagramReel": {
-          "id": "17961613179339712"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "placeId": "ChIJn_OoioaMpzER6LmKuuTHasY",
-      "placeName": "Dinh Cậu",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137640577313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18121822877010709"
-        }
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "placeId": "ChIJtUtPLACTpzERCt9IhppxL9Y",
-      "placeName": "Kaira Cake Home",
-      "results": {
-        "facebookVideo": {
-          "id": "1167567959189471"
-        },
-        "instagramReel": {
-          "id": "18132849856879975"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "placeId": "ChIJTdwiKNmVpzER1knXm_zr2zA",
-      "placeName": "Cafe Juliet & Pastries",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137639275313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17983968456130740"
         }
       }
     }
