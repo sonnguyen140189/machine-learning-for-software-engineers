@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "824 reviews. 4.7 stars. The Spice House Restaurant at Cassia Cottage Phu Quoc keeps delivering.\n\nAsian fusion done right on Đường Trần Hưng Đạo. The kind of place that earns repeat visits, not just first impressions. Boutique setting, serious kitchen.\n\nBudget $40-80 per person and go hungry.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch what 824 reviewers kept coming back for. The Spice House at Cassia Cottage, plating Asian fusion on Đường Trần Hưng Đạo. Every dish lands differently. $40-80 per person. Worth every cent.",
+    "first_comment": "#PhuQuoc #PhuQuocRestaurants #PhuQuocFood #VisitVietnam #TravelTips #VietnamFood #CassiaCottage"
+  },
+  "instagram": {
+    "caption": "4.7 stars. 824 reviews. The Spice House at Cassia Cottage does not miss.\n\nAsian fusion, boutique vibes, $40-80pp. Tag your travel buddy.",
+    "video_caption": "824 people rated this 4.7 stars. The Spice House at Cassia Cottage, Phu Quoc. See why.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #AsianFusion"
+  },
+  "tiktok": {
+    "caption": "4.7 stars & 824 reviews at The Spice House, Cassia Cottage Phu Quoc. Asian fusion worth the splurge. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "824 reviews. 4.7 stars.",
+    "scenes": [
+      "Exterior shot: Cassia Cottage entrance",
+      "Slow pan across plated fusion dishes",
+      "Close-up: sauce poured over main course",
+      "Wide shot: boutique dining room, soft light",
+      "Final frame: fork lifted, first bite taken"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

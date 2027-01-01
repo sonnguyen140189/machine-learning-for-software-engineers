@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "31,287 reviews. 4.9 stars. Wyndham Grand Phu Quoc keeps winning for a reason.\n\nBãi Dài beach on your doorstep. 1,399 rooms and suites. A water park. Multiple restaurants and bars. This is the kind of resort where you plan to explore the island and then just... don't leave.\n\nBook it, block the dates, thank yourself later. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch the wave pool, the beach bar, the sunset from Bãi Dài, all at one resort. Wyndham Grand Phu Quoc is 4.9 stars across 31,287 reviews. The footage explains why. Share with someone planning Vietnam.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #WyndhamGrandPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "31,287 reviews. 4.9 stars. Wyndham Grand Phu Quoc just keeps delivering.\n\nBãi Dài beach, water park, 1,399 rooms. Save this.",
+    "video_caption": "Beach. Water park. 4.9 stars from 31K guests. Wyndham Grand Phu Quoc on Bãi Dài, the numbers speak.",
+    "hashtags": "#PhuQuocResort #PhuQuocHotel #BaiDai #WyndhamGrandPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+  },
+  "tiktok": {
+    "caption": "4.9 stars. 31,287 reviews. Wyndham Grand Phu Quoc on Bãi Dài just built different. #PhuQuoc #PhuQuocResort #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "31,287 reviews. 4.9 stars.",
+    "scenes": [
+      "Aerial pan over Bãi Dài beachfront",
+      "Zoom into resort pool at golden hour",
+      "Water park slides, families mid-action",
+      "Polished suite interior, ocean view",
+      "Close-up: review count on screen"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

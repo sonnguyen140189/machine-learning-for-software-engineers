@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "8,824 reviews. 4.7 stars. And tourists keep walking past MEO Kitchen.\n\nThis local Vietnamese spot on Đường Trần Hưng Đạo is the kind of place that earns repeat visits. Real pho, fresh seafood, dishes that actually taste like Phu Quoc, not a resort menu. Around $15-30 a head. No white-tablecloth markup.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the bowls coming out of MEO Kitchen. 8,824 people rated this 4.7 stars and most tourists never find it. Vietnamese food the way locals eat it, at $15-30 a person. Worth every dong.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "8,824 reviews. 4.7 stars. Tourists keep walking past MEO Kitchen.\n\nReal Vietnamese food. $15-30/person. Save this.",
+    "video_caption": "POV: you finally sit down at MEO Kitchen. 4.7 stars from 8,824 people. Under $30. This is Phu Quoc eating done right.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #VisitVietnam #FoodInVietnam"
+  },
+  "tiktok": {
+    "caption": "8,824 reviews. 4.7 stars. Tourists walk past this daily. Don't. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "8,824 reviews. Still empty.",
+    "scenes": [
+      "Pan across busy open-air dining room",
+      "Close-up: steaming bowl hits the table",
+      "Hands pull apart fresh seafood dish",
+      "Wide shot: Đường Trần Hưng Đạo street outside",
+      "Price tag graphic: $15-30 per person"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

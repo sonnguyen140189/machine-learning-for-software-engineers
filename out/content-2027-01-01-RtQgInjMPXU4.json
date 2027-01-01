@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you finally found the good Bún Quậy in Phu Quoc.\n\nBún quậy THIỆN MỸ on Đường Trần Hưng Đạo is the real answer. 4.7 stars, 454 reviews, and a line that tells you everything.\n\nThe broth hits different. Chewy noodles, fresh seafood toppings, and a bowl that costs you $15-30 per person max.\n\nSkip the tourist strip. Come here. Save this for your Phu Quoc trip.",
+    "video_caption": "Slurping Bún Quậy at THIỆN MỸ while the locals eat around you. 4.7 stars and 454 reviews don't lie. This bowl on Đường Trần Hưng Đạo is the move.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #BunQuay #VisitVietnam #TravelTips #PhuQuocRestaurants #VietnamFood"
+  },
+  "instagram": {
+    "caption": "POV: you walked past 3 pho spots and found Bún quậy THIỆN MỸ instead. Big win.\n\n4.7★, 454 reviews. Tag your travel buddy.",
+    "video_caption": "Bowl of Bún Quậy at THIỆN MỸ. Locals packed in. You made the right call.",
+    "hashtags": "#PhuQuocFood #PhuQuocTips #BunQuay #VietnamTravel #TravelTips #TravelReels #PhuQuocRestaurants #VisitVietnam #VietnamFood"
+  },
+  "tiktok": {
+    "caption": "POV: found Bún quậy THIỆN MỸ before the tourists did. 4.7★, 454 reviews. Go. #PhuQuoc #PhuQuocFood #VietnamEats #BunQuay #TravelTips"
+  },
+  "video_script": {
+    "hook": "POV: you found the good Bún Quậy.",
+    "scenes": [
+      "Exterior shot: busy shopfront on Đường Trần Hưng Đạo",
+      "Hands stirring chewy noodles in steaming broth",
+      "Close-up: seafood toppings dropped into bowl",
+      "Pan across packed tables of local diners",
+      "Final shot: first spoonful lifted to camera"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

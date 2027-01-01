@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "SHOCK_PRICE",
+  "facebook": {
+    "caption": "Under $15 for artisan noodles in Phu Quoc? Mì Tê delivers. 4.7 stars across 1,010 reviews and the bowl still hits harder than spots charging double. Find it at 126 Đường Trần Hưng Đạo, right in the thick of Khu phố 7. Skip the tourist traps on the main strip. This is where the real Phu Quoc noodle game lives. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch this bowl land on the table at Mì Tê. 4.7 stars. Over 1,000 people rated it. Under $15 a head. 126 Đường Trần Hưng Đạo, Phu Quoc. Go.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "Under $15 for artisan noodles. 4.7★, 1,010 reviews. Mì Tê is not a coincidence. Save this for your Phu Quoc trip.",
+    "video_caption": "1,010 people rated this bowl 4.7 stars. Under $15. Mì Tê, Phu Quoc. Your move.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodReels"
+  },
+  "tiktok": {
+    "caption": "Under $15 artisan noodles with 4.7 stars in Phu Quoc?? Mì Tê is the real deal. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "Under $15 noodles. 4.7 stars.",
+    "scenes": [
+      "Exterior shot: 126 Đường Trần Hưng Đạo signage",
+      "Close-up: noodle bowl placed on counter",
+      "Steam rising from broth, slow zoom",
+      "Quick cut: Google review count hits 1,010",
+      "Hand lifts chopsticks, first pull of noodles"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

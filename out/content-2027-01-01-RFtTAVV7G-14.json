@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 2,834 reviews. Right on the beach at Ông Lang.\n\nCamia Restaurant keeps showing up on every 'where to actually eat' list in Phu Quoc, and the review count tells you why. Beachfront tables. Fresh seafood. The kind of spot that earns repeat visits, not just one check-in.\n\nÔng Lang is quieter than the main strip. That's the point.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Beachfront table at Camia Restaurant, Ông Lang. Sand basically touching your feet. 2,834 people rated this 4.8 stars. Watch to see what they're eating.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.8★ from 2,834 reviews. Beachfront. Ông Lang.\n\nCamia Restaurant is the answer every time someone asks where to actually eat in Phu Quoc. Tag your travel buddy.",
+    "video_caption": "Sand at your feet. 4.8 stars on the board. Camia Restaurant, Ông Lang, delivering every time.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #OngLang #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "2,834 reviews. 4.8 stars. Beachfront in Ông Lang. Camia Restaurant hits different. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "4.8★ from 2,834 reviews.",
+    "scenes": [
+      "Aerial pan: beach and Ông Lang shoreline",
+      "Walk-up shot of Camia Restaurant sign",
+      "Beachfront tables, waves behind them",
+      "Close-up: seafood dishes arriving at table",
+      "Wide shot: guests eating, feet near sand"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,523 @@
+{
+  "stamp": "2027-01-01",
+  "items": [
+    {
+      "placeId": "ChIJGeOzddMfCDERWqFBHDihXo0",
+      "placeName": "Wyndham Grand Phu Quoc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2027-01-01-RWqFBHDihXo0-0.jpg",
+        "out/media/2027-01-01-RWqFBHDihXo0-1.jpg",
+        "out/media/2027-01-01-RWqFBHDihXo0-2.jpg",
+        "out/media/2027-01-01-RWqFBHDihXo0-3.jpg",
+        "out/media/2027-01-01-RWqFBHDihXo0-4.jpg",
+        "out/media/2027-01-01-RWqFBHDihXo0-5.jpg",
+        "out/media/2027-01-01-RWqFBHDihXo0-6.jpg",
+        "out/media/2027-01-01-RWqFBHDihXo0-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "31,287 reviews. 4.9 stars. Wyndham Grand Phu Quoc keeps winning for a reason.\n\nBãi Dài beach on your doorstep. 1,399 rooms and suites. A water park. Multiple restaurants and bars. This is the kind of resort where you plan to explore the island and then just... don't leave.\n\nBook it, block the dates, thank yourself later. Save this for your Phu Quoc trip.",
+          "video_caption": "Watch the wave pool, the beach bar, the sunset from Bãi Dài, all at one resort. Wyndham Grand Phu Quoc is 4.9 stars across 31,287 reviews. The footage explains why. Share with someone planning Vietnam.",
+          "first_comment": "#PhuQuoc #PhuQuocResort #WyndhamGrandPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "31,287 reviews. 4.9 stars. Wyndham Grand Phu Quoc just keeps delivering.\n\nBãi Dài beach, water park, 1,399 rooms. Save this.",
+          "video_caption": "Beach. Water park. 4.9 stars from 31K guests. Wyndham Grand Phu Quoc on Bãi Dài, the numbers speak.",
+          "hashtags": "#PhuQuocResort #PhuQuocHotel #BaiDai #WyndhamGrandPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuocTips"
+        },
+        "tiktok": {
+          "caption": "4.9 stars. 31,287 reviews. Wyndham Grand Phu Quoc on Bãi Dài just built different. #PhuQuoc #PhuQuocResort #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "31,287 reviews. 4.9 stars.",
+          "scenes": [
+            "Aerial pan over Bãi Dài beachfront",
+            "Zoom into resort pool at golden hour",
+            "Water park slides, families mid-action",
+            "Polished suite interior, ocean view",
+            "Close-up: review count on screen"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJZ9BuoEyTpzER5N-L5_uJ9lE",
+      "placeName": "SONAGA BEACH RESORT & VILLA",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2027-01-01-R5N-L5_uJ9lE-0.jpg",
+        "out/media/2027-01-01-R5N-L5_uJ9lE-1.jpg",
+        "out/media/2027-01-01-R5N-L5_uJ9lE-2.jpg",
+        "out/media/2027-01-01-R5N-L5_uJ9lE-3.jpg",
+        "out/media/2027-01-01-R5N-L5_uJ9lE-4.jpg",
+        "out/media/2027-01-01-R5N-L5_uJ9lE-5.jpg",
+        "out/media/2027-01-01-R5N-L5_uJ9lE-6.jpg",
+        "out/media/2027-01-01-R5N-L5_uJ9lE-7.jpg"
+      ],
+      "videoPath": "out/media/2027-01-01-R5N-L5_uJ9lE.mp4",
+      "content": {
+        "hookArchetype": "EMOTIONAL_HIT",
+        "facebook": {
+          "caption": "This place fixes burnout.\n\nSONAGA BEACH RESORT & VILLA sits right on Đường Bào, away from the crowds. 4.2 stars across 1,652 reviews. That's not luck, that's consistency.\n\nBeach access. Villas. The kind of quiet Phu Quoc that actually recharges you.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Pool to beach in 30 seconds flat. SONAGA BEACH RESORT & VILLA delivers the slowdown you actually came to Phu Quoc for. 4.2★ from 1,652 guests. This is what rest looks like. Tag your travel buddy.",
+          "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocVilla #VisitVietnam #TravelTips #VietnamTravel #PhuQuocTips"
+        },
+        "instagram": {
+          "caption": "This place fixes burnout. SONAGA BEACH RESORT & VILLA, 4.2★ across 1,652 reviews. Consistent. Quiet. Worth it.\n\nSave this.",
+          "video_caption": "Beach. Villa. Zero noise. SONAGA BEACH RESORT & VILLA is the reset Phu Quoc was built for.",
+          "hashtags": "#PhuQuocResort #PhuQuocVilla #PhuQuocBeaches #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #BeachResort"
+        },
+        "tiktok": {
+          "caption": "The Phu Quoc reset you actually need. SONAGA BEACH RESORT & VILLA. 4.2★ 1,652 reviews. #PhuQuoc #PhuQuocResort #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "This place fixes burnout.",
+          "scenes": [
+            "Aerial pan over beachfront villas",
+            "Feet up, pool edge, ocean behind",
+            "Empty beach at early morning light",
+            "Slow zoom into resort entrance sign",
+            "Guest relaxing in open-air villa"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJGXZel_ONpzERtQgInjMPXU4",
+      "placeName": "Bún quậy THIỆN MỸ",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2027-01-01-RtQgInjMPXU4-0.jpg",
+        "out/media/2027-01-01-RtQgInjMPXU4-1.jpg",
+        "out/media/2027-01-01-RtQgInjMPXU4-2.jpg",
+        "out/media/2027-01-01-RtQgInjMPXU4-3.jpg",
+        "out/media/2027-01-01-RtQgInjMPXU4-4.jpg",
+        "out/media/2027-01-01-RtQgInjMPXU4-5.jpg",
+        "out/media/2027-01-01-RtQgInjMPXU4-6.jpg",
+        "out/media/2027-01-01-RtQgInjMPXU4-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you finally found the good Bún Quậy in Phu Quoc.\n\nBún quậy THIỆN MỸ on Đường Trần Hưng Đạo is the real answer. 4.7 stars, 454 reviews, and a line that tells you everything.\n\nThe broth hits different. Chewy noodles, fresh seafood toppings, and a bowl that costs you $15-30 per person max.\n\nSkip the tourist strip. Come here. Save this for your Phu Quoc trip.",
+          "video_caption": "Slurping Bún Quậy at THIỆN MỸ while the locals eat around you. 4.7 stars and 454 reviews don't lie. This bowl on Đường Trần Hưng Đạo is the move.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #BunQuay #VisitVietnam #TravelTips #PhuQuocRestaurants #VietnamFood"
+        },
+        "instagram": {
+          "caption": "POV: you walked past 3 pho spots and found Bún quậy THIỆN MỸ instead. Big win.\n\n4.7★, 454 reviews. Tag your travel buddy.",
+          "video_caption": "Bowl of Bún Quậy at THIỆN MỸ. Locals packed in. You made the right call.",
+          "hashtags": "#PhuQuocFood #PhuQuocTips #BunQuay #VietnamTravel #TravelTips #TravelReels #PhuQuocRestaurants #VisitVietnam #VietnamFood"
+        },
+        "tiktok": {
+          "caption": "POV: found Bún quậy THIỆN MỸ before the tourists did. 4.7★, 454 reviews. Go. #PhuQuoc #PhuQuocFood #VietnamEats #BunQuay #TravelTips"
+        },
+        "video_script": {
+          "hook": "POV: you found the good Bún Quậy.",
+          "scenes": [
+            "Exterior shot: busy shopfront on Đường Trần Hưng Đạo",
+            "Hands stirring chewy noodles in steaming broth",
+            "Close-up: seafood toppings dropped into bowl",
+            "Pan across packed tables of local diners",
+            "Final shot: first spoonful lifted to camera"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJOwIiCSmNpzER1ISpdLmLcEg",
+      "placeName": "Mì Tê - Artisan Noodles",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2027-01-01-R1ISpdLmLcEg-0.jpg",
+        "out/media/2027-01-01-R1ISpdLmLcEg-1.jpg",
+        "out/media/2027-01-01-R1ISpdLmLcEg-2.jpg",
+        "out/media/2027-01-01-R1ISpdLmLcEg-3.jpg",
+        "out/media/2027-01-01-R1ISpdLmLcEg-4.jpg",
+        "out/media/2027-01-01-R1ISpdLmLcEg-5.jpg",
+        "out/media/2027-01-01-R1ISpdLmLcEg-6.jpg",
+        "out/media/2027-01-01-R1ISpdLmLcEg-7.jpg"
+      ],
+      "videoPath": "out/media/2027-01-01-R1ISpdLmLcEg.mp4",
+      "content": {
+        "hookArchetype": "SHOCK_PRICE",
+        "facebook": {
+          "caption": "Under $15 for artisan noodles in Phu Quoc? Mì Tê delivers. 4.7 stars across 1,010 reviews and the bowl still hits harder than spots charging double. Find it at 126 Đường Trần Hưng Đạo, right in the thick of Khu phố 7. Skip the tourist traps on the main strip. This is where the real Phu Quoc noodle game lives. Save this for your Phu Quoc trip.",
+          "video_caption": "Watch this bowl land on the table at Mì Tê. 4.7 stars. Over 1,000 people rated it. Under $15 a head. 126 Đường Trần Hưng Đạo, Phu Quoc. Go.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "Under $15 for artisan noodles. 4.7★, 1,010 reviews. Mì Tê is not a coincidence. Save this for your Phu Quoc trip.",
+          "video_caption": "1,010 people rated this bowl 4.7 stars. Under $15. Mì Tê, Phu Quoc. Your move.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodReels"
+        },
+        "tiktok": {
+          "caption": "Under $15 artisan noodles with 4.7 stars in Phu Quoc?? Mì Tê is the real deal. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "Under $15 noodles. 4.7 stars.",
+          "scenes": [
+            "Exterior shot: 126 Đường Trần Hưng Đạo signage",
+            "Close-up: noodle bowl placed on counter",
+            "Steam rising from broth, slow zoom",
+            "Quick cut: Google review count hits 1,010",
+            "Hand lifts chopsticks, first pull of noodles"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJYR0kkkuNpzERyLTt-5KL60Y",
+      "placeName": "Food Garden Phu Quoc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2027-01-01-RyLTt-5KL60Y-0.jpg",
+        "out/media/2027-01-01-RyLTt-5KL60Y-1.jpg",
+        "out/media/2027-01-01-RyLTt-5KL60Y-2.jpg",
+        "out/media/2027-01-01-RyLTt-5KL60Y-3.jpg",
+        "out/media/2027-01-01-RyLTt-5KL60Y-4.jpg",
+        "out/media/2027-01-01-RyLTt-5KL60Y-5.jpg",
+        "out/media/2027-01-01-RyLTt-5KL60Y-6.jpg",
+        "out/media/2027-01-01-RyLTt-5KL60Y-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.9 stars. 151 reviews. Food Garden Phu Quoc is not playing around.\n\nFull meal for two, drinks included, still under $30. On Đường Trần Hưng Đạo, away from the overpriced resort strip.\n\nThis is the spot locals keep rating and tourists keep missing. Fix that.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Watch the plates land at Food Garden Phu Quoc. Fresh, fast, $15-30 a head. 4.9 stars from 151 people who came back and told everyone. Đường Trần Hưng Đạo. Go.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips #VietnamFood #PhuQuocTips"
+        },
+        "instagram": {
+          "caption": "4.9 stars. 151 reviews. Under $30 for two. Food Garden Phu Quoc wins.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Plates hitting the table at Food Garden Phu Quoc. 4.9 stars. $15-30 a head. Book it.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodTok"
+        },
+        "tiktok": {
+          "caption": "4.9 stars, 151 reviews, under $30 for two. Food Garden Phu Quoc is the real deal. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "4.9 stars. 151 reviews.",
+          "scenes": [
+            "Exterior shot, Đường Trần Hưng Đạo sign visible",
+            "Dishes arriving fast on a packed table",
+            "Close-up, steam rising from fresh food",
+            "Price check on screen: $15-30 per person",
+            "Review count animates: 151 reviews, 4.9 stars"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJt4XvJwCNpzERDsy4DogoAGY",
+      "placeName": "Song Gia Food Phu quoc",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2027-01-01-RDsy4DogoAGY-0.jpg",
+        "out/media/2027-01-01-RDsy4DogoAGY-1.jpg",
+        "out/media/2027-01-01-RDsy4DogoAGY-2.jpg",
+        "out/media/2027-01-01-RDsy4DogoAGY-3.jpg",
+        "out/media/2027-01-01-RDsy4DogoAGY-4.jpg",
+        "out/media/2027-01-01-RDsy4DogoAGY-5.jpg",
+        "out/media/2027-01-01-RDsy4DogoAGY-6.jpg",
+        "out/media/2027-01-01-RDsy4DogoAGY-7.jpg"
+      ],
+      "videoPath": "out/media/2027-01-01-RDsy4DogoAGY.mp4",
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you wandered down Đường Nguyễn Du and smelled smoke before you saw the sign.\n\nSong Gia Food Phu Quoc. BBQ, $15-30 a head, 4.8 stars. Small spot, serious grill.\n\nMeat hits the charcoal right in front of you. Cold drinks. No fuss.\n\nThis is where a local dinner actually looks like. Save this for your Phu Quoc trip.",
+          "video_caption": "Flames up, meat on the grill, cold beer already poured. Song Gia Food Phu Quoc is doing BBQ right for $15-30 a head. 4.8 stars. Go find it on Đường Nguyễn Du.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "POV: you followed the smoke and found Song Gia Food Phu Quoc.\n\n4.8★ BBQ. $15-30 a head. Tag your travel buddy.",
+          "video_caption": "Charcoal smoke, sizzling grill, 4.8 stars. Song Gia Food Phu Quoc hits different at night.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #BBQNight"
+        },
+        "tiktok": {
+          "caption": "Followed the smoke down Đường Nguyễn Du. Found this BBQ spot. 4.8★ for a reason. #PhuQuoc #PhuQuocFood #BBQ #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "POV: best BBQ in Phu Quoc",
+          "scenes": [
+            "Street sign: Đường Nguyễn Du, night",
+            "Smoke rising from charcoal grill",
+            "Meat sizzling close-up, tongs flipping",
+            "Cold drinks poured at the table",
+            "Full spread laid out, $15-30 bill shown"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJF33R8xCLpzERFtTAVV7G-14",
+      "placeName": "Camia Restaurant",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2027-01-01-RFtTAVV7G-14-0.jpg",
+        "out/media/2027-01-01-RFtTAVV7G-14-1.jpg",
+        "out/media/2027-01-01-RFtTAVV7G-14-2.jpg",
+        "out/media/2027-01-01-RFtTAVV7G-14-3.jpg",
+        "out/media/2027-01-01-RFtTAVV7G-14-4.jpg",
+        "out/media/2027-01-01-RFtTAVV7G-14-5.jpg",
+        "out/media/2027-01-01-RFtTAVV7G-14-6.jpg",
+        "out/media/2027-01-01-RFtTAVV7G-14-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.8 stars. 2,834 reviews. Right on the beach at Ông Lang.\n\nCamia Restaurant keeps showing up on every 'where to actually eat' list in Phu Quoc, and the review count tells you why. Beachfront tables. Fresh seafood. The kind of spot that earns repeat visits, not just one check-in.\n\nÔng Lang is quieter than the main strip. That's the point.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Beachfront table at Camia Restaurant, Ông Lang. Sand basically touching your feet. 2,834 people rated this 4.8 stars. Watch to see what they're eating.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "4.8★ from 2,834 reviews. Beachfront. Ông Lang.\n\nCamia Restaurant is the answer every time someone asks where to actually eat in Phu Quoc. Tag your travel buddy.",
+          "video_caption": "Sand at your feet. 4.8 stars on the board. Camia Restaurant, Ông Lang, delivering every time.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #OngLang #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "2,834 reviews. 4.8 stars. Beachfront in Ông Lang. Camia Restaurant hits different. #PhuQuoc #PhuQuocFood #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "4.8★ from 2,834 reviews.",
+          "scenes": [
+            "Aerial pan: beach and Ông Lang shoreline",
+            "Walk-up shot of Camia Restaurant sign",
+            "Beachfront tables, waves behind them",
+            "Close-up: seafood dishes arriving at table",
+            "Wide shot: guests eating, feet near sand"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ04EPezKNpzERUCu48VTEXnw",
+      "placeName": "The Waterfront Restaurant",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2027-01-01-RUCu48VTEXnw-0.jpg",
+        "out/media/2027-01-01-RUCu48VTEXnw-1.jpg",
+        "out/media/2027-01-01-RUCu48VTEXnw-2.jpg",
+        "out/media/2027-01-01-RUCu48VTEXnw-3.jpg",
+        "out/media/2027-01-01-RUCu48VTEXnw-4.jpg",
+        "out/media/2027-01-01-RUCu48VTEXnw-5.jpg",
+        "out/media/2027-01-01-RUCu48VTEXnw-6.jpg",
+        "out/media/2027-01-01-RUCu48VTEXnw-7.jpg"
+      ],
+      "videoPath": "out/media/2027-01-01-RUCu48VTEXnw.mp4",
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists walk straight past this one. The Waterfront Restaurant on Đường Trần Hưng Đạo is pulling 4.8 stars from 295 reviews and barely anyone outside Phu Quoc knows it. $15-30 a head for waterfront dining that actually delivers. Not a resort restaurant. Not a tourist trap. Just solid food, real atmosphere, and a bill that won't hurt. Save this for your Phu Quoc trip.",
+          "video_caption": "Plates hitting the table at The Waterfront Restaurant, Đường Trần Hưng Đạo. 4.8 stars. Under $30 a head. Watch why 295 people keep coming back to this spot tourists keep skipping.",
+          "first_comment": "#PhuQuoc #PhuQuocRestaurants #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocFood #VietnamTravel #PhuQuocTips"
+        },
+        "instagram": {
+          "caption": "Locals don't post about The Waterfront Restaurant. 4.8 stars, 295 reviews, $15-30 a head. Tag your travel buddy.",
+          "video_caption": "4.8 stars and tourists keep walking past it. The Waterfront Restaurant hits different when you actually sit down.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodInVietnam"
+        },
+        "tiktok": {
+          "caption": "Tourists keep skipping this 4.8-star restaurant in Phu Quoc. $15-30 a head. Big mistake. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "Locals don't post this place.",
+          "scenes": [
+            "Exterior shot: Đường Trần Hưng Đạo frontage",
+            "Pan across busy tables, local crowd",
+            "Close-up: food arriving, steam rising",
+            "Cut to bill on table, under $30",
+            "Show Google rating: 4.8, 295 reviews"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ_8wuyciNpzERgLyqow3Lg2s",
+      "placeName": "MEO Kitchen",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2027-01-01-RgLyqow3Lg2s-0.jpg",
+        "out/media/2027-01-01-RgLyqow3Lg2s-1.jpg",
+        "out/media/2027-01-01-RgLyqow3Lg2s-2.jpg",
+        "out/media/2027-01-01-RgLyqow3Lg2s-3.jpg",
+        "out/media/2027-01-01-RgLyqow3Lg2s-4.jpg",
+        "out/media/2027-01-01-RgLyqow3Lg2s-5.jpg",
+        "out/media/2027-01-01-RgLyqow3Lg2s-6.jpg",
+        "out/media/2027-01-01-RgLyqow3Lg2s-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "8,824 reviews. 4.7 stars. And tourists keep walking past MEO Kitchen.\n\nThis local Vietnamese spot on Đường Trần Hưng Đạo is the kind of place that earns repeat visits. Real pho, fresh seafood, dishes that actually taste like Phu Quoc, not a resort menu. Around $15-30 a head. No white-tablecloth markup.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Watch the bowls coming out of MEO Kitchen. 8,824 people rated this 4.7 stars and most tourists never find it. Vietnamese food the way locals eat it, at $15-30 a person. Worth every dong.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "8,824 reviews. 4.7 stars. Tourists keep walking past MEO Kitchen.\n\nReal Vietnamese food. $15-30/person. Save this.",
+          "video_caption": "POV: you finally sit down at MEO Kitchen. 4.7 stars from 8,824 people. Under $30. This is Phu Quoc eating done right.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #VisitVietnam #FoodInVietnam"
+        },
+        "tiktok": {
+          "caption": "8,824 reviews. 4.7 stars. Tourists walk past this daily. Don't. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "8,824 reviews. Still empty.",
+          "scenes": [
+            "Pan across busy open-air dining room",
+            "Close-up: steaming bowl hits the table",
+            "Hands pull apart fresh seafood dish",
+            "Wide shot: Đường Trần Hưng Đạo street outside",
+            "Price tag graphic: $15-30 per person"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ4b-mBReLpzERO-pqk4mlARM",
+      "placeName": "Tree House Phu Quoc Restaurant and Coffee",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2027-01-01-RO-pqk4mlARM-0.jpg",
+        "out/media/2027-01-01-RO-pqk4mlARM-1.jpg",
+        "out/media/2027-01-01-RO-pqk4mlARM-2.jpg",
+        "out/media/2027-01-01-RO-pqk4mlARM-3.jpg",
+        "out/media/2027-01-01-RO-pqk4mlARM-4.jpg",
+        "out/media/2027-01-01-RO-pqk4mlARM-5.jpg",
+        "out/media/2027-01-01-RO-pqk4mlARM-6.jpg",
+        "out/media/2027-01-01-RO-pqk4mlARM-7.jpg"
+      ],
+      "videoPath": "out/media/2027-01-01-RO-pqk4mlARM.mp4",
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists keep walking past this one. Tree House Phu Quoc Restaurant and Coffee sits off the main drag in Ông Lang, 4.7 stars across 1,329 reviews, and still gets zero foot traffic from resort crowds. Meals run $15-30 a person. That's it. Ông Lang is already the quieter side of the island, and this place is somehow even further off the radar. Save this for your Phu Quoc trip.",
+          "video_caption": "Canopy overhead, food arriving, zero tour groups in sight. Tree House Phu Quoc Restaurant and Coffee in Ông Lang is what the busy side of the island wishes it could be. 4.7 stars. Still quiet. Go before that changes.",
+          "first_comment": "#PhuQuoc #PhuQuocRestaurants #OngLang #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocTips #VietnamFood"
+        },
+        "instagram": {
+          "caption": "Tourists keep walking past this. Tree House Phu Quoc, Ông Lang. 4.7★, 1,329 reviews, still off the radar. Save this.",
+          "video_caption": "Canopy dining in Ông Lang. 4.7 stars. No resort crowds. Tree House Phu Quoc delivers.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #OngLang #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "The quiet side of Phu Quoc has a 4.7-star restaurant tourists keep skipping. Don't. #PhuQuoc #PhuQuocFood #OngLang #VietnamTravel #PhuQuocTips"
+        },
+        "video_script": {
+          "hook": "Tourists keep walking past this.",
+          "scenes": [
+            "Aerial pull-back: trees above restaurant roof",
+            "Hands lifting dish onto wooden table",
+            "Empty chairs, no tour groups visible",
+            "Close-up: food plated, steam rising",
+            "Phone shows 4.7 stars, 1,329 reviews",
+            "Wide shot: Ông Lang jungle setting"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJjR83W0yNpzERUdxmKf-6ozw",
+      "placeName": "NONÊ Kitchen & Bar Phu Quoc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2027-01-01-RUdxmKf-6ozw-0.jpg",
+        "out/media/2027-01-01-RUdxmKf-6ozw-1.jpg",
+        "out/media/2027-01-01-RUdxmKf-6ozw-2.jpg",
+        "out/media/2027-01-01-RUdxmKf-6ozw-3.jpg",
+        "out/media/2027-01-01-RUdxmKf-6ozw-4.jpg",
+        "out/media/2027-01-01-RUdxmKf-6ozw-5.jpg",
+        "out/media/2027-01-01-RUdxmKf-6ozw-6.jpg",
+        "out/media/2027-01-01-RUdxmKf-6ozw-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you stop walking Đường Trần Hưng Đạo and actually go inside NONÊ Kitchen & Bar Phu Quoc.\n\n4.8 stars. 154 reviews. A $$$ kitchen that earns every dollar.\n\nThe menu moves. The plating is serious. The vibe sits somewhere between a proper restaurant and a bar worth staying at.\n\nNot the cheapest meal on the strip. Worth budgeting for once.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "154 reviews deep and NONÊ Kitchen & Bar Phu Quoc still hits a 4.8. Watch the plates land. Then tell me you're eating somewhere cheaper tonight.",
+          "first_comment": "#PhuQuoc #PhuQuocRestaurants #PhuQuocFood #VisitVietnam #TravelTips #PhuQuocTips #VietnamEats"
+        },
+        "instagram": {
+          "caption": "Walked past. Walked back. Walked in. NONÊ Kitchen & Bar Phu Quoc. 4.8★, 154 reviews, worth every $$.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "4.8 stars on Đường Trần Hưng Đạo. The plates at NONÊ Kitchen & Bar Phu Quoc do the talking.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocEats #VisitVietnam"
+        },
+        "tiktok": {
+          "caption": "Walked past 3 times. Finally went in. NONÊ Kitchen & Bar Phu Quoc. 4.8 stars. No regrets. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "POV: you finally go inside.",
+          "scenes": [
+            "Exterior shot, Đường Trần Hưng Đạo at dusk",
+            "Push through door, interior fills frame",
+            "Close-up: plated dish lands on table",
+            "Cut to bar counter, drinks being built",
+            "Phone shows 4.8★, 154 reviews on screen",
+            "Final wide: full table, people eating"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJA4C4QwaNpzERJ7MA3oUHL5E",
+      "placeName": "The Spice House Restaurant at Cassia Cottage Phu Quoc",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2027-01-01-RJ7MA3oUHL5E-0.jpg",
+        "out/media/2027-01-01-RJ7MA3oUHL5E-1.jpg",
+        "out/media/2027-01-01-RJ7MA3oUHL5E-2.jpg",
+        "out/media/2027-01-01-RJ7MA3oUHL5E-3.jpg",
+        "out/media/2027-01-01-RJ7MA3oUHL5E-4.jpg",
+        "out/media/2027-01-01-RJ7MA3oUHL5E-5.jpg",
+        "out/media/2027-01-01-RJ7MA3oUHL5E-6.jpg",
+        "out/media/2027-01-01-RJ7MA3oUHL5E-7.jpg"
+      ],
+      "videoPath": "out/media/2027-01-01-RJ7MA3oUHL5E.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "824 reviews. 4.7 stars. The Spice House Restaurant at Cassia Cottage Phu Quoc keeps delivering.\n\nAsian fusion done right on Đường Trần Hưng Đạo. The kind of place that earns repeat visits, not just first impressions. Boutique setting, serious kitchen.\n\nBudget $40-80 per person and go hungry.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Watch what 824 reviewers kept coming back for. The Spice House at Cassia Cottage, plating Asian fusion on Đường Trần Hưng Đạo. Every dish lands differently. $40-80 per person. Worth every cent.",
+          "first_comment": "#PhuQuoc #PhuQuocRestaurants #PhuQuocFood #VisitVietnam #TravelTips #VietnamFood #CassiaCottage"
+        },
+        "instagram": {
+          "caption": "4.7 stars. 824 reviews. The Spice House at Cassia Cottage does not miss.\n\nAsian fusion, boutique vibes, $40-80pp. Tag your travel buddy.",
+          "video_caption": "824 people rated this 4.7 stars. The Spice House at Cassia Cottage, Phu Quoc. See why.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #AsianFusion"
+        },
+        "tiktok": {
+          "caption": "4.7 stars & 824 reviews at The Spice House, Cassia Cottage Phu Quoc. Asian fusion worth the splurge. #PhuQuoc #PhuQuocFood #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "824 reviews. 4.7 stars.",
+          "scenes": [
+            "Exterior shot: Cassia Cottage entrance",
+            "Slow pan across plated fusion dishes",
+            "Close-up: sauce poured over main course",
+            "Wide shot: boutique dining room, soft light",
+            "Final frame: fork lifted, first bite taken"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    }
+  ]
+}

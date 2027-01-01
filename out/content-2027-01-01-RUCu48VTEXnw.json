@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists walk straight past this one. The Waterfront Restaurant on Đường Trần Hưng Đạo is pulling 4.8 stars from 295 reviews and barely anyone outside Phu Quoc knows it. $15-30 a head for waterfront dining that actually delivers. Not a resort restaurant. Not a tourist trap. Just solid food, real atmosphere, and a bill that won't hurt. Save this for your Phu Quoc trip.",
+    "video_caption": "Plates hitting the table at The Waterfront Restaurant, Đường Trần Hưng Đạo. 4.8 stars. Under $30 a head. Watch why 295 people keep coming back to this spot tourists keep skipping.",
+    "first_comment": "#PhuQuoc #PhuQuocRestaurants #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocFood #VietnamTravel #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "Locals don't post about The Waterfront Restaurant. 4.8 stars, 295 reviews, $15-30 a head. Tag your travel buddy.",
+    "video_caption": "4.8 stars and tourists keep walking past it. The Waterfront Restaurant hits different when you actually sit down.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodInVietnam"
+  },
+  "tiktok": {
+    "caption": "Tourists keep skipping this 4.8-star restaurant in Phu Quoc. $15-30 a head. Big mistake. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "Locals don't post this place.",
+    "scenes": [
+      "Exterior shot: Đường Trần Hưng Đạo frontage",
+      "Pan across busy tables, local crowd",
+      "Close-up: food arriving, steam rising",
+      "Cut to bill on table, under $30",
+      "Show Google rating: 4.8, 295 reviews"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

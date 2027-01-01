@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists keep walking past this one. Tree House Phu Quoc Restaurant and Coffee sits off the main drag in Ông Lang, 4.7 stars across 1,329 reviews, and still gets zero foot traffic from resort crowds. Meals run $15-30 a person. That's it. Ông Lang is already the quieter side of the island, and this place is somehow even further off the radar. Save this for your Phu Quoc trip.",
+    "video_caption": "Canopy overhead, food arriving, zero tour groups in sight. Tree House Phu Quoc Restaurant and Coffee in Ông Lang is what the busy side of the island wishes it could be. 4.7 stars. Still quiet. Go before that changes.",
+    "first_comment": "#PhuQuoc #PhuQuocRestaurants #OngLang #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocTips #VietnamFood"
+  },
+  "instagram": {
+    "caption": "Tourists keep walking past this. Tree House Phu Quoc, Ông Lang. 4.7★, 1,329 reviews, still off the radar. Save this.",
+    "video_caption": "Canopy dining in Ông Lang. 4.7 stars. No resort crowds. Tree House Phu Quoc delivers.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #OngLang #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "The quiet side of Phu Quoc has a 4.7-star restaurant tourists keep skipping. Don't. #PhuQuoc #PhuQuocFood #OngLang #VietnamTravel #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "Tourists keep walking past this.",
+    "scenes": [
+      "Aerial pull-back: trees above restaurant roof",
+      "Hands lifting dish onto wooden table",
+      "Empty chairs, no tour groups visible",
+      "Close-up: food plated, steam rising",
+      "Phone shows 4.7 stars, 1,329 reviews",
+      "Wide shot: Ông Lang jungle setting"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

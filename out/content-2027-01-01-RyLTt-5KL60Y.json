@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 151 reviews. Food Garden Phu Quoc is not playing around.\n\nFull meal for two, drinks included, still under $30. On Đường Trần Hưng Đạo, away from the overpriced resort strip.\n\nThis is the spot locals keep rating and tourists keep missing. Fix that.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Watch the plates land at Food Garden Phu Quoc. Fresh, fast, $15-30 a head. 4.9 stars from 151 people who came back and told everyone. Đường Trần Hưng Đạo. Go.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips #VietnamFood #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 151 reviews. Under $30 for two. Food Garden Phu Quoc wins.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Plates hitting the table at Food Garden Phu Quoc. 4.9 stars. $15-30 a head. Book it.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodTok"
+  },
+  "tiktok": {
+    "caption": "4.9 stars, 151 reviews, under $30 for two. Food Garden Phu Quoc is the real deal. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.9 stars. 151 reviews.",
+    "scenes": [
+      "Exterior shot, Đường Trần Hưng Đạo sign visible",
+      "Dishes arriving fast on a packed table",
+      "Close-up, steam rising from fresh food",
+      "Price check on screen: $15-30 per person",
+      "Review count animates: 151 reviews, 4.9 stars"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

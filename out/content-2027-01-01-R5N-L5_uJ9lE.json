@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes burnout.\n\nSONAGA BEACH RESORT & VILLA sits right on Đường Bào, away from the crowds. 4.2 stars across 1,652 reviews. That's not luck, that's consistency.\n\nBeach access. Villas. The kind of quiet Phu Quoc that actually recharges you.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Pool to beach in 30 seconds flat. SONAGA BEACH RESORT & VILLA delivers the slowdown you actually came to Phu Quoc for. 4.2★ from 1,652 guests. This is what rest looks like. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocResort #PhuQuocVilla #VisitVietnam #TravelTips #VietnamTravel #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "This place fixes burnout. SONAGA BEACH RESORT & VILLA, 4.2★ across 1,652 reviews. Consistent. Quiet. Worth it.\n\nSave this.",
+    "video_caption": "Beach. Villa. Zero noise. SONAGA BEACH RESORT & VILLA is the reset Phu Quoc was built for.",
+    "hashtags": "#PhuQuocResort #PhuQuocVilla #PhuQuocBeaches #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #BeachResort"
+  },
+  "tiktok": {
+    "caption": "The Phu Quoc reset you actually need. SONAGA BEACH RESORT & VILLA. 4.2★ 1,652 reviews. #PhuQuoc #PhuQuocResort #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "This place fixes burnout.",
+    "scenes": [
+      "Aerial pan over beachfront villas",
+      "Feet up, pool edge, ocean behind",
+      "Empty beach at early morning light",
+      "Slow zoom into resort entrance sign",
+      "Guest relaxing in open-air villa"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

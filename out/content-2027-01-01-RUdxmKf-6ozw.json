@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you stop walking Đường Trần Hưng Đạo and actually go inside NONÊ Kitchen & Bar Phu Quoc.\n\n4.8 stars. 154 reviews. A $$$ kitchen that earns every dollar.\n\nThe menu moves. The plating is serious. The vibe sits somewhere between a proper restaurant and a bar worth staying at.\n\nNot the cheapest meal on the strip. Worth budgeting for once.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "154 reviews deep and NONÊ Kitchen & Bar Phu Quoc still hits a 4.8. Watch the plates land. Then tell me you're eating somewhere cheaper tonight.",
+    "first_comment": "#PhuQuoc #PhuQuocRestaurants #PhuQuocFood #VisitVietnam #TravelTips #PhuQuocTips #VietnamEats"
+  },
+  "instagram": {
+    "caption": "Walked past. Walked back. Walked in. NONÊ Kitchen & Bar Phu Quoc. 4.8★, 154 reviews, worth every $$.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "4.8 stars on Đường Trần Hưng Đạo. The plates at NONÊ Kitchen & Bar Phu Quoc do the talking.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocEats #VisitVietnam"
+  },
+  "tiktok": {
+    "caption": "Walked past 3 times. Finally went in. NONÊ Kitchen & Bar Phu Quoc. 4.8 stars. No regrets. #PhuQuoc #PhuQuocFood #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "POV: you finally go inside.",
+    "scenes": [
+      "Exterior shot, Đường Trần Hưng Đạo at dusk",
+      "Push through door, interior fills frame",
+      "Close-up: plated dish lands on table",
+      "Cut to bar counter, drinks being built",
+      "Phone shows 4.8★, 154 reviews on screen",
+      "Final wide: full table, people eating"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
