@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "617 reviews for a grocery store. That's not random. Kingkong Mart on Đường Bạch Đằng is where travelers stock up on snacks, water, and local finds without the resort markup. 4.4 stars means people come back. Grab supplies before the beach. Save this for your Phu Quoc trip.",
+    "video_caption": "Shelves packed, prices fair, 617 people already rated it. Kingkong Mart is the stop locals and tourists actually agree on. Watch before you overpay at the hotel minibar.",
+    "first_comment": "#PhuQuoc #PhuQuocTips #VisitVietnam #TravelTips #PhuQuocTravel"
+  },
+  "instagram": {
+    "caption": "617 reviews for a grocery store. 4.4 stars. Kingkong Mart delivers. Stock up here, skip the resort prices. Save this.",
+    "video_caption": "Cart full, wallet still happy. Kingkong Mart is the real first stop in Phu Quoc.",
+    "hashtags": "#PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #PhuQuocFood #VisitVietnam #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "617 reviews for a grocery store. Do NOT skip Kingkong Mart in Phu Quoc. #PhuQuoc #PhuQuocTips #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "617 reviews. A grocery store.",
+    "scenes": [
+      "Pan across stocked shelves",
+      "Close-up: local snacks and drinks",
+      "Show price tags on water and food",
+      "Hands filling a basket quickly",
+      "Wide shot of busy store interior"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

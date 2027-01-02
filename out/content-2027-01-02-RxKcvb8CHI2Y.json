@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "775 people rated this place 4.7 stars. On a main street in Phu Quoc. That number doesn't lie.\n\nTween's Kitchen on Đường Trần Hưng Đạo is the kind of Vietnamese restaurant locals and tourists both keep coming back to. Real food, fair prices ($15-30 a person), and a track record that speaks for itself.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "4.7 stars. 775 reviews. Watch what comes out of this kitchen on Đường Trần Hưng Đạo. Tween's Kitchen earns every single one of those stars. $15-30 a head. No excuses not to try it.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "775 reviews. 4.7 stars. Tween's Kitchen just hit different.\n\nReal Vietnamese food on Đường Trần Hưng Đạo. $15-30 a head. Tag your travel buddy.",
+    "video_caption": "Dishes landing on the table at Tween's Kitchen. 4.7 stars for a reason. Under $30 a head.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "775 reviews. 4.7 stars. Tween's Kitchen on Đường Trần Hưng Đạo earns it. #PhuQuoc #PhuQuocFood #PhuQuocTips"
+  },
+  "video_script": {
+    "hook": "775 reviews. 4.7 stars.",
+    "scenes": [
+      "Exterior shot of 102C Đường Trần Hưng Đạo",
+      "Menu opens, finger points to dishes",
+      "Hot bowl lands on table, steam rising",
+      "Close-up: fork lifts first bite",
+      "Review count shown on screen: 775"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

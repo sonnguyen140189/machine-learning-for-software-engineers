@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 670 reviews. On an alley off Đường Trần Hưng Đạo.\n\nHighball Bar is not where tourists stumble in by accident. You have to want to find it. And once you do, you get it.\n\nCocktails that hold up. A vibe that doesn't try too hard. All under $30 a head.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Ducking into Alley 118/3 off Đường Trần Hưng Đạo. This is Highball Bar. 4.9 stars, 670 reviews, $15-30 a person. Watch the bartender work and you'll understand why.",
+    "first_comment": "#PhuQuoc #PhuQuocBars #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocNightlife #TravelTips #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 670 reviews. Hidden in an alley off Đường Trần Hưng Đạo.\n\nHighball Bar. Under $30 a head. Tag your travel buddy.",
+    "video_caption": "Alley bar in Phu Quoc with 4.9 stars and 670 reviews. Highball Bar hits different at night.",
+    "hashtags": "#PhuQuocBars #PhuQuocNightlife #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocFood"
+  },
+  "tiktok": {
+    "caption": "4.9 stars in a Phu Quoc alley. Highball Bar under $30. Worth every cent. #PhuQuoc #PhuQuocBars #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.9★. 670 reviews. An alley.",
+    "scenes": [
+      "Walk down Alley 118/3 at night",
+      "Bar sign comes into frame",
+      "Bartender shakes cocktail close-up",
+      "Drink lands on the bar, condensation drips",
+      "Wide shot: full bar, locals and travelers"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

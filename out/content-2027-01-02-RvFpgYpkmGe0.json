@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists keep walking past this market. Big mistake. Chợ Dương Đông Phú Quốc is where Phu Quoc actually shops. Fresh seafood, local spices, dried fish, and produce you won't see on any resort menu. 4.3 stars across 441 reviews. Show up before 8am and you'll have it almost to yourself. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch what happens when you skip the tourist strip and walk straight into Chợ Dương Đông Phú Quốc. Stalls packed, vendors loud, fish still jumping. This is the real morning in Phu Quoc. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocMarket #VisitVietnam #PhuQuocTips #TravelVietnam"
+  },
+  "instagram": {
+    "caption": "Locals don't post about Chợ Dương Đông Phú Quốc. 4.3★, 441 reviews, zero resort crowds. Go before 8am. Save this.",
+    "video_caption": "Fresh catch, local vendors, no tourist markup. Chợ Dương Đông Phú Quốc hits different at sunrise.",
+    "hashtags": "#PhuQuocMarket #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #LocalMarket"
+  },
+  "tiktok": {
+    "caption": "Skip the resort breakfast. This is where Phu Quoc actually eats. #PhuQuoc #PhuQuocMarket #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "Locals don't post about this.",
+    "scenes": [
+      "Wide shot: crowded market entrance at dawn",
+      "Close-up: fresh seafood on ice, vendors calling",
+      "Hands sorting dried fish and local spices",
+      "Shopper haggling, smiling, bagging produce",
+      "Empty tourist street vs packed market aisle"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

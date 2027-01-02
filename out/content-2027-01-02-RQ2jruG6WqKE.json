@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.8 stars. 1,383 reviews. On a beach bar in Phu Quoc.\n\nRory's Beach Bar at Cây Sao is not a fluke. That rating holds because the drinks are cold, the sand is real, and nobody is rushing you.\n\nFind a chair. Order something. Stay longer than you planned.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Cold drink in hand, feet in the sand at Rory's Beach Bar. 1,383 people gave it 4.8 stars and now you're watching this. Coincidence? Add it to the list.",
+    "first_comment": "#PhuQuoc #PhuQuocBeaches #PhuQuocBars #ThingsToDoPhuQuoc #VisitVietnam #VietnamTravel #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.8 stars. 1,383 reviews. Rory's Beach Bar hits different.\n\nCây Sao, Phu Quoc. Tag your travel buddy.",
+    "video_caption": "Feet in the sand. Drink in hand. Rory's Beach Bar earns that 4.8 every single time.",
+    "hashtags": "#PhuQuocBars #PhuQuocBeaches #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "4.8 stars. 1,383 reviews. Rory's Beach Bar just became your next stop. #PhuQuoc #PhuQuocBars #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.8★ / 1,383 reviews. Beach bar.",
+    "scenes": [
+      "Aerial pan over Cây Sao shoreline",
+      "Bartender pouring cold drink, condensation visible",
+      "Wide shot: full beach bar, chairs filled",
+      "Close-up: 4.8★ rating on screen",
+      "Guest laughing, drink raised, sand underfoot"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

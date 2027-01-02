@@ -1,0 +1,522 @@
+{
+  "stamp": "2027-01-02",
+  "items": [
+    {
+      "placeId": "ChIJIxst3A-NpzERxKcvb8CHI2Y",
+      "placeName": "Tween's Kitchen - Main Street Branch",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2027-01-02-RxKcvb8CHI2Y-0.jpg",
+        "out/media/2027-01-02-RxKcvb8CHI2Y-1.jpg",
+        "out/media/2027-01-02-RxKcvb8CHI2Y-2.jpg",
+        "out/media/2027-01-02-RxKcvb8CHI2Y-3.jpg",
+        "out/media/2027-01-02-RxKcvb8CHI2Y-4.jpg",
+        "out/media/2027-01-02-RxKcvb8CHI2Y-5.jpg",
+        "out/media/2027-01-02-RxKcvb8CHI2Y-6.jpg",
+        "out/media/2027-01-02-RxKcvb8CHI2Y-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "775 people rated this place 4.7 stars. On a main street in Phu Quoc. That number doesn't lie.\n\nTween's Kitchen on Đường Trần Hưng Đạo is the kind of Vietnamese restaurant locals and tourists both keep coming back to. Real food, fair prices ($15-30 a person), and a track record that speaks for itself.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "4.7 stars. 775 reviews. Watch what comes out of this kitchen on Đường Trần Hưng Đạo. Tween's Kitchen earns every single one of those stars. $15-30 a head. No excuses not to try it.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "775 reviews. 4.7 stars. Tween's Kitchen just hit different.\n\nReal Vietnamese food on Đường Trần Hưng Đạo. $15-30 a head. Tag your travel buddy.",
+          "video_caption": "Dishes landing on the table at Tween's Kitchen. 4.7 stars for a reason. Under $30 a head.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "775 reviews. 4.7 stars. Tween's Kitchen on Đường Trần Hưng Đạo earns it. #PhuQuoc #PhuQuocFood #PhuQuocTips"
+        },
+        "video_script": {
+          "hook": "775 reviews. 4.7 stars.",
+          "scenes": [
+            "Exterior shot of 102C Đường Trần Hưng Đạo",
+            "Menu opens, finger points to dishes",
+            "Hot bowl lands on table, steam rising",
+            "Close-up: fork lifts first bite",
+            "Review count shown on screen: 775"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJT6Xejc2NpzERdkK-4arbWEI",
+      "placeName": "Nhà Xưa 68",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2027-01-02-RdkK-4arbWEI-0.jpg",
+        "out/media/2027-01-02-RdkK-4arbWEI-1.jpg",
+        "out/media/2027-01-02-RdkK-4arbWEI-2.jpg",
+        "out/media/2027-01-02-RdkK-4arbWEI-3.jpg",
+        "out/media/2027-01-02-RdkK-4arbWEI-4.jpg",
+        "out/media/2027-01-02-RdkK-4arbWEI-5.jpg",
+        "out/media/2027-01-02-RdkK-4arbWEI-6.jpg",
+        "out/media/2027-01-02-RdkK-4arbWEI-7.jpg"
+      ],
+      "videoPath": "out/media/2027-01-02-RdkK-4arbWEI.mp4",
+      "content": {
+        "hookArchetype": "SHOCK_PRICE",
+        "facebook": {
+          "caption": "Under $30 for two at Nhà Xưa 68. Real Vietnamese food, no tourist markup. This spot on Lý Thường Kiệt pulls 724 reviews for a reason. Order the local seafood, skip the tourist strip prices. 4.4 stars and a bill that won't hurt. Save this for your Phu Quoc trip.",
+          "video_caption": "Watch this plate land on the table at Nhà Xưa 68. Full Vietnamese spread, $15-30 a head. 724 people already know. Now you do too.",
+          "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "$15-30 a head at Nhà Xưa 68. 724 reviews. Phu Quoc Vietnamese food done right. Tag your travel buddy.",
+          "video_caption": "Full Vietnamese spread. Under $30. Nhà Xưa 68 hits every time.",
+          "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodTok"
+        },
+        "tiktok": {
+          "caption": "Under $30 for real Vietnamese food in Phu Quoc. Nhà Xưa 68 earns every one of 724 reviews. #PhuQuoc #PhuQuocFood #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "$30 for ALL of this?",
+          "scenes": [
+            "Street sign: 68 Lý Thường Kiệt",
+            "Push open wooden restaurant doors",
+            "Dishes arriving fast on the table",
+            "Close-up: steaming bowl, chopsticks lift",
+            "Receipt lands. Camera zooms in."
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJYVpQmqSJpzERQ2jruG6WqKE",
+      "placeName": "Rory's Beach Bar",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2027-01-02-RQ2jruG6WqKE-0.jpg",
+        "out/media/2027-01-02-RQ2jruG6WqKE-1.jpg",
+        "out/media/2027-01-02-RQ2jruG6WqKE-2.jpg",
+        "out/media/2027-01-02-RQ2jruG6WqKE-3.jpg",
+        "out/media/2027-01-02-RQ2jruG6WqKE-4.jpg",
+        "out/media/2027-01-02-RQ2jruG6WqKE-5.jpg",
+        "out/media/2027-01-02-RQ2jruG6WqKE-6.jpg",
+        "out/media/2027-01-02-RQ2jruG6WqKE-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.8 stars. 1,383 reviews. On a beach bar in Phu Quoc.\n\nRory's Beach Bar at Cây Sao is not a fluke. That rating holds because the drinks are cold, the sand is real, and nobody is rushing you.\n\nFind a chair. Order something. Stay longer than you planned.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Cold drink in hand, feet in the sand at Rory's Beach Bar. 1,383 people gave it 4.8 stars and now you're watching this. Coincidence? Add it to the list.",
+          "first_comment": "#PhuQuoc #PhuQuocBeaches #PhuQuocBars #ThingsToDoPhuQuoc #VisitVietnam #VietnamTravel #TravelTips"
+        },
+        "instagram": {
+          "caption": "4.8 stars. 1,383 reviews. Rory's Beach Bar hits different.\n\nCây Sao, Phu Quoc. Tag your travel buddy.",
+          "video_caption": "Feet in the sand. Drink in hand. Rory's Beach Bar earns that 4.8 every single time.",
+          "hashtags": "#PhuQuocBars #PhuQuocBeaches #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "4.8 stars. 1,383 reviews. Rory's Beach Bar just became your next stop. #PhuQuoc #PhuQuocBars #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "4.8★ / 1,383 reviews. Beach bar.",
+          "scenes": [
+            "Aerial pan over Cây Sao shoreline",
+            "Bartender pouring cold drink, condensation visible",
+            "Wide shot: full beach bar, chairs filled",
+            "Close-up: 4.8★ rating on screen",
+            "Guest laughing, drink raised, sand underfoot"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ44prVx6LpzERai_OMQwtHu0",
+      "placeName": "Highball Bar",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2027-01-02-Rai_OMQwtHu0-0.jpg",
+        "out/media/2027-01-02-Rai_OMQwtHu0-1.jpg",
+        "out/media/2027-01-02-Rai_OMQwtHu0-2.jpg",
+        "out/media/2027-01-02-Rai_OMQwtHu0-3.jpg",
+        "out/media/2027-01-02-Rai_OMQwtHu0-4.jpg",
+        "out/media/2027-01-02-Rai_OMQwtHu0-5.jpg",
+        "out/media/2027-01-02-Rai_OMQwtHu0-6.jpg",
+        "out/media/2027-01-02-Rai_OMQwtHu0-7.jpg"
+      ],
+      "videoPath": "out/media/2027-01-02-Rai_OMQwtHu0.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.9 stars. 670 reviews. On an alley off Đường Trần Hưng Đạo.\n\nHighball Bar is not where tourists stumble in by accident. You have to want to find it. And once you do, you get it.\n\nCocktails that hold up. A vibe that doesn't try too hard. All under $30 a head.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Ducking into Alley 118/3 off Đường Trần Hưng Đạo. This is Highball Bar. 4.9 stars, 670 reviews, $15-30 a person. Watch the bartender work and you'll understand why.",
+          "first_comment": "#PhuQuoc #PhuQuocBars #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocNightlife #TravelTips #PhuQuocTips"
+        },
+        "instagram": {
+          "caption": "4.9 stars. 670 reviews. Hidden in an alley off Đường Trần Hưng Đạo.\n\nHighball Bar. Under $30 a head. Tag your travel buddy.",
+          "video_caption": "Alley bar in Phu Quoc with 4.9 stars and 670 reviews. Highball Bar hits different at night.",
+          "hashtags": "#PhuQuocBars #PhuQuocNightlife #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuocFood"
+        },
+        "tiktok": {
+          "caption": "4.9 stars in a Phu Quoc alley. Highball Bar under $30. Worth every cent. #PhuQuoc #PhuQuocBars #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "4.9★. 670 reviews. An alley.",
+          "scenes": [
+            "Walk down Alley 118/3 at night",
+            "Bar sign comes into frame",
+            "Bartender shakes cocktail close-up",
+            "Drink lands on the bar, condensation drips",
+            "Wide shot: full bar, locals and travelers"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ_UyQR16MpzERxeEPTGIlsuA",
+      "placeName": "Luna Bar",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2027-01-02-RxeEPTGIlsuA-0.jpg",
+        "out/media/2027-01-02-RxeEPTGIlsuA-1.jpg",
+        "out/media/2027-01-02-RxeEPTGIlsuA-2.jpg",
+        "out/media/2027-01-02-RxeEPTGIlsuA-3.jpg",
+        "out/media/2027-01-02-RxeEPTGIlsuA-4.jpg",
+        "out/media/2027-01-02-RxeEPTGIlsuA-5.jpg",
+        "out/media/2027-01-02-RxeEPTGIlsuA-6.jpg",
+        "out/media/2027-01-02-RxeEPTGIlsuA-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "SHOCK_PRICE",
+        "facebook": {
+          "caption": "Cocktails in Phu Quoc for $15-30 a head. Luna Bar on 98 Đường Trần Hưng Đạo is doing it right. 4.5 stars across 265 reviews. That's not luck, that's consistency. Show up, order a drink, stay three hours. You'll see why the numbers hold. Save this for your Phu Quoc trip.",
+          "video_caption": "Watch the bartender work at Luna Bar. $15-30 a head, 4.5 stars, 265 people agree. Đường Trần Hưng Đạo after dark hits different. Tag your travel buddy.",
+          "first_comment": "#PhuQuoc #PhuQuocBars #PhuQuocNightlife #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "$15-30 a head at Luna Bar. 4.5 stars. 265 reviews. Đường Trần Hưng Đạo delivers. Save this.",
+          "video_caption": "Luna Bar at night. Drinks under $30. 265 people rated it 4.5 stars. Go find out why.",
+          "hashtags": "#PhuQuocBars #PhuQuocNightlife #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "$15-30 for cocktails at Luna Bar Phu Quoc. 4.5 stars, 265 reviews. Book the trip. #PhuQuoc #PhuQuocNightlife #VietnamTravel"
+        },
+        "video_script": {
+          "hook": "$30 max. Luna Bar. Phu Quoc.",
+          "scenes": [
+            "Exterior shot, neon sign glowing",
+            "Bartender pours cocktail, slow motion",
+            "Full bar crowd, energy building",
+            "Close-up: drink lands on counter",
+            "Price graphic: $15-30 per person"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJixiLeACNpzER0bDJkqmR1Ac",
+      "placeName": "LOCA - Night Market",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2027-01-02-R0bDJkqmR1Ac-0.jpg",
+        "out/media/2027-01-02-R0bDJkqmR1Ac-1.jpg",
+        "out/media/2027-01-02-R0bDJkqmR1Ac-2.jpg",
+        "out/media/2027-01-02-R0bDJkqmR1Ac-3.jpg",
+        "out/media/2027-01-02-R0bDJkqmR1Ac-4.jpg",
+        "out/media/2027-01-02-R0bDJkqmR1Ac-5.jpg",
+        "out/media/2027-01-02-R0bDJkqmR1Ac-6.jpg",
+        "out/media/2027-01-02-R0bDJkqmR1Ac-7.jpg"
+      ],
+      "videoPath": "out/media/2027-01-02-R0bDJkqmR1Ac.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "4.9 stars. 860 reviews. For a gift shop.\n\nLOCA - Night Market on Đường Trần Hưng Đạo is not your average souvenir stall. People keep coming back, and the ratings prove it. Pick up something worth bringing home without the tourist-trap markup.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "860 people rated this gift shop 4.9 stars. Watch what the fuss is about at LOCA - Night Market, right on Đường Trần Hưng Đạo in Phú Quốc. Your carry-on has room. Trust us.",
+          "first_comment": "#PhuQuoc #PhuQuocNightMarket #PhuQuocShopping #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "4.9 stars. 860 reviews. For a gift shop in Phú Quốc.\n\nLOCA - Night Market delivers. Save this.",
+          "video_caption": "Walk into LOCA - Night Market and see why 860 people gave it 4.9 stars. Đường Trần Hưng Đạo. Go.",
+          "hashtags": "#PhuQuocShopping #PhuQuocNightMarket #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "4.9 stars. 860 reviews. A gift shop. LOCA Night Market in Phú Quốc hits different. #PhuQuoc #PhuQuocTips #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "4.9★ gift shop. 860 reviews.",
+          "scenes": [
+            "Approach LOCA storefront at night",
+            "Pan shelves packed with local goods",
+            "Close-up on standout products",
+            "Shoppers browsing, picking items up",
+            "Cashier moment, happy customer"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJ_0eqFMcfCDERGFRN2VvZDXg",
+      "placeName": "Phố đi bộ - chợ đêm Phú Quốc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2027-01-02-RGFRN2VvZDXg-0.jpg",
+        "out/media/2027-01-02-RGFRN2VvZDXg-1.jpg",
+        "out/media/2027-01-02-RGFRN2VvZDXg-2.jpg",
+        "out/media/2027-01-02-RGFRN2VvZDXg-3.jpg",
+        "out/media/2027-01-02-RGFRN2VvZDXg-4.jpg",
+        "out/media/2027-01-02-RGFRN2VvZDXg-5.jpg",
+        "out/media/2027-01-02-RGFRN2VvZDXg-6.jpg",
+        "out/media/2027-01-02-RGFRN2VvZDXg-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "POV_REVEAL",
+        "facebook": {
+          "caption": "POV: you stumble into Phố đi bộ - chợ đêm Phú Quốc after dark and suddenly the whole island feels alive.\n\nStreet food stalls, neon lights, locals and tourists side by side. This is Phu Quoc after the beach crowds go home.\n\nGrand World district. Easy to find, hard to leave.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Night market mode: ON. Phố đi bộ - chợ đêm Phú Quốc hits different after dark. Grab something from every stall you pass. You won't regret it.",
+          "first_comment": "#PhuQuoc #PhuQuocNightMarket #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+        },
+        "instagram": {
+          "caption": "POV: you found the night market locals actually go to. Phố đi bộ - chợ đêm Phú Quốc, Grand World. Tag your travel buddy.",
+          "video_caption": "Neon lights, street food, zero agenda. Phố đi bộ - chợ đêm Phú Quốc after dark hits every time.",
+          "hashtags": "#PhuQuocNightMarket #PhuQuocFood #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "Walked into Phố đi bộ - chợ đêm Phú Quốc at 9pm. Stayed till close. Do this. #PhuQuoc #NightMarket #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "Phu Quoc after dark hits different.",
+          "scenes": [
+            "Wide shot: neon lights flooding the street",
+            "Close up: sizzling food hitting a hot grill",
+            "Pan across packed stalls, locals eating",
+            "Handheld walk through the crowd at night",
+            "Final frame: skyline, Grand World lit up"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJRQVFmFqNpzERu5Sg8_W6Zoo",
+      "placeName": "Kingkong Mart",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2027-01-02-Ru5Sg8_W6Zoo-0.jpg",
+        "out/media/2027-01-02-Ru5Sg8_W6Zoo-1.jpg",
+        "out/media/2027-01-02-Ru5Sg8_W6Zoo-2.jpg",
+        "out/media/2027-01-02-Ru5Sg8_W6Zoo-3.jpg",
+        "out/media/2027-01-02-Ru5Sg8_W6Zoo-4.jpg",
+        "out/media/2027-01-02-Ru5Sg8_W6Zoo-5.jpg",
+        "out/media/2027-01-02-Ru5Sg8_W6Zoo-6.jpg",
+        "out/media/2027-01-02-Ru5Sg8_W6Zoo-7.jpg"
+      ],
+      "videoPath": "out/media/2027-01-02-Ru5Sg8_W6Zoo.mp4",
+      "content": {
+        "hookArchetype": "NUMBER_REVEAL",
+        "facebook": {
+          "caption": "617 reviews for a grocery store. That's not random. Kingkong Mart on Đường Bạch Đằng is where travelers stock up on snacks, water, and local finds without the resort markup. 4.4 stars means people come back. Grab supplies before the beach. Save this for your Phu Quoc trip.",
+          "video_caption": "Shelves packed, prices fair, 617 people already rated it. Kingkong Mart is the stop locals and tourists actually agree on. Watch before you overpay at the hotel minibar.",
+          "first_comment": "#PhuQuoc #PhuQuocTips #VisitVietnam #TravelTips #PhuQuocTravel"
+        },
+        "instagram": {
+          "caption": "617 reviews for a grocery store. 4.4 stars. Kingkong Mart delivers. Stock up here, skip the resort prices. Save this.",
+          "video_caption": "Cart full, wallet still happy. Kingkong Mart is the real first stop in Phu Quoc.",
+          "hashtags": "#PhuQuocTips #PhuQuocTravel #VietnamTravel #TravelTips #TravelReels #PhuQuocFood #VisitVietnam #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "617 reviews for a grocery store. Do NOT skip Kingkong Mart in Phu Quoc. #PhuQuoc #PhuQuocTips #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "617 reviews. A grocery store.",
+          "scenes": [
+            "Pan across stocked shelves",
+            "Close-up: local snacks and drinks",
+            "Show price tags on water and food",
+            "Hands filling a basket quickly",
+            "Wide shot of busy store interior"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJfcl6s46NpzERvFpgYpkmGe0",
+      "placeName": "Chợ Dương Đông Phú Quốc",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2027-01-02-RvFpgYpkmGe0-0.jpg",
+        "out/media/2027-01-02-RvFpgYpkmGe0-1.jpg",
+        "out/media/2027-01-02-RvFpgYpkmGe0-2.jpg",
+        "out/media/2027-01-02-RvFpgYpkmGe0-3.jpg",
+        "out/media/2027-01-02-RvFpgYpkmGe0-4.jpg",
+        "out/media/2027-01-02-RvFpgYpkmGe0-5.jpg",
+        "out/media/2027-01-02-RvFpgYpkmGe0-6.jpg",
+        "out/media/2027-01-02-RvFpgYpkmGe0-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists keep walking past this market. Big mistake. Chợ Dương Đông Phú Quốc is where Phu Quoc actually shops. Fresh seafood, local spices, dried fish, and produce you won't see on any resort menu. 4.3 stars across 441 reviews. Show up before 8am and you'll have it almost to yourself. Save this for your Phu Quoc trip.",
+          "video_caption": "Watch what happens when you skip the tourist strip and walk straight into Chợ Dương Đông Phú Quốc. Stalls packed, vendors loud, fish still jumping. This is the real morning in Phu Quoc. Tag your travel buddy.",
+          "first_comment": "#PhuQuoc #PhuQuocMarket #VisitVietnam #PhuQuocTips #TravelVietnam"
+        },
+        "instagram": {
+          "caption": "Locals don't post about Chợ Dương Đông Phú Quốc. 4.3★, 441 reviews, zero resort crowds. Go before 8am. Save this.",
+          "video_caption": "Fresh catch, local vendors, no tourist markup. Chợ Dương Đông Phú Quốc hits different at sunrise.",
+          "hashtags": "#PhuQuocMarket #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #LocalMarket"
+        },
+        "tiktok": {
+          "caption": "Skip the resort breakfast. This is where Phu Quoc actually eats. #PhuQuoc #PhuQuocMarket #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "Locals don't post about this.",
+          "scenes": [
+            "Wide shot: crowded market entrance at dawn",
+            "Close-up: fresh seafood on ice, vendors calling",
+            "Hands sorting dried fish and local spices",
+            "Shopper haggling, smiling, bagging produce",
+            "Empty tourist street vs packed market aisle"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJCVbqKQCVpzERyNmZl5mrNcU",
+      "placeName": "Chợ đêm Vui Fest",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2027-01-02-RyNmZl5mrNcU-0.jpg",
+        "out/media/2027-01-02-RyNmZl5mrNcU-1.jpg",
+        "out/media/2027-01-02-RyNmZl5mrNcU-2.jpg",
+        "out/media/2027-01-02-RyNmZl5mrNcU-3.jpg",
+        "out/media/2027-01-02-RyNmZl5mrNcU-4.jpg",
+        "out/media/2027-01-02-RyNmZl5mrNcU-5.jpg",
+        "out/media/2027-01-02-RyNmZl5mrNcU-6.jpg",
+        "out/media/2027-01-02-RyNmZl5mrNcU-7.jpg"
+      ],
+      "videoPath": "out/media/2027-01-02-RyNmZl5mrNcU.mp4",
+      "content": {
+        "hookArchetype": "SHOCK_PRICE",
+        "facebook": {
+          "caption": "Under $15 for a full night out at Chợ đêm Vui Fest. Food, drinks, atmosphere. All of it.\n\nThis night market in An Thới hits different. Grab a table, order rounds, and the bill still doesn't hurt. Rated 4.5★ across 234 reviews, so the value is real.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Chợ đêm Vui Fest after dark. Stalls lit up, food coming out fast, cold drinks for under $15 a head. An Thới delivers.",
+          "first_comment": "#PhuQuoc #PhuQuocNightMarket #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocTips"
+        },
+        "instagram": {
+          "caption": "Under $15. Full night out. Chợ đêm Vui Fest delivers every time. 4.5★, 234 reviews.\n\nTag your travel buddy.",
+          "video_caption": "Lights on. Food out. Bill under $15. Chợ đêm Vui Fest is the move in An Thới.",
+          "hashtags": "#PhuQuocNightMarket #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "Full night out under $15 at Chợ đêm Vui Fest. Phu Quoc is built different. #PhuQuoc #NightMarket #VietnamTravel #TravelTips"
+        },
+        "video_script": {
+          "hook": "Full night out. Under $15.",
+          "scenes": [
+            "Aerial pan over lit night market stalls",
+            "Hands grabbing steaming dishes at table",
+            "Close-up of cold drinks clinking",
+            "Wide shot of packed crowd, An Thới at night",
+            "Receipt or phone screen showing the total"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJE0W_Mu-NpzER4e-2jmhYJYI",
+      "placeName": "Day market",
+      "mode": "photo",
+      "photoPaths": [
+        "out/media/2027-01-02-R4e-2jmhYJYI-0.jpg",
+        "out/media/2027-01-02-R4e-2jmhYJYI-1.jpg",
+        "out/media/2027-01-02-R4e-2jmhYJYI-2.jpg",
+        "out/media/2027-01-02-R4e-2jmhYJYI-3.jpg",
+        "out/media/2027-01-02-R4e-2jmhYJYI-4.jpg",
+        "out/media/2027-01-02-R4e-2jmhYJYI-5.jpg",
+        "out/media/2027-01-02-R4e-2jmhYJYI-6.jpg",
+        "out/media/2027-01-02-R4e-2jmhYJYI-7.jpg"
+      ],
+      "videoPath": null,
+      "content": {
+        "hookArchetype": "LOCALS_DONT_TELL",
+        "facebook": {
+          "caption": "Tourists keep walking past this place. The day market at 49 Quyền is where Phu Quoc locals actually shop. Fresh produce, local snacks, everyday essentials. No tourist markup. No English menus. Just real island life at street level. If you want to see how people actually live here, this is your stop. Save this for your Phu Quoc trip.",
+          "video_caption": "Watch what happens when you skip the resort minimart and shop where locals do. Real produce. Real prices. Real Phu Quoc.",
+          "first_comment": "#PhuQuoc #PhuQuocLocalLife #PhuQuocTips #VisitVietnam #VietnamTravel #TravelTips #PhuQuocMarket"
+        },
+        "instagram": {
+          "caption": "Locals don't post about this market. 49 Quyền, khu phố 4. Real produce, zero tourist markup. This is island life.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Skipped the resort shop. Found this instead. Real Phu Quoc, right here.",
+          "hashtags": "#PhuQuocMarket #PhuQuocLocalLife #PhuQuocTips #PhuQuocFood #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+        },
+        "tiktok": {
+          "caption": "Where Phu Quoc locals actually shop. No tourist prices. No English menus. Just real island life. #PhuQuoc #PhuQuocTips #VietnamTravel #LocalLife"
+        },
+        "video_script": {
+          "hook": "Locals don't post this market.",
+          "scenes": [
+            "Street-level exterior, 49 Quyền sign visible",
+            "Hands sorting fresh local produce",
+            "Crowded aisles, zero tourists in frame",
+            "Close-up: price tags, local currency",
+            "Shopper paying at counter, natural light"
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    },
+    {
+      "placeId": "ChIJn_OoioaMpzER6LmKuuTHasY",
+      "placeName": "Dinh Cậu",
+      "mode": "video",
+      "photoPaths": [
+        "out/media/2027-01-02-R6LmKuuTHasY-0.jpg",
+        "out/media/2027-01-02-R6LmKuuTHasY-1.jpg",
+        "out/media/2027-01-02-R6LmKuuTHasY-2.jpg",
+        "out/media/2027-01-02-R6LmKuuTHasY-3.jpg",
+        "out/media/2027-01-02-R6LmKuuTHasY-4.jpg",
+        "out/media/2027-01-02-R6LmKuuTHasY-5.jpg",
+        "out/media/2027-01-02-R6LmKuuTHasY-6.jpg",
+        "out/media/2027-01-02-R6LmKuuTHasY-7.jpg"
+      ],
+      "videoPath": "out/media/2027-01-02-R6LmKuuTHasY.mp4",
+      "content": {
+        "hookArchetype": "EMOTIONAL_HIT",
+        "facebook": {
+          "caption": "This place fixes something in you.\n\nDinh Cậu sits right at the edge of the sea. A small shrine to the goddess of the sea, a blue-and-white lighthouse, and harbor views that make the noise stop.\n\nLocals come here to pray. Tourists come for the sunset. Everyone leaves quieter.\n\n4.5 stars across 4,062 reviews. Go near dusk. Stay longer than you planned.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Waves below. Incense above. Dinh Cậu at golden hour hits different. 4.5 stars, 4,062 reviews, and zero hype needed. This one earns it.",
+          "first_comment": "#PhuQuoc #PhuQuocSunset #VisitVietnam #TravelTips #PhuQuocTemple #VietnamTravel #PhuQuocTips"
+        },
+        "instagram": {
+          "caption": "This place fixes something in you. Dinh Cậu, sea shrine, lighthouse, harbor views. Go at dusk.\n\nSave this for your Phu Quoc trip.",
+          "video_caption": "Incense, ocean wind, golden light. Dinh Cậu at sunset. 4.5★, 4,062 reviews. Worth every minute.",
+          "hashtags": "#PhuQuocSunset #PhuQuocTemple #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc #VisitVietnam"
+        },
+        "tiktok": {
+          "caption": "Phu Quoc that doesn't feel touristy. Dinh Cậu at sunset will reset you. 4.5★ #PhuQuoc #VietnamTravel #PhuQuocTips #TravelReels"
+        },
+        "video_script": {
+          "hook": "This place fixes burnout.",
+          "scenes": [
+            "Wide shot: shrine perched at sea's edge",
+            "Close-up: incense smoke curling upward",
+            "Pan: blue-white lighthouse against sky",
+            "Slow zoom: harbor boats below at dusk",
+            "Locals praying, tourists standing still",
+            "Sun drops. Crowd goes quiet."
+          ],
+          "cta": "Save this for your Phu Quoc trip."
+        }
+      }
+    }
+  ]
+}

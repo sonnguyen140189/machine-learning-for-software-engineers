@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "POV_REVEAL",
+  "facebook": {
+    "caption": "POV: you stumble into Phố đi bộ - chợ đêm Phú Quốc after dark and suddenly the whole island feels alive.\n\nStreet food stalls, neon lights, locals and tourists side by side. This is Phu Quoc after the beach crowds go home.\n\nGrand World district. Easy to find, hard to leave.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Night market mode: ON. Phố đi bộ - chợ đêm Phú Quốc hits different after dark. Grab something from every stall you pass. You won't regret it.",
+    "first_comment": "#PhuQuoc #PhuQuocNightMarket #ThingsToDoPhuQuoc #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "POV: you found the night market locals actually go to. Phố đi bộ - chợ đêm Phú Quốc, Grand World. Tag your travel buddy.",
+    "video_caption": "Neon lights, street food, zero agenda. Phố đi bộ - chợ đêm Phú Quốc after dark hits every time.",
+    "hashtags": "#PhuQuocNightMarket #PhuQuocFood #PhuQuocTips #ThingsToDoPhuQuoc #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Walked into Phố đi bộ - chợ đêm Phú Quốc at 9pm. Stayed till close. Do this. #PhuQuoc #NightMarket #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "Phu Quoc after dark hits different.",
+    "scenes": [
+      "Wide shot: neon lights flooding the street",
+      "Close up: sizzling food hitting a hot grill",
+      "Pan across packed stalls, locals eating",
+      "Handheld walk through the crowd at night",
+      "Final frame: skyline, Grand World lit up"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

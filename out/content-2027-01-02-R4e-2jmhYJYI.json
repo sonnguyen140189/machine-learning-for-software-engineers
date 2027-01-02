@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "LOCALS_DONT_TELL",
+  "facebook": {
+    "caption": "Tourists keep walking past this place. The day market at 49 Quyền is where Phu Quoc locals actually shop. Fresh produce, local snacks, everyday essentials. No tourist markup. No English menus. Just real island life at street level. If you want to see how people actually live here, this is your stop. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch what happens when you skip the resort minimart and shop where locals do. Real produce. Real prices. Real Phu Quoc.",
+    "first_comment": "#PhuQuoc #PhuQuocLocalLife #PhuQuocTips #VisitVietnam #VietnamTravel #TravelTips #PhuQuocMarket"
+  },
+  "instagram": {
+    "caption": "Locals don't post about this market. 49 Quyền, khu phố 4. Real produce, zero tourist markup. This is island life.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Skipped the resort shop. Found this instead. Real Phu Quoc, right here.",
+    "hashtags": "#PhuQuocMarket #PhuQuocLocalLife #PhuQuocTips #PhuQuocFood #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Where Phu Quoc locals actually shop. No tourist prices. No English menus. Just real island life. #PhuQuoc #PhuQuocTips #VietnamTravel #LocalLife"
+  },
+  "video_script": {
+    "hook": "Locals don't post this market.",
+    "scenes": [
+      "Street-level exterior, 49 Quyền sign visible",
+      "Hands sorting fresh local produce",
+      "Crowded aisles, zero tourists in frame",
+      "Close-up: price tags, local currency",
+      "Shopper paying at counter, natural light"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "hookArchetype": "EMOTIONAL_HIT",
+  "facebook": {
+    "caption": "This place fixes something in you.\n\nDinh Cậu sits right at the edge of the sea. A small shrine to the goddess of the sea, a blue-and-white lighthouse, and harbor views that make the noise stop.\n\nLocals come here to pray. Tourists come for the sunset. Everyone leaves quieter.\n\n4.5 stars across 4,062 reviews. Go near dusk. Stay longer than you planned.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Waves below. Incense above. Dinh Cậu at golden hour hits different. 4.5 stars, 4,062 reviews, and zero hype needed. This one earns it.",
+    "first_comment": "#PhuQuoc #PhuQuocSunset #VisitVietnam #TravelTips #PhuQuocTemple #VietnamTravel #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "This place fixes something in you. Dinh Cậu, sea shrine, lighthouse, harbor views. Go at dusk.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Incense, ocean wind, golden light. Dinh Cậu at sunset. 4.5★, 4,062 reviews. Worth every minute.",
+    "hashtags": "#PhuQuocSunset #PhuQuocTemple #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc #VisitVietnam"
+  },
+  "tiktok": {
+    "caption": "Phu Quoc that doesn't feel touristy. Dinh Cậu at sunset will reset you. 4.5★ #PhuQuoc #VietnamTravel #PhuQuocTips #TravelReels"
+  },
+  "video_script": {
+    "hook": "This place fixes burnout.",
+    "scenes": [
+      "Wide shot: shrine perched at sea's edge",
+      "Close-up: incense smoke curling upward",
+      "Pan: blue-white lighthouse against sky",
+      "Slow zoom: harbor boats below at dusk",
+      "Locals praying, tourists standing still",
+      "Sun drops. Crowd goes quiet."
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

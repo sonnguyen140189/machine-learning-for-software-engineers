@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "SHOCK_PRICE",
+  "facebook": {
+    "caption": "Under $30 for two at Nhà Xưa 68. Real Vietnamese food, no tourist markup. This spot on Lý Thường Kiệt pulls 724 reviews for a reason. Order the local seafood, skip the tourist strip prices. 4.4 stars and a bill that won't hurt. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch this plate land on the table at Nhà Xưa 68. Full Vietnamese spread, $15-30 a head. 724 people already know. Now you do too.",
+    "first_comment": "#PhuQuoc #PhuQuocFood #PhuQuocRestaurants #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "$15-30 a head at Nhà Xưa 68. 724 reviews. Phu Quoc Vietnamese food done right. Tag your travel buddy.",
+    "video_caption": "Full Vietnamese spread. Under $30. Nhà Xưa 68 hits every time.",
+    "hashtags": "#PhuQuocFood #PhuQuocRestaurants #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #FoodTok"
+  },
+  "tiktok": {
+    "caption": "Under $30 for real Vietnamese food in Phu Quoc. Nhà Xưa 68 earns every one of 724 reviews. #PhuQuoc #PhuQuocFood #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "$30 for ALL of this?",
+    "scenes": [
+      "Street sign: 68 Lý Thường Kiệt",
+      "Push open wooden restaurant doors",
+      "Dishes arriving fast on the table",
+      "Close-up: steaming bowl, chopsticks lift",
+      "Receipt lands. Camera zooms in."
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "SHOCK_PRICE",
+  "facebook": {
+    "caption": "Under $15 for a full night out at Chợ đêm Vui Fest. Food, drinks, atmosphere. All of it.\n\nThis night market in An Thới hits different. Grab a table, order rounds, and the bill still doesn't hurt. Rated 4.5★ across 234 reviews, so the value is real.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "Chợ đêm Vui Fest after dark. Stalls lit up, food coming out fast, cold drinks for under $15 a head. An Thới delivers.",
+    "first_comment": "#PhuQuoc #PhuQuocNightMarket #ThingsToDoPhuQuoc #VisitVietnam #PhuQuocTips"
+  },
+  "instagram": {
+    "caption": "Under $15. Full night out. Chợ đêm Vui Fest delivers every time. 4.5★, 234 reviews.\n\nTag your travel buddy.",
+    "video_caption": "Lights on. Food out. Bill under $15. Chợ đêm Vui Fest is the move in An Thới.",
+    "hashtags": "#PhuQuocNightMarket #PhuQuocFood #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "Full night out under $15 at Chợ đêm Vui Fest. Phu Quoc is built different. #PhuQuoc #NightMarket #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "Full night out. Under $15.",
+    "scenes": [
+      "Aerial pan over lit night market stalls",
+      "Hands grabbing steaming dishes at table",
+      "Close-up of cold drinks clinking",
+      "Wide shot of packed crowd, An Thới at night",
+      "Receipt or phone screen showing the total"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

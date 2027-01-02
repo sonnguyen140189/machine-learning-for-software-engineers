@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "SHOCK_PRICE",
+  "facebook": {
+    "caption": "Cocktails in Phu Quoc for $15-30 a head. Luna Bar on 98 Đường Trần Hưng Đạo is doing it right. 4.5 stars across 265 reviews. That's not luck, that's consistency. Show up, order a drink, stay three hours. You'll see why the numbers hold. Save this for your Phu Quoc trip.",
+    "video_caption": "Watch the bartender work at Luna Bar. $15-30 a head, 4.5 stars, 265 people agree. Đường Trần Hưng Đạo after dark hits different. Tag your travel buddy.",
+    "first_comment": "#PhuQuoc #PhuQuocBars #PhuQuocNightlife #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "$15-30 a head at Luna Bar. 4.5 stars. 265 reviews. Đường Trần Hưng Đạo delivers. Save this.",
+    "video_caption": "Luna Bar at night. Drinks under $30. 265 people rated it 4.5 stars. Go find out why.",
+    "hashtags": "#PhuQuocBars #PhuQuocNightlife #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "$15-30 for cocktails at Luna Bar Phu Quoc. 4.5 stars, 265 reviews. Book the trip. #PhuQuoc #PhuQuocNightlife #VietnamTravel"
+  },
+  "video_script": {
+    "hook": "$30 max. Luna Bar. Phu Quoc.",
+    "scenes": [
+      "Exterior shot, neon sign glowing",
+      "Bartender pours cocktail, slow motion",
+      "Full bar crowd, energy building",
+      "Close-up: drink lands on counter",
+      "Price graphic: $15-30 per person"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "hookArchetype": "NUMBER_REVEAL",
+  "facebook": {
+    "caption": "4.9 stars. 860 reviews. For a gift shop.\n\nLOCA - Night Market on Đường Trần Hưng Đạo is not your average souvenir stall. People keep coming back, and the ratings prove it. Pick up something worth bringing home without the tourist-trap markup.\n\nSave this for your Phu Quoc trip.",
+    "video_caption": "860 people rated this gift shop 4.9 stars. Watch what the fuss is about at LOCA - Night Market, right on Đường Trần Hưng Đạo in Phú Quốc. Your carry-on has room. Trust us.",
+    "first_comment": "#PhuQuoc #PhuQuocNightMarket #PhuQuocShopping #VisitVietnam #TravelTips"
+  },
+  "instagram": {
+    "caption": "4.9 stars. 860 reviews. For a gift shop in Phú Quốc.\n\nLOCA - Night Market delivers. Save this.",
+    "video_caption": "Walk into LOCA - Night Market and see why 860 people gave it 4.9 stars. Đường Trần Hưng Đạo. Go.",
+    "hashtags": "#PhuQuocShopping #PhuQuocNightMarket #PhuQuocTips #VietnamTravel #TravelTips #TravelReels #PhuQuoc"
+  },
+  "tiktok": {
+    "caption": "4.9 stars. 860 reviews. A gift shop. LOCA Night Market in Phú Quốc hits different. #PhuQuoc #PhuQuocTips #VietnamTravel #TravelTips"
+  },
+  "video_script": {
+    "hook": "4.9★ gift shop. 860 reviews.",
+    "scenes": [
+      "Approach LOCA storefront at night",
+      "Pan shelves packed with local goods",
+      "Close-up on standout products",
+      "Shoppers browsing, picking items up",
+      "Cashier moment, happy customer"
+    ],
+    "cta": "Save this for your Phu Quoc trip."
+  }
+}
