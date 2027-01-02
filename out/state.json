@@ -1,5 +1,17 @@
 {
   "postedPlaceIds": [
+    "ChIJn_OoioaMpzER6LmKuuTHasY",
+    "ChIJE0W_Mu-NpzER4e-2jmhYJYI",
+    "ChIJCVbqKQCVpzERyNmZl5mrNcU",
+    "ChIJfcl6s46NpzERvFpgYpkmGe0",
+    "ChIJRQVFmFqNpzERu5Sg8_W6Zoo",
+    "ChIJ_0eqFMcfCDERGFRN2VvZDXg",
+    "ChIJixiLeACNpzER0bDJkqmR1Ac",
+    "ChIJ_UyQR16MpzERxeEPTGIlsuA",
+    "ChIJ44prVx6LpzERai_OMQwtHu0",
+    "ChIJYVpQmqSJpzERQ2jruG6WqKE",
+    "ChIJT6Xejc2NpzERdkK-4arbWEI",
+    "ChIJIxst3A-NpzERxKcvb8CHI2Y",
     "ChIJA4C4QwaNpzERJ7MA3oUHL5E",
     "ChIJjR83W0yNpzERUdxmKf-6ozw",
     "ChIJ4b-mBReLpzERO-pqk4mlARM",
@@ -187,21 +199,189 @@
     "ChIJYbElPPaLpzERTX725HPPGuM",
     "ChIJQZoz472XpzERETLpPPs-P8Y",
     "ChIJnZW6NACNpzERlGRy93NDcfs",
-    "ChIJg1ksqtqNpzER3W4HrVMz7hE",
-    "ChIJ652atFCNpzERuDwXbWc_sTQ",
-    "ChIJLS6KuYmLpzER6fHJ__iaMqw",
-    "ChIJ7fpDGamNpzERBaF8duO9WKY",
-    "ChIJ1ZhyOTuNpzERBPnWDk-EEcc",
-    "ChIJSTGCnBuLpzERx2KCLdVFKIk",
-    "ChIJ4TCVW2ceCDERj-MHdcQ8iIw",
-    "ChIJu-TTHwCNpzERTEItwgVnUVU",
-    "ChIJM17n40yNpzERMNx__IDN-GE",
-    "ChIJy3uLSwCNpzERFT5PFepWMbQ",
-    "ChIJCwiEQQSNpzER_YXtjinHkS0",
-    "ChIJqx54JIyNpzERfmx8wXohQ4U",
-    "ChIJiay3xP-NpzERoRJEhKTbIPY"
+    "ChIJg1ksqtqNpzER3W4HrVMz7hE"
   ],
   "history": [
+    {
+      "date": "2027-01-02",
+      "placeId": "ChIJn_OoioaMpzER6LmKuuTHasY",
+      "placeName": "Dinh Cậu",
+      "results": {
+        "facebookVideo": {
+          "id": "1186957437215273"
+        },
+        "instagramReel": {
+          "id": "17943293259421474"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "placeId": "ChIJE0W_Mu-NpzER4e-2jmhYJYI",
+      "placeName": "Day market",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122140036131313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18102238028675503"
+        }
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "placeId": "ChIJCVbqKQCVpzERyNmZl5mrNcU",
+      "placeName": "Chợ đêm Vui Fest",
+      "results": {
+        "facebookVideo": {
+          "id": "1499291979081765"
+        },
+        "instagramReel": {
+          "id": "18013965605808994"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "placeId": "ChIJfcl6s46NpzERvFpgYpkmGe0",
+      "placeName": "Chợ Dương Đông Phú Quốc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122140035105313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18460720828135678"
+        }
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "placeId": "ChIJRQVFmFqNpzERu5Sg8_W6Zoo",
+      "placeName": "Kingkong Mart",
+      "results": {
+        "facebookVideo": {
+          "id": "1080962015039417"
+        },
+        "instagramReel": {
+          "id": "18097224431296083"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "placeId": "ChIJ_0eqFMcfCDERGFRN2VvZDXg",
+      "placeName": "Phố đi bộ - chợ đêm Phú Quốc",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122140034175313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18089099372539916"
+        }
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "placeId": "ChIJixiLeACNpzER0bDJkqmR1Ac",
+      "placeName": "LOCA - Night Market",
+      "results": {
+        "facebookVideo": {
+          "id": "1169397149179796"
+        },
+        "instagramReel": {
+          "id": "17952199662381249"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "placeId": "ChIJ_UyQR16MpzERxeEPTGIlsuA",
+      "placeName": "Luna Bar",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122140033179313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "18139569139683282"
+        }
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "placeId": "ChIJ44prVx6LpzERai_OMQwtHu0",
+      "placeName": "Highball Bar",
+      "results": {
+        "facebookVideo": {
+          "id": "2177179642898383"
+        },
+        "instagramReel": {
+          "id": "18122515610022324"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "placeId": "ChIJYVpQmqSJpzERQ2jruG6WqKE",
+      "placeName": "Rory's Beach Bar",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122140031979313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17951573685380941"
+        }
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "placeId": "ChIJT6Xejc2NpzERdkK-4arbWEI",
+      "placeName": "Nhà Xưa 68",
+      "results": {
+        "facebookVideo": {
+          "id": "3544359279068203"
+        },
+        "instagramReel": {
+          "id": "17966781270011307"
+        },
+        "tiktok": {
+          "error": "TIKTOK_ACCESS_TOKEN not set"
+        }
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "placeId": "ChIJIxst3A-NpzERxKcvb8CHI2Y",
+      "placeName": "Tween's Kitchen - Main Street Branch",
+      "results": {
+        "facebook": {
+          "id": "1133240739869014_122140031067313843",
+          "post_supports_client_mutation_id": true
+        },
+        "instagram": {
+          "id": "17901816834686203"
+        }
+      }
+    },
     {
       "date": "2027-01-01",
       "placeId": "ChIJA4C4QwaNpzERJ7MA3oUHL5E",
@@ -3019,186 +3199,6 @@
         },
         "instagram": {
           "id": "17918860575482099"
-        }
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "placeId": "ChIJ652atFCNpzERuDwXbWc_sTQ",
-      "placeName": "Quán Ăn 93",
-      "results": {
-        "facebookVideo": {
-          "id": "1573609714576348"
-        },
-        "instagramReel": {
-          "id": "18050535536828731"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "placeId": "ChIJLS6KuYmLpzER6fHJ__iaMqw",
-      "placeName": "Peace Corner Coffee & Homemade Food",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137941843313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18044073785842666"
-        }
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "placeId": "ChIJ7fpDGamNpzERBaF8duO9WKY",
-      "placeName": "Bánh Mì & You",
-      "results": {
-        "facebookVideo": {
-          "id": "1510973471162900"
-        },
-        "instagramReel": {
-          "id": "18140203474736908"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "placeId": "ChIJ1ZhyOTuNpzERBPnWDk-EEcc",
-      "placeName": "Phu Quoc Street Food Tour - Eat with Locals, Drink with Locals",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137940847313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18654165592007356"
-        }
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "placeId": "ChIJSTGCnBuLpzERx2KCLdVFKIk",
-      "placeName": "Mövenpick Resort Waverly Phu Quoc",
-      "results": {
-        "facebookVideo": {
-          "id": "4702133896666952"
-        },
-        "instagramReel": {
-          "id": "18103957913674724"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "placeId": "ChIJ4TCVW2ceCDERj-MHdcQ8iIw",
-      "placeName": "Vinpearl Wonderworld Phu Quoc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137857249313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "17975060622206326"
-        }
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "placeId": "ChIJu-TTHwCNpzERTEItwgVnUVU",
-      "placeName": "PATTHU SPA PHÚ QUỐC (마사지, 발 마사지, 샴푸, 按摩, 洗頭, Body Massage, Foot Massage, Shampoo, Gội Đầu Dưỡng Sinh)",
-      "results": {
-        "facebookVideo": {
-          "id": "1785549302522585"
-        },
-        "instagramReel": {
-          "id": "17991303189121462"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "placeId": "ChIJM17n40yNpzERMNx__IDN-GE",
-      "placeName": "Spa Massage Salon Quỳnh Anh (전신 마사지, 풋 마사지)",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137856007313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18112386962252341"
-        }
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "placeId": "ChIJy3uLSwCNpzERFT5PFepWMbQ",
-      "placeName": "Queen spa",
-      "results": {
-        "facebookVideo": {
-          "id": "3038759986487305"
-        },
-        "instagramReel": {
-          "id": "17988190943900152"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "placeId": "ChIJCwiEQQSNpzER_YXtjinHkS0",
-      "placeName": "SELINA SPA Phú Quốc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137855137313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18116180492266466"
-        }
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "placeId": "ChIJqx54JIyNpzERfmx8wXohQ4U",
-      "placeName": "Little WIN SPA 2 - MASSAGE (전신 마사지, 풋 마사지)",
-      "results": {
-        "facebookVideo": {
-          "id": "1183391237420610"
-        },
-        "instagramReel": {
-          "id": "18158761729557984"
-        },
-        "tiktok": {
-          "error": "TIKTOK_ACCESS_TOKEN not set"
-        }
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "placeId": "ChIJiay3xP-NpzERoRJEhKTbIPY",
-      "placeName": "HaVi Spa & Massage Therapy Phu Quoc",
-      "results": {
-        "facebook": {
-          "id": "1133240739869014_122137854039313843",
-          "post_supports_client_mutation_id": true
-        },
-        "instagram": {
-          "id": "18021174800974344"
         }
       }
     }
